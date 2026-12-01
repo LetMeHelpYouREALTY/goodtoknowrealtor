@@ -37,7 +37,7 @@ export function CalendlyInline({
   minHeight = 700,
 }: CalendlyInlineProps) {
   const config = CALENDLY_EVENTS[event];
-  const embedUrl = `${config.url}?hide_gdpr_banner=1&primary_color=0f1419`;
+  const embedUrl = `${config.url}?hide_gdpr_banner=1&primary_color=8f3d2c`;
   const sectionRef = useRef<HTMLElement | null>(null);
   const widgetRef = useRef<HTMLDivElement | null>(null);
   const [shouldLoad, setShouldLoad] = useState(false);
@@ -81,15 +81,14 @@ export function CalendlyInline({
   return (
     <section
       ref={sectionRef}
-      className={`calendly-engagement border-y border-[#c9a962]/20 bg-gradient-to-b from-[#f8f6f1] to-white ${className}`}
+      className={`calendly-engagement border-y border-[#1c1612]/15 bg-[#f4efe6] ${className}`}
       aria-label={config.name}
       id={`book-${event}`}
     >
       <div className="container py-12 lg:py-16">
         {!compact ? (
           <div className="mx-auto mb-8 max-w-3xl text-center">
-            <span className="luxury-accent-line mx-auto" aria-hidden="true" />
-            <h2 className="font-display mt-4 text-3xl font-semibold text-[#0f1419] lg:text-4xl">
+            <h2 className="font-display text-3xl font-semibold text-[#1c1612] lg:text-4xl">
               {config.heading}
             </h2>
             <p className="mx-auto mt-3 max-w-2xl text-lg text-gray-600">

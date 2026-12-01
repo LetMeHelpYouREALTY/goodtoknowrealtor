@@ -1,13 +1,14 @@
 import { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
+import { PageHero } from '@/components/ui/PageHero';
 import { RealScoutOfficeWidget } from '@/components/RealScout/RealScoutOfficeWidget';
 
 export const metadata: Metadata = {
   alternates: { canonical: '/luxury/virtual-tours' },
   title: 'Luxury Home Virtual Tours Las Vegas | Dr. Jan Duffy',
   description:
-    '3D and video walkthroughs for Las Vegas luxury listings with Dr. Jan Duffy, Good To Know REALTOR® at Berkshire Hathaway HomeServices Nevada Properties. 702-500-1955.',
+    '3D and video walkthroughs for Las Vegas luxury listings with Dr. Jan Duffy, Good To Know REALTOR®. 702-500-1955.',
   keywords: 'luxury virtual tours Las Vegas, 360 property tours, virtual walkthroughs, interactive property tours, luxury home tours',
   openGraph: {
     title: 'Luxury Home Virtual Tours Las Vegas | Dr. Jan Duffy',
@@ -20,37 +21,11 @@ export const metadata: Metadata = {
 export default function LuxuryVirtualToursPage() {
   return (
     <div className='min-h-screen bg-white'>
-      {/* Hero Section */}
-      <section className='bg-gradient-to-br from-gray-900 to-gray-800 text-white py-20'>
-        <div className='container mx-auto px-4'>
-          <div className='max-w-4xl mx-auto text-center'>
-            <h1 className='text-5xl font-bold mb-6'>
-              Luxury Home Virtual Tours for Las Vegas Buyers
-            </h1>
-            <p className='text-xl text-gray-300 mb-8'>
-              Dr. Jan Duffy pairs Matterport-style walkthroughs with live video tours so out-of-state buyers can shortlist Summerlin and Henderson estates before flying in. Call or text 702-500-1955.
-            </p>
-            <div className='flex flex-col sm:flex-row gap-4 justify-center'>
-              <Link
-                href='/contact'
-                className='bg-amber-600 text-white px-8 py-4 rounded-lg font-semibold hover:bg-amber-700 transition-colors'
-              >
-                Start Virtual Tour
-              </Link>
-              <Link
-                href='/luxury'
-                className='border border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-gray-900 transition-colors'
-              >
-                Explore All Luxury Properties
-              </Link>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <RealScoutOfficeWidget compact />
-
-      {/* Virtual Tour Benefits */}
+      <PageHero
+        title={"Luxury Home Virtual Tours for Las Vegas Buyers"}
+        subtitle={"Dr. Jan Duffy pairs Matterport-style walkthroughs with live video tours so out-of-state buyers can shortlist Summerlin and Henderson estates before flying in. Call or text 702-500-1955."}
+      />
+{/* Virtual Tour Benefits */}
       <section className='py-20 bg-white'>
         <div className='container mx-auto px-4'>
           <div className='max-w-6xl mx-auto'>
@@ -65,11 +40,8 @@ export default function LuxuryVirtualToursPage() {
 
             <div className='grid md:grid-cols-3 gap-8 mb-16'>
               <div className='text-center p-6 bg-gray-50 rounded-lg'>
-                <div className='w-16 h-16 bg-amber-600 rounded-full flex items-center justify-center mx-auto mb-4'>
-                  <svg className='w-8 h-8 text-white' fill='none' stroke='currentColor' viewBox='0 0 24 24'>
-                    <path strokeLinecap='round' strokeLinejoin='round' strokeWidth={2} d='M15 12a3 3 0 11-6 0 3 3 0 016 0z' />
-                    <path strokeLinecap='round' strokeLinejoin='round' strokeWidth={2} d='M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z' />
-                  </svg>
+                <div className='mx-auto mb-4 flex h-16 w-16 items-center justify-center'>
+                  <Image src='/images/dr-jan-duffy-brand-seal.png' alt='Dr. Jan Duffy Good To Know REALTOR brand seal' width={64} height={64} className='h-16 w-16 rounded-full object-cover' />
                 </div>
                 <h3 className='text-xl font-semibold text-gray-900 mb-3'>360° Immersion</h3>
                 <p className='text-gray-600'>
@@ -79,10 +51,8 @@ export default function LuxuryVirtualToursPage() {
               </div>
 
               <div className='text-center p-6 bg-gray-50 rounded-lg'>
-                <div className='w-16 h-16 bg-amber-600 rounded-full flex items-center justify-center mx-auto mb-4'>
-                  <svg className='w-8 h-8 text-white' fill='none' stroke='currentColor' viewBox='0 0 24 24'>
-                    <path strokeLinecap='round' strokeLinejoin='round' strokeWidth={2} d='M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z' />
-                  </svg>
+                <div className='mx-auto mb-4 flex h-16 w-16 items-center justify-center'>
+                  <Image src='/images/dr-jan-duffy-brand-seal.png' alt='Dr. Jan Duffy Good To Know REALTOR brand seal' width={64} height={64} className='h-16 w-16 rounded-full object-cover' />
                 </div>
                 <h3 className='text-xl font-semibold text-gray-900 mb-3'>Convenience</h3>
                 <p className='text-gray-600'>
@@ -92,10 +62,8 @@ export default function LuxuryVirtualToursPage() {
               </div>
 
               <div className='text-center p-6 bg-gray-50 rounded-lg'>
-                <div className='w-16 h-16 bg-amber-600 rounded-full flex items-center justify-center mx-auto mb-4'>
-                  <svg className='w-8 h-8 text-white' fill='none' stroke='currentColor' viewBox='0 0 24 24'>
-                    <path strokeLinecap='round' strokeLinejoin='round' strokeWidth={2} d='M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z' />
-                  </svg>
+                <div className='mx-auto mb-4 flex h-16 w-16 items-center justify-center'>
+                  <Image src='/images/dr-jan-duffy-brand-seal.png' alt='Dr. Jan Duffy Good To Know REALTOR brand seal' width={64} height={64} className='h-16 w-16 rounded-full object-cover' />
                 </div>
                 <h3 className='text-xl font-semibold text-gray-900 mb-3'>Detailed Analysis</h3>
                 <p className='text-gray-600'>
@@ -143,7 +111,7 @@ export default function LuxuryVirtualToursPage() {
             <div className='grid md:grid-cols-2 lg:grid-cols-3 gap-8'>
               <div className='bg-white rounded-lg shadow-lg overflow-hidden'>
                 <Image
-                  src='https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80'
+                  src='/images/sections/henderson-home.jpg'
                   alt='360° virtual tour'
                   width={400}
                   height={250}
@@ -157,7 +125,7 @@ export default function LuxuryVirtualToursPage() {
                   </p>
                   <Link
                     href='/contact'
-                    className='text-amber-600 font-semibold hover:text-amber-700'
+                    className='text-[#8f3d2c] font-semibold hover:text-[#8f3d2c]'
                   >
                     Experience 360° Tour →
                   </Link>
@@ -166,7 +134,7 @@ export default function LuxuryVirtualToursPage() {
 
               <div className='bg-white rounded-lg shadow-lg overflow-hidden'>
                 <Image
-                  src='https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80'
+                  src='/images/sections/las-vegas-valley.jpg'
                   alt='Interactive walkthrough'
                   width={400}
                   height={250}
@@ -180,7 +148,7 @@ export default function LuxuryVirtualToursPage() {
                   </p>
                   <Link
                     href='/contact'
-                    className='text-amber-600 font-semibold hover:text-amber-700'
+                    className='text-[#8f3d2c] font-semibold hover:text-[#8f3d2c]'
                   >
                     Start Interactive Tour →
                   </Link>
@@ -189,7 +157,7 @@ export default function LuxuryVirtualToursPage() {
 
               <div className='bg-white rounded-lg shadow-lg overflow-hidden'>
                 <Image
-                  src='https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80'
+                  src='/images/sections/las-vegas-valley.jpg'
                   alt='Video property tour'
                   width={400}
                   height={250}
@@ -203,7 +171,7 @@ export default function LuxuryVirtualToursPage() {
                   </p>
                   <Link
                     href='/contact'
-                    className='text-amber-600 font-semibold hover:text-amber-700'
+                    className='text-[#8f3d2c] font-semibold hover:text-[#8f3d2c]'
                   >
                     Watch Video Tour →
                   </Link>
@@ -231,7 +199,7 @@ export default function LuxuryVirtualToursPage() {
                 
                 <div className='space-y-4'>
                   <div className='flex items-start'>
-                    <div className='w-6 h-6 bg-amber-600 rounded-full flex items-center justify-center mr-4 mt-1'>
+                    <div className='w-6 h-6 bg-[#1c1612] rounded-full flex items-center justify-center mr-4 mt-1'>
                       <svg className='w-3 h-3 text-white' fill='currentColor' viewBox='0 0 20 20'>
                         <path fillRule='evenodd' d='M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z' clipRule='evenodd' />
                       </svg>
@@ -246,7 +214,7 @@ export default function LuxuryVirtualToursPage() {
                   </div>
 
                   <div className='flex items-start'>
-                    <div className='w-6 h-6 bg-amber-600 rounded-full flex items-center justify-center mr-4 mt-1'>
+                    <div className='w-6 h-6 bg-[#1c1612] rounded-full flex items-center justify-center mr-4 mt-1'>
                       <svg className='w-3 h-3 text-white' fill='currentColor' viewBox='0 0 20 20'>
                         <path fillRule='evenodd' d='M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z' clipRule='evenodd' />
                       </svg>
@@ -261,7 +229,7 @@ export default function LuxuryVirtualToursPage() {
                   </div>
 
                   <div className='flex items-start'>
-                    <div className='w-6 h-6 bg-amber-600 rounded-full flex items-center justify-center mr-4 mt-1'>
+                    <div className='w-6 h-6 bg-[#1c1612] rounded-full flex items-center justify-center mr-4 mt-1'>
                       <svg className='w-3 h-3 text-white' fill='currentColor' viewBox='0 0 20 20'>
                         <path fillRule='evenodd' d='M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z' clipRule='evenodd' />
                       </svg>
@@ -279,7 +247,7 @@ export default function LuxuryVirtualToursPage() {
 
               <div className='relative'>
                 <Image
-                  src='https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80'
+                  src='/images/sections/henderson-home.jpg'
                   alt='Virtual tour technology setup'
                   width={600}
                   height={400}
@@ -315,25 +283,25 @@ export default function LuxuryVirtualToursPage() {
                 <h3 className='text-2xl font-semibold text-gray-900 mb-4'>Tour Creation Process</h3>
                 <ul className='space-y-3 text-gray-600'>
                   <li className='flex items-start'>
-                    <svg className='w-5 h-5 text-amber-600 mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
+                    <svg className='w-5 h-5 text-[#8f3d2c] mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
                       <path fillRule='evenodd' d='M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z' clipRule='evenodd' />
                     </svg>
                     Professional photography and videography
                   </li>
                   <li className='flex items-start'>
-                    <svg className='w-5 h-5 text-amber-600 mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
+                    <svg className='w-5 h-5 text-[#8f3d2c] mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
                       <path fillRule='evenodd' d='M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z' clipRule='evenodd' />
                     </svg>
                     High-resolution 360° image capture
                   </li>
                   <li className='flex items-start'>
-                    <svg className='w-5 h-5 text-amber-600 mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
+                    <svg className='w-5 h-5 text-[#8f3d2c] mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
                       <path fillRule='evenodd' d='M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z' clipRule='evenodd' />
                     </svg>
                     Interactive hotspot integration
                   </li>
                   <li className='flex items-start'>
-                    <svg className='w-5 h-5 text-amber-600 mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
+                    <svg className='w-5 h-5 text-[#8f3d2c] mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
                       <path fillRule='evenodd' d='M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z' clipRule='evenodd' />
                     </svg>
                     Quality assurance and optimization
@@ -345,25 +313,25 @@ export default function LuxuryVirtualToursPage() {
                 <h3 className='text-2xl font-semibold text-gray-900 mb-4'>Viewing Experience</h3>
                 <ul className='space-y-3 text-gray-600'>
                   <li className='flex items-start'>
-                    <svg className='w-5 h-5 text-amber-600 mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
+                    <svg className='w-5 h-5 text-[#8f3d2c] mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
                       <path fillRule='evenodd' d='M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z' clipRule='evenodd' />
                     </svg>
                     Easy navigation and controls
                   </li>
                   <li className='flex items-start'>
-                    <svg className='w-5 h-5 text-amber-600 mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
+                    <svg className='w-5 h-5 text-[#8f3d2c] mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
                       <path fillRule='evenodd' d='M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z' clipRule='evenodd' />
                     </svg>
                     Detailed property information
                   </li>
                   <li className='flex items-start'>
-                    <svg className='w-5 h-5 text-amber-600 mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
+                    <svg className='w-5 h-5 text-[#8f3d2c] mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
                       <path fillRule='evenodd' d='M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z' clipRule='evenodd' />
                     </svg>
                     Multiple viewing modes
                   </li>
                   <li className='flex items-start'>
-                    <svg className='w-5 h-5 text-amber-600 mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
+                    <svg className='w-5 h-5 text-[#8f3d2c] mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
                       <path fillRule='evenodd' d='M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z' clipRule='evenodd' />
                     </svg>
                     Share and bookmark functionality
@@ -376,7 +344,7 @@ export default function LuxuryVirtualToursPage() {
       </section>
 
       {/* CTA Section */}
-      <section className='py-20 bg-amber-600'>
+      <section className='py-20 bg-[#1c1612]'>
         <div className='container mx-auto px-4'>
           <div className='max-w-4xl mx-auto text-center text-white'>
             <h2 className='text-4xl font-bold mb-6'>
@@ -384,18 +352,18 @@ export default function LuxuryVirtualToursPage() {
             </h2>
             <p className='text-xl mb-8 opacity-90'>
               Let Dr. Jan Duffy guide you through immersive virtual tours 
-              of Las Vegas&apos; most exclusive luxury properties.
+              of Las Vegas' most exclusive luxury properties.
             </p>
             <div className='flex flex-col sm:flex-row gap-4 justify-center'>
               <Link
-                href='/contact'
-                className='bg-white text-amber-600 px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-colors'
+                href='#book-market'
+                className='bg-white text-[#8f3d2c] px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-colors'
               >
                 Schedule Virtual Tour
               </Link>
               <Link
                 href='/luxury'
-                className='border border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-amber-600 transition-colors'
+                className='border border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-[#8f3d2c] transition-colors'
               >
                 Explore All Luxury Properties
               </Link>

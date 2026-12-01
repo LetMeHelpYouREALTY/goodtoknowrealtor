@@ -130,7 +130,7 @@ async function fetchPostsViaScraping(): Promise<BlogPost[]> {
             date: new Date().toISOString(),
             author: 'BHHS California Properties',
             image:
-              'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2073&q=80',
+              '/images/sections/summerlin-estate.jpg',
             imageAlt: title,
             originalUrl: url.startsWith('http')
               ? url
@@ -197,7 +197,7 @@ function parseScrapedPost(
   // If still no image, use a default real estate image
   if (!image) {
     image =
-      'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2073&q=80';
+      '/images/sections/summerlin-estate.jpg';
   }
 
   const imageAlt = img.attr('alt') || title;
@@ -308,15 +308,15 @@ function generateSampleBlogPosts(): BlogPost[] {
         <h3>Key Market Statistics</h3>
         <ul>
           <li>Median home price: $450,000 (up 3.2% from last year)</li>
-          <li>Average days on market: 28 days</li>
-          <li>Inventory levels: 2.1 months supply</li>
+          <li>Average time to sell: 28 days</li>
+          <li>Homes available: about 2.1 months of supply</li>
           <li>New listings: 1,247 (up 8% from December)</li>
         </ul>
         
         <h3>What This Means for You</h3>
         <p>For <strong>buyers</strong>: The market offers good opportunities with reasonable pricing and a decent selection of homes. Interest rates have stabilized, making it a good time to secure financing.</p>
         
-        <p>For <strong>sellers</strong>: Homes are selling quickly when priced correctly. The low inventory means less competition, but buyers are still discerning about value.</p>
+        <p>For <strong>sellers</strong>: Homes are selling quickly when priced correctly. Fewer homes for sale means less competition, but buyers are still discerning about value.</p>
         
         <p>As your trusted Las Vegas real estate expert, I'm here to help you navigate this market successfully. Whether you're buying your first home, upgrading, or downsizing, I'll provide the guidance and expertise you need.</p>
       `,
@@ -634,7 +634,7 @@ function generateSampleBlogPosts(): BlogPost[] {
       author: 'Dr. Jan Duffy',
       image:
         'https://www.bhhscp.com/content/dam/bhhs/web-images/good-to-know/general/the-state-of-housing-invento',
-      imageAlt: 'State of Housing Inventory',
+      imageAlt: 'Homes available in the housing market',
       originalUrl:
         'https://www.bhhscp.com/blog/berkshire-hathaway-homeservices-trusted-real-estate-partner',
       categories: ['Company News', 'Services'],
@@ -689,7 +689,7 @@ function generateSampleBlogPosts(): BlogPost[] {
             <p>Las Vegas luxury real estate offers strong investment opportunities:</p>
             <ul>
               <li>Consistent appreciation in premier locations</li>
-              <li>Limited inventory in communities</li>
+              <li>Fewer homes for sale in top communities</li>
               <li>International buyer interest</li>
               <li>No state income tax advantage</li>
               <li>Growing luxury market demand</li>
@@ -699,7 +699,7 @@ function generateSampleBlogPosts(): BlogPost[] {
             <p>Luxury real estate requires specialized expertise and discretion. As a certified luxury home marketing specialist, I provide:</p>
             <ul>
               <li>Confidential representation and privacy</li>
-              <li>Access to off-market opportunities</li>
+              <li>Access to private home opportunities</li>
               <li>International marketing and networking</li>
               <li>Comprehensive market analysis</li>
               <li>White-glove service throughout the process</li>

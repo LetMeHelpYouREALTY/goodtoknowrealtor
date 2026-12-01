@@ -45,7 +45,7 @@ export default function PrivacyPolicyPage() {
                 unauthorized access, alteration, disclosure, or destruction.
               </p>
 
-              <h2 className='text-2xl font-semibold text-gray-900 mb-4'>Contact Us</h2>
+              <h2 className='text-2xl font-semibold text-gray-900 mb-4'>Book Consultation</h2>
               <p className='text-gray-600 mb-6'>
                 If you have any questions about this Privacy Policy, please contact us at:
               </p>

@@ -1,13 +1,14 @@
 import { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
+import { PageHero } from '@/components/ui/PageHero';
 import { RealScoutOfficeWidget } from '@/components/RealScout/RealScoutOfficeWidget';
 
 export const metadata: Metadata = {
   alternates: { canonical: '/luxury/land' },
   title: 'Luxury Land & Custom Lots Summerlin & Las Vegas | Dr. Jan Duffy',
   description:
-    'Premium custom-home lots and land investments in Summerlin, Henderson, and Las Vegas with Dr. Jan Duffy, Good To Know REALTOR® at Berkshire Hathaway HomeServices Nevada Properties. 702-500-1955.',
+    'Premium custom-home lots and land investments in Summerlin, Henderson, and Las Vegas with Dr. Jan Duffy, Good To Know REALTOR®. 702-500-1955.',
   keywords: 'luxury land Las Vegas, land for sale, premium lots, custom home sites, investment land, Las Vegas land',
   openGraph: {
     title: 'Luxury Land & Custom Lots Las Vegas | Dr. Jan Duffy',
@@ -20,37 +21,11 @@ export const metadata: Metadata = {
 export default function LuxuryLandPage() {
   return (
     <div className='min-h-screen bg-white'>
-      {/* Hero Section */}
-      <section className='bg-gradient-to-br from-gray-900 to-gray-800 text-white py-20'>
-        <div className='container mx-auto px-4'>
-          <div className='max-w-4xl mx-auto text-center'>
-            <h1 className='text-5xl font-bold mb-6'>
-              Luxury Land & Custom Home Lots in Summerlin & Las Vegas
-            </h1>
-            <p className='text-xl text-gray-300 mb-8'>
-              Dr. Jan Duffy vets zoning, utility access, and slope before you buy dirt for a custom estate—common in Summerlin, MacDonald Highlands, and select valley enclaves. Call or text 702-500-1955.
-            </p>
-            <div className='flex flex-col sm:flex-row gap-4 justify-center'>
-              <Link
-                href='/contact'
-                className='bg-amber-600 text-white px-8 py-4 rounded-lg font-semibold hover:bg-amber-700 transition-colors'
-              >
-                View Available Land
-              </Link>
-              <Link
-                href='/luxury'
-                className='border border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-gray-900 transition-colors'
-              >
-                Explore All Luxury Properties
-              </Link>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <RealScoutOfficeWidget compact />
-
-      {/* Land Investment Benefits */}
+      <PageHero
+        title={"Luxury Land & Custom Home Lots in Summerlin & Las Vegas"}
+        subtitle={"Dr. Jan Duffy vets zoning, utility access, and slope before you buy dirt for a custom estate—common in Summerlin, MacDonald Highlands, and select valley enclaves. Call or text 702-500-1955."}
+      />
+{/* Land Investment Benefits */}
       <section className='py-20 bg-white'>
         <div className='container mx-auto px-4'>
           <div className='max-w-6xl mx-auto'>
@@ -65,10 +40,8 @@ export default function LuxuryLandPage() {
 
             <div className='grid md:grid-cols-3 gap-8 mb-16'>
               <div className='text-center p-6 bg-gray-50 rounded-lg'>
-                <div className='w-16 h-16 bg-amber-600 rounded-full flex items-center justify-center mx-auto mb-4'>
-                  <svg className='w-8 h-8 text-white' fill='none' stroke='currentColor' viewBox='0 0 24 24'>
-                    <path strokeLinecap='round' strokeLinejoin='round' strokeWidth={2} d='M13 10V3L4 14h7v7l9-11h-7z' />
-                  </svg>
+                <div className='mx-auto mb-4 flex h-16 w-16 items-center justify-center'>
+                  <Image src='/images/dr-jan-duffy-brand-seal.png' alt='Dr. Jan Duffy Good To Know REALTOR brand seal' width={64} height={64} className='h-16 w-16 rounded-full object-cover' />
                 </div>
                 <h3 className='text-xl font-semibold text-gray-900 mb-3'>Appreciation Potential</h3>
                 <p className='text-gray-600'>
@@ -78,10 +51,8 @@ export default function LuxuryLandPage() {
               </div>
 
               <div className='text-center p-6 bg-gray-50 rounded-lg'>
-                <div className='w-16 h-16 bg-amber-600 rounded-full flex items-center justify-center mx-auto mb-4'>
-                  <svg className='w-8 h-8 text-white' fill='none' stroke='currentColor' viewBox='0 0 24 24'>
-                    <path strokeLinecap='round' strokeLinejoin='round' strokeWidth={2} d='M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4' />
-                  </svg>
+                <div className='mx-auto mb-4 flex h-16 w-16 items-center justify-center'>
+                  <Image src='/images/dr-jan-duffy-brand-seal.png' alt='Dr. Jan Duffy Good To Know REALTOR brand seal' width={64} height={64} className='h-16 w-16 rounded-full object-cover' />
                 </div>
                 <h3 className='text-xl font-semibold text-gray-900 mb-3'>Custom Development</h3>
                 <p className='text-gray-600'>
@@ -91,14 +62,12 @@ export default function LuxuryLandPage() {
               </div>
 
               <div className='text-center p-6 bg-gray-50 rounded-lg'>
-                <div className='w-16 h-16 bg-amber-600 rounded-full flex items-center justify-center mx-auto mb-4'>
-                  <svg className='w-8 h-8 text-white' fill='none' stroke='currentColor' viewBox='0 0 24 24'>
-                    <path strokeLinecap='round' strokeLinejoin='round' strokeWidth={2} d='M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z' />
-                  </svg>
+                <div className='mx-auto mb-4 flex h-16 w-16 items-center justify-center'>
+                  <Image src='/images/dr-jan-duffy-brand-seal.png' alt='Dr. Jan Duffy Good To Know REALTOR brand seal' width={64} height={64} className='h-16 w-16 rounded-full object-cover' />
                 </div>
                 <h3 className='text-xl font-semibold text-gray-900 mb-3'>Tax Advantages</h3>
                 <p className='text-gray-600'>
-                  Nevada&apos;s tax-friendly environment with no state income tax 
+                  Nevada's tax-friendly environment with no state income tax 
                   provides significant advantages for land investors.
                 </p>
               </div>
@@ -117,7 +86,7 @@ export default function LuxuryLandPage() {
               </h2>
               <p className='text-xl text-gray-600 max-w-3xl mx-auto'>
                 Discover our curated selection of premium land lots perfect for 
-                custom home development in Las Vegas&apos; most desirable locations.
+                custom home development in Las Vegas' most desirable locations.
               </p>
             </div>
 
@@ -131,7 +100,7 @@ export default function LuxuryLandPage() {
           <div className='max-w-6xl mx-auto'>
             <div className='text-center mb-16'>
               <h2 className='text-4xl font-bold text-gray-900 mb-4'>
-                Las Vegas&apos; Most Sought-After Land Areas
+                Las Vegas' Most Sought-After Land Areas
               </h2>
               <p className='text-xl text-gray-600 max-w-3xl mx-auto'>
                 From master-planned communities to exclusive hillside locations, 
@@ -142,7 +111,7 @@ export default function LuxuryLandPage() {
             <div className='grid md:grid-cols-2 lg:grid-cols-3 gap-8'>
               <div className='bg-white rounded-lg shadow-lg overflow-hidden'>
                 <Image
-                  src='https://images.unsplash.com/photo-1500382017468-9049fed747ef?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80'
+                  src='/images/sections/master-planned.jpg'
                   alt='Summerlin land development'
                   width={400}
                   height={250}
@@ -156,7 +125,7 @@ export default function LuxuryLandPage() {
                   </p>
                   <Link
                     href='/areas/summerlin'
-                    className='text-amber-600 font-semibold hover:text-amber-700'
+                    className='text-[#8f3d2c] font-semibold hover:text-[#8f3d2c]'
                   >
                     Explore Summerlin Land →
                   </Link>
@@ -165,7 +134,7 @@ export default function LuxuryLandPage() {
 
               <div className='bg-white rounded-lg shadow-lg overflow-hidden'>
                 <Image
-                  src='https://images.unsplash.com/photo-1441974231531-c6227db76b6e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80'
+                  src='/images/sections/master-planned.jpg'
                   alt='Henderson hillside land'
                   width={400}
                   height={250}
@@ -179,7 +148,7 @@ export default function LuxuryLandPage() {
                   </p>
                   <Link
                     href='/areas/henderson'
-                    className='text-amber-600 font-semibold hover:text-amber-700'
+                    className='text-[#8f3d2c] font-semibold hover:text-[#8f3d2c]'
                   >
                     Explore Henderson Land →
                   </Link>
@@ -188,7 +157,7 @@ export default function LuxuryLandPage() {
 
               <div className='bg-white rounded-lg shadow-lg overflow-hidden'>
                 <Image
-                  src='https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80'
+                  src='/images/sections/las-vegas-valley.jpg'
                   alt='North Las Vegas development'
                   width={400}
                   height={250}
@@ -202,7 +171,7 @@ export default function LuxuryLandPage() {
                   </p>
                   <Link
                     href='/areas/north-las-vegas'
-                    className='text-amber-600 font-semibold hover:text-amber-700'
+                    className='text-[#8f3d2c] font-semibold hover:text-[#8f3d2c]'
                   >
                     Explore North Las Vegas Land →
                   </Link>
@@ -230,7 +199,7 @@ export default function LuxuryLandPage() {
                 
                 <div className='space-y-4'>
                   <div className='flex items-start'>
-                    <div className='w-6 h-6 bg-amber-600 rounded-full flex items-center justify-center mr-4 mt-1'>
+                    <div className='w-6 h-6 bg-[#1c1612] rounded-full flex items-center justify-center mr-4 mt-1'>
                       <span className='text-white text-sm font-bold'>1</span>
                     </div>
                     <div>
@@ -242,7 +211,7 @@ export default function LuxuryLandPage() {
                   </div>
 
                   <div className='flex items-start'>
-                    <div className='w-6 h-6 bg-amber-600 rounded-full flex items-center justify-center mr-4 mt-1'>
+                    <div className='w-6 h-6 bg-[#1c1612] rounded-full flex items-center justify-center mr-4 mt-1'>
                       <span className='text-white text-sm font-bold'>2</span>
                     </div>
                     <div>
@@ -254,7 +223,7 @@ export default function LuxuryLandPage() {
                   </div>
 
                   <div className='flex items-start'>
-                    <div className='w-6 h-6 bg-amber-600 rounded-full flex items-center justify-center mr-4 mt-1'>
+                    <div className='w-6 h-6 bg-[#1c1612] rounded-full flex items-center justify-center mr-4 mt-1'>
                       <span className='text-white text-sm font-bold'>3</span>
                     </div>
                     <div>
@@ -266,7 +235,7 @@ export default function LuxuryLandPage() {
                   </div>
 
                   <div className='flex items-start'>
-                    <div className='w-6 h-6 bg-amber-600 rounded-full flex items-center justify-center mr-4 mt-1'>
+                    <div className='w-6 h-6 bg-[#1c1612] rounded-full flex items-center justify-center mr-4 mt-1'>
                       <span className='text-white text-sm font-bold'>4</span>
                     </div>
                     <div>
@@ -281,7 +250,7 @@ export default function LuxuryLandPage() {
 
               <div className='relative'>
                 <Image
-                  src='https://images.unsplash.com/photo-1582407947304-fd86f028f716?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80'
+                  src='/images/sections/investment-home.jpg'
                   alt='Custom home construction on luxury land'
                   width={600}
                   height={400}
@@ -317,25 +286,25 @@ export default function LuxuryLandPage() {
                 <h3 className='text-2xl font-semibold text-gray-900 mb-4'>Location Factors</h3>
                 <ul className='space-y-3 text-gray-600'>
                   <li className='flex items-start'>
-                    <svg className='w-5 h-5 text-amber-600 mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
+                    <svg className='w-5 h-5 text-[#8f3d2c] mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
                       <path fillRule='evenodd' d='M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z' clipRule='evenodd' />
                     </svg>
                     Proximity to amenities and services
                   </li>
                   <li className='flex items-start'>
-                    <svg className='w-5 h-5 text-amber-600 mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
+                    <svg className='w-5 h-5 text-[#8f3d2c] mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
                       <path fillRule='evenodd' d='M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z' clipRule='evenodd' />
                     </svg>
                     School district quality and ratings
                   </li>
                   <li className='flex items-start'>
-                    <svg className='w-5 h-5 text-amber-600 mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
+                    <svg className='w-5 h-5 text-[#8f3d2c] mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
                       <path fillRule='evenodd' d='M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z' clipRule='evenodd' />
                     </svg>
                     Future development plans in the area
                   </li>
                   <li className='flex items-start'>
-                    <svg className='w-5 h-5 text-amber-600 mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
+                    <svg className='w-5 h-5 text-[#8f3d2c] mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
                       <path fillRule='evenodd' d='M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z' clipRule='evenodd' />
                     </svg>
                     Transportation and infrastructure access
@@ -347,25 +316,25 @@ export default function LuxuryLandPage() {
                 <h3 className='text-2xl font-semibold text-gray-900 mb-4'>Development Factors</h3>
                 <ul className='space-y-3 text-gray-600'>
                   <li className='flex items-start'>
-                    <svg className='w-5 h-5 text-amber-600 mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
+                    <svg className='w-5 h-5 text-[#8f3d2c] mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
                       <path fillRule='evenodd' d='M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z' clipRule='evenodd' />
                     </svg>
                     Zoning regulations and restrictions
                   </li>
                   <li className='flex items-start'>
-                    <svg className='w-5 h-5 text-amber-600 mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
+                    <svg className='w-5 h-5 text-[#8f3d2c] mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
                       <path fillRule='evenodd' d='M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z' clipRule='evenodd' />
                     </svg>
                     Utility availability and connection costs
                   </li>
                   <li className='flex items-start'>
-                    <svg className='w-5 h-5 text-amber-600 mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
+                    <svg className='w-5 h-5 text-[#8f3d2c] mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
                       <path fillRule='evenodd' d='M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z' clipRule='evenodd' />
                     </svg>
                     Soil conditions and environmental factors
                   </li>
                   <li className='flex items-start'>
-                    <svg className='w-5 h-5 text-amber-600 mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
+                    <svg className='w-5 h-5 text-[#8f3d2c] mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
                       <path fillRule='evenodd' d='M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z' clipRule='evenodd' />
                     </svg>
                     HOA requirements and community guidelines
@@ -378,7 +347,7 @@ export default function LuxuryLandPage() {
       </section>
 
       {/* CTA Section */}
-      <section className='py-20 bg-amber-600'>
+      <section className='py-20 bg-[#1c1612]'>
         <div className='container mx-auto px-4'>
           <div className='max-w-4xl mx-auto text-center text-white'>
             <h2 className='text-4xl font-bold mb-6'>
@@ -390,14 +359,14 @@ export default function LuxuryLandPage() {
             </p>
             <div className='flex flex-col sm:flex-row gap-4 justify-center'>
               <Link
-                href='/contact'
-                className='bg-white text-amber-600 px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-colors'
+                href='#book-market'
+                className='bg-white text-[#8f3d2c] px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-colors'
               >
                 Schedule Land Consultation
               </Link>
               <Link
                 href='/luxury'
-                className='border border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-amber-600 transition-colors'
+                className='border border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-[#8f3d2c] transition-colors'
               >
                 Explore All Luxury Properties
               </Link>

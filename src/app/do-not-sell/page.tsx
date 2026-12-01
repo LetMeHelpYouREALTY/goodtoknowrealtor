@@ -51,7 +51,7 @@ export default function DoNotSellPage() {
                 <li>Comply with legal obligations</li>
               </ul>
 
-              <h2 className='text-2xl font-semibold text-gray-900 mb-4'>Contact Us</h2>
+              <h2 className='text-2xl font-semibold text-gray-900 mb-4'>Book Consultation</h2>
               <p className='text-gray-600 mb-6'>
                 If you have any questions about our privacy practices or wish to exercise your privacy rights, 
                 please contact us:

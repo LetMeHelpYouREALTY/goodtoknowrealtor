@@ -1,13 +1,14 @@
 import { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
+import { PageHero } from '@/components/ui/PageHero';
 import { RealScoutOfficeWidget } from '@/components/RealScout/RealScoutOfficeWidget';
 
 export const metadata: Metadata = {
   alternates: { canonical: '/luxury/condos' },
   title: 'Luxury Condos & High-Rises Las Vegas Strip & Valley | Dr. Jan Duffy',
   description:
-    'Las Vegas luxury condos and high-rise residences with Dr. Jan Duffy, Good To Know REALTOR® at Berkshire Hathaway HomeServices Nevada Properties. Strip and valley towers. 702-500-1955.',
+    'Las Vegas luxury condos and high-rise residences with Dr. Jan Duffy, Good To Know REALTOR®. Strip and valley towers. 702-500-1955.',
   keywords: 'luxury condos Las Vegas, high-rise condos, luxury condominiums, Las Vegas condos, premium condos, luxury high-rise',
   openGraph: {
     title: 'Luxury Condos & High-Rises Las Vegas | Dr. Jan Duffy',
@@ -20,37 +21,11 @@ export const metadata: Metadata = {
 export default function LuxuryCondosPage() {
   return (
     <div className='min-h-screen bg-white'>
-      {/* Hero Section */}
-      <section className='bg-gradient-to-br from-gray-900 to-gray-800 text-white py-20'>
-        <div className='container mx-auto px-4'>
-          <div className='max-w-4xl mx-auto text-center'>
-            <h1 className='text-5xl font-bold mb-6'>
-              Luxury Condos & High-Rise Living on the Las Vegas Strip & Valley
-            </h1>
-            <p className='text-xl text-gray-300 mb-8'>
-              Dr. Jan Duffy helps buyers compare tower amenities, HOA reserves, and view premiums—on the Strip, in Summerlin-adjacent towers, and select Henderson addresses. Call or text 702-500-1955.
-            </p>
-            <div className='flex flex-col sm:flex-row gap-4 justify-center'>
-              <Link
-                href='/contact'
-                className='bg-amber-600 text-white px-8 py-4 rounded-lg font-semibold hover:bg-amber-700 transition-colors'
-              >
-                View Available Condos
-              </Link>
-              <Link
-                href='/luxury'
-                className='border border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-gray-900 transition-colors'
-              >
-                Explore All Luxury Properties
-              </Link>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <RealScoutOfficeWidget compact />
-
-      {/* Luxury Condo Features */}
+      <PageHero
+        title={"Luxury Condos & High-Rise Living on the Las Vegas Strip & Valley"}
+        subtitle={"Dr. Jan Duffy helps buyers compare tower amenities, HOA reserves, and view premiums—on the Strip, in Summerlin-adjacent towers, and select Henderson addresses. Call or text 702-500-1955."}
+      />
+{/* Luxury Condo Features */}
       <section className='py-20 bg-white'>
         <div className='container mx-auto px-4'>
           <div className='max-w-6xl mx-auto'>
@@ -65,10 +40,8 @@ export default function LuxuryCondosPage() {
 
             <div className='grid md:grid-cols-3 gap-8 mb-16'>
               <div className='text-center p-6 bg-gray-50 rounded-lg'>
-                <div className='w-16 h-16 bg-amber-600 rounded-full flex items-center justify-center mx-auto mb-4'>
-                  <svg className='w-8 h-8 text-white' fill='none' stroke='currentColor' viewBox='0 0 24 24'>
-                    <path strokeLinecap='round' strokeLinejoin='round' strokeWidth={2} d='M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4' />
-                  </svg>
+                <div className='mx-auto mb-4 flex h-16 w-16 items-center justify-center'>
+                  <Image src='/images/dr-jan-duffy-brand-seal.png' alt='Dr. Jan Duffy Good To Know REALTOR brand seal' width={64} height={64} className='h-16 w-16 rounded-full object-cover' />
                 </div>
                 <h3 className='text-xl font-semibold text-gray-900 mb-3'>Premium Amenities</h3>
                 <p className='text-gray-600'>
@@ -78,10 +51,8 @@ export default function LuxuryCondosPage() {
               </div>
 
               <div className='text-center p-6 bg-gray-50 rounded-lg'>
-                <div className='w-16 h-16 bg-amber-600 rounded-full flex items-center justify-center mx-auto mb-4'>
-                  <svg className='w-8 h-8 text-white' fill='none' stroke='currentColor' viewBox='0 0 24 24'>
-                    <path strokeLinecap='round' strokeLinejoin='round' strokeWidth={2} d='M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z' />
-                  </svg>
+                <div className='mx-auto mb-4 flex h-16 w-16 items-center justify-center'>
+                  <Image src='/images/dr-jan-duffy-brand-seal.png' alt='Dr. Jan Duffy Good To Know REALTOR brand seal' width={64} height={64} className='h-16 w-16 rounded-full object-cover' />
                 </div>
                 <h3 className='text-xl font-semibold text-gray-900 mb-3'>24/7 Security</h3>
                 <p className='text-gray-600'>
@@ -91,11 +62,8 @@ export default function LuxuryCondosPage() {
               </div>
 
               <div className='text-center p-6 bg-gray-50 rounded-lg'>
-                <div className='w-16 h-16 bg-amber-600 rounded-full flex items-center justify-center mx-auto mb-4'>
-                  <svg className='w-8 h-8 text-white' fill='none' stroke='currentColor' viewBox='0 0 24 24'>
-                    <path strokeLinecap='round' strokeLinejoin='round' strokeWidth={2} d='M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z' />
-                    <path strokeLinecap='round' strokeLinejoin='round' strokeWidth={2} d='M15 11a3 3 0 11-6 0 3 3 0 016 0z' />
-                  </svg>
+                <div className='mx-auto mb-4 flex h-16 w-16 items-center justify-center'>
+                  <Image src='/images/dr-jan-duffy-brand-seal.png' alt='Dr. Jan Duffy Good To Know REALTOR brand seal' width={64} height={64} className='h-16 w-16 rounded-full object-cover' />
                 </div>
                 <h3 className='text-xl font-semibold text-gray-900 mb-3'>Prime Locations</h3>
                 <p className='text-gray-600'>
@@ -118,7 +86,7 @@ export default function LuxuryCondosPage() {
               </h2>
               <p className='text-xl text-gray-600 max-w-3xl mx-auto'>
                 Discover our handpicked selection of the finest condos and high-rise 
-                residences in Las Vegas&apos; most prestigious locations.
+                residences in Las Vegas' most prestigious locations.
               </p>
             </div>
 
@@ -132,7 +100,7 @@ export default function LuxuryCondosPage() {
           <div className='max-w-6xl mx-auto'>
             <div className='text-center mb-16'>
               <h2 className='text-4xl font-bold text-gray-900 mb-4'>
-                Las Vegas&apos; Most Prestigious Condo Buildings
+                Las Vegas' Most Prestigious Condo Buildings
               </h2>
               <p className='text-xl text-gray-600 max-w-3xl mx-auto'>
                 From iconic Strip locations to exclusive residential towers, 
@@ -143,7 +111,7 @@ export default function LuxuryCondosPage() {
             <div className='grid md:grid-cols-2 lg:grid-cols-3 gap-8'>
               <div className='bg-white rounded-lg shadow-lg overflow-hidden'>
                 <Image
-                  src='https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80'
+                  src='/images/sections/las-vegas-valley.jpg'
                   alt='Luxury high-rise condo building'
                   width={400}
                   height={250}
@@ -157,7 +125,7 @@ export default function LuxuryCondosPage() {
                   </p>
                   <Link
                     href='/contact'
-                    className='text-amber-600 font-semibold hover:text-amber-700'
+                    className='text-[#8f3d2c] font-semibold hover:text-[#8f3d2c]'
                   >
                     View Available Units →
                   </Link>
@@ -166,7 +134,7 @@ export default function LuxuryCondosPage() {
 
               <div className='bg-white rounded-lg shadow-lg overflow-hidden'>
                 <Image
-                  src='https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80'
+                  src='/images/sections/las-vegas-valley.jpg'
                   alt='Modern luxury condo tower'
                   width={400}
                   height={250}
@@ -180,7 +148,7 @@ export default function LuxuryCondosPage() {
                   </p>
                   <Link
                     href='/contact'
-                    className='text-amber-600 font-semibold hover:text-amber-700'
+                    className='text-[#8f3d2c] font-semibold hover:text-[#8f3d2c]'
                   >
                     View Available Units →
                   </Link>
@@ -189,7 +157,7 @@ export default function LuxuryCondosPage() {
 
               <div className='bg-white rounded-lg shadow-lg overflow-hidden'>
                 <Image
-                  src='https://images.unsplash.com/photo-1582407947304-fd86f028f716?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80'
+                  src='/images/sections/investment-home.jpg'
                   alt='Contemporary condo building'
                   width={400}
                   height={250}
@@ -203,7 +171,7 @@ export default function LuxuryCondosPage() {
                   </p>
                   <Link
                     href='/contact'
-                    className='text-amber-600 font-semibold hover:text-amber-700'
+                    className='text-[#8f3d2c] font-semibold hover:text-[#8f3d2c]'
                   >
                     View Available Units →
                   </Link>
@@ -231,7 +199,7 @@ export default function LuxuryCondosPage() {
                 
                 <div className='space-y-4'>
                   <div className='flex items-start'>
-                    <div className='w-6 h-6 bg-amber-600 rounded-full flex items-center justify-center mr-4 mt-1'>
+                    <div className='w-6 h-6 bg-[#1c1612] rounded-full flex items-center justify-center mr-4 mt-1'>
                       <svg className='w-3 h-3 text-white' fill='currentColor' viewBox='0 0 20 20'>
                         <path fillRule='evenodd' d='M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z' clipRule='evenodd' />
                       </svg>
@@ -245,7 +213,7 @@ export default function LuxuryCondosPage() {
                   </div>
 
                   <div className='flex items-start'>
-                    <div className='w-6 h-6 bg-amber-600 rounded-full flex items-center justify-center mr-4 mt-1'>
+                    <div className='w-6 h-6 bg-[#1c1612] rounded-full flex items-center justify-center mr-4 mt-1'>
                       <svg className='w-3 h-3 text-white' fill='currentColor' viewBox='0 0 20 20'>
                         <path fillRule='evenodd' d='M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z' clipRule='evenodd' />
                       </svg>
@@ -259,7 +227,7 @@ export default function LuxuryCondosPage() {
                   </div>
 
                   <div className='flex items-start'>
-                    <div className='w-6 h-6 bg-amber-600 rounded-full flex items-center justify-center mr-4 mt-1'>
+                    <div className='w-6 h-6 bg-[#1c1612] rounded-full flex items-center justify-center mr-4 mt-1'>
                       <svg className='w-3 h-3 text-white' fill='currentColor' viewBox='0 0 20 20'>
                         <path fillRule='evenodd' d='M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z' clipRule='evenodd' />
                       </svg>
@@ -267,7 +235,7 @@ export default function LuxuryCondosPage() {
                     <div>
                       <h3 className='text-lg font-semibold text-gray-900 mb-2'>Tax Benefits</h3>
                       <p className='text-gray-600'>
-                        Nevada&apos;s tax-friendly environment with no state income tax benefits investors.
+                        Nevada's tax-friendly environment with no state income tax benefits investors.
                       </p>
                     </div>
                   </div>
@@ -276,7 +244,7 @@ export default function LuxuryCondosPage() {
 
               <div className='relative'>
                 <Image
-                  src='https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80'
+                  src='/images/sections/las-vegas-valley.jpg'
                   alt='Luxury condo interior with city views'
                   width={600}
                   height={400}
@@ -294,7 +262,7 @@ export default function LuxuryCondosPage() {
       </section>
 
       {/* CTA Section */}
-      <section className='py-20 bg-amber-600'>
+      <section className='py-20 bg-[#1c1612]'>
         <div className='container mx-auto px-4'>
           <div className='max-w-4xl mx-auto text-center text-white'>
             <h2 className='text-4xl font-bold mb-6'>
@@ -306,14 +274,14 @@ export default function LuxuryCondosPage() {
             </p>
             <div className='flex flex-col sm:flex-row gap-4 justify-center'>
               <Link
-                href='/contact'
-                className='bg-white text-amber-600 px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-colors'
+                href='#book-market'
+                className='bg-white text-[#8f3d2c] px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-colors'
               >
                 Schedule Private Showing
               </Link>
               <Link
                 href='/luxury'
-                className='border border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-amber-600 transition-colors'
+                className='border border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-[#8f3d2c] transition-colors'
               >
                 Explore All Luxury Properties
               </Link>

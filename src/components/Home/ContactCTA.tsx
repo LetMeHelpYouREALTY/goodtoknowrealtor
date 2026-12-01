@@ -4,7 +4,7 @@ import { PersonalizedCTA } from '@/components/ui/PersonalizedCTA';
 
 export function ContactCTA() {
   return (
-    <section className='py-20 bg-gradient-to-r from-amber-600 via-yellow-600 to-amber-600'>
+    <section className='py-20 bg-gradient-to-r from-[#1c1612] via-[#2a221c] to-[#1c1612]'>
       <div className='container'>
         {/* Personalized CTA Section */}
         <PersonalizedCTA className="bg-transparent" />

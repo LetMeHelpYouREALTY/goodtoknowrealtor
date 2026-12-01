@@ -109,7 +109,7 @@ export const securityHeaders = {
     "default-src 'self'",
     "script-src https://widgetbe.com https://*.widgetbe.com 'self' 'unsafe-inline' 'unsafe-eval' https://vercel.live https://vercel.com https://em.realscout.com https://www.realscout.com https://embed.homebotapp.com https://assets.calendly.com https://calendly.com",
     "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://assets.calendly.com",
-    "font-src 'self' https://fonts.gstatic.com https://assets.calendly.com",
+    "font-src 'self' https://fonts.gstatic.com https://assets.calendly.com https://widgetbe.com https://*.widgetbe.com",
     "img-src https://widgetbe.com https://*.widgetbe.com 'self' data: https: blob: https://em.realscout.com https://www.realscout.com https://images.unsplash.com https://assets.calendly.com https://calendly.com",
     "connect-src https://widgetbe.com https://*.widgetbe.com 'self' https://em.realscout.com https://www.realscout.com https://api.realscout.com https://*.vercel.app https://embed.homebotapp.com https://calendly.com https://*.calendly.com https://assets.calendly.com https://www.simplifyingthemarket.com",
     "frame-src https://widgetbe.com https://*.widgetbe.com 'self' https://calendly.com https://*.calendly.com https://www.simplifyingthemarket.com https://embed.homebotapp.com",

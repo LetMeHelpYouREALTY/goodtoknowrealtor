@@ -38,7 +38,7 @@ export const testimonials: Testimonial[] = [
   {
     id: 1,
     shortQuote: "Lost 3 bidding wars. Dr. Jan found us our dream Summerlin home—first offer accepted, $50K under asking.",
-    fullQuote: "After losing 3 homes to cash buyers and bidding wars, we were exhausted and ready to give up. Dr. Jan found an off-market property in Summerlin that matched our vision exactly—and negotiated our first offer accepted, $50K UNDER asking price (not over). We closed in 18 days, stress-free, and saved enough to renovate the kitchen.",
+    fullQuote: "After losing 3 homes to cash buyers and bidding wars, we were exhausted and ready to give up. Dr. Jan found an private home in Summerlin that matched our vision exactly—and negotiated our first offer accepted, $50K UNDER asking price (not over). We closed in 18 days, stress-free, and saved enough to renovate the kitchen.",
     author: "Sarah & Mike Johnson",
     location: "First-Time Homebuyers",
     community: "Summerlin - $850K Purchase",
@@ -46,7 +46,7 @@ export const testimonials: Testimonial[] = [
     propertyType: 'buyer',
     dollarAmount: '$850K ($50K under asking)',
     timeline: '18 days',
-    image: "https://images.unsplash.com/photo-1556157382-97eda2d62296?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&h=150&q=80",
+    image: "/images/sections/las-vegas-valley.jpg",
     datePublished: '2024-03-15'
   },
   {
@@ -60,7 +60,7 @@ export const testimonials: Testimonial[] = [
     propertyType: 'seller',
     dollarAmount: '$125K over asking',
     timeline: '6 days',
-    image: "https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&h=150&q=80",
+    image: "/images/sections/las-vegas-valley.jpg",
     datePublished: '2024-02-20'
   },
   {
@@ -74,13 +74,13 @@ export const testimonials: Testimonial[] = [
     propertyType: 'investor',
     dollarAmount: '$2.3M portfolio, $8,200/month',
     timeline: '2022-present',
-    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&h=150&q=80",
+    image: "/images/sections/las-vegas-valley.jpg",
     datePublished: '2024-01-10'
   },
   {
     id: 4,
-    shortQuote: "Avoided $200K+ luxury bidding wars. Dr. Jan's private network unlocked off-market Ridges property—closed at fair market value, saved $200K+.",
-    fullQuote: "Every luxury home we wanted had Bulletin of Sales posted—multiple offers, $200K+ over asking. Dr. Jan leveraged her private network to access an off-market listing in The Ridges that matched our exact specifications (mountain views, 3-car garage, pool). We negotiated directly with the seller, avoided bidding wars entirely, and closed at fair market value: $1.2M for a home that would've cost $1.4M+ in a public listing frenzy.",
+    shortQuote: "Avoided $200K+ luxury bidding wars. Dr. Jan's private network unlocked private Ridges property—closed at fair market value, saved $200K+.",
+    fullQuote: "Every luxury home we wanted had Bulletin of Sales posted—multiple offers, $200K+ over asking. Dr. Jan leveraged her private network to access an private listing in The Ridges that matched our exact specifications (mountain views, 3-car garage, pool). We negotiated directly with the seller, avoided bidding wars entirely, and closed at fair market value: $1.2M for a home that would've cost $1.4M+ in a public listing frenzy.",
     author: "Jennifer & David Thompson",
     location: "Luxury Home Buyers",
     community: "The Ridges - $1.2M Purchase",
@@ -88,7 +88,7 @@ export const testimonials: Testimonial[] = [
     propertyType: 'buyer',
     dollarAmount: '$1.2M (saved $200K+)',
     timeline: 'November 2023',
-    image: "https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&h=150&q=80",
+    image: "/images/sections/las-vegas-valley.jpg",
     datePublished: '2023-11-20'
   },
   {
@@ -102,7 +102,7 @@ export const testimonials: Testimonial[] = [
     propertyType: 'seller',
     dollarAmount: '$95K over target',
     timeline: '14 days',
-    image: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&h=150&q=80",
+    image: "/images/sections/las-vegas-valley.jpg",
     datePublished: '2024-01-25'
   },
   {
@@ -116,7 +116,7 @@ export const testimonials: Testimonial[] = [
     propertyType: 'investor',
     dollarAmount: '$1.8M portfolio, $8,500/month',
     timeline: '2024',
-    image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&h=150&q=80",
+    image: "/images/sections/las-vegas-valley.jpg",
     datePublished: '2024-03-01'
   }
 ];

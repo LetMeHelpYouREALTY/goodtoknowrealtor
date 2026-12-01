@@ -3,7 +3,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs';
 import { generatePageMetadata, generateBreadcrumbSchema } from '@/lib/seo';
-import { RealScoutOfficeWidget } from '@/components/RealScout/RealScoutOfficeWidget';
+import { PageHero } from '@/components/ui/PageHero';
 
 export const metadata: Metadata = generatePageMetadata({
   title: 'Las Vegas Real Estate Investment Opportunities 2025 | Dr. Jan Duffy Guide',
@@ -94,7 +94,7 @@ export default function LasVegasInvestmentOpportunities2025Page() {
       data: '6.5-7.5% range',
     },
     {
-      factor: 'Inventory Levels',
+      factor: 'Homes Available',
       impact: 'Positive',
       description: 'Balanced market with opportunities for investors',
       data: '2.1 months supply',
@@ -160,25 +160,11 @@ export default function LasVegasInvestmentOpportunities2025Page() {
           </div>
         </div>
 
-        {/* Hero Section */}
-        <section className="relative bg-gradient-to-br from-purple-900 to-indigo-800 text-white py-20">
-          <div className="absolute inset-0 bg-black/20"></div>
-          <div className="container relative">
-            <div className="max-w-4xl mx-auto text-center">
-              <div className="text-sm font-semibold text-purple-200 mb-4">FINANCE • JANUARY 2025</div>
-              <h1 className="text-4xl lg:text-6xl font-bold mb-6">
-                Las Vegas Real Estate Investment Opportunities 2025
-              </h1>
-              <p className="text-xl lg:text-2xl text-purple-100 leading-relaxed mb-8">
-                Expert analysis of Las Vegas investment strategies, market trends, and profit potential from Dr. Jan Duffy
-              </p>
-              <div className="flex items-center justify-center text-purple-200">
-                <span className="text-sm">By Dr. Jan Duffy • Las Vegas Agent</span>
-              </div>
-            </div>
-          </div>
-        </section>
-      <RealScoutOfficeWidget compact />
+        <PageHero
+          title={"Las Vegas real estate investment opportunities"}
+          subtitle={"Cash-flow and appreciation notes for investors working with Dr. Jan Duffy across the valley."}
+          backgroundImageUrl='/images/sections/investment-home.jpg'
+        />
 
 
         {/* Article Content */}
@@ -399,7 +385,7 @@ export default function LasVegasInvestmentOpportunities2025Page() {
                       <span className="text-blue-500 mr-3 text-xl">📈</span>
                       <div>
                         <h4 className="font-semibold text-gray-900">Portfolio Diversification</h4>
-                        <p className="text-gray-700">Spread risk across different property types and neighborhoods.</p>
+                        <p className="text-gray-700">Spread risk across different home types and neighborhoods.</p>
                       </div>
                     </div>
                   </div>

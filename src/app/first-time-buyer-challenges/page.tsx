@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs';
 import { IconSymbol } from '@/components/ui/IconSymbol';
-import { RealScoutOfficeWidget } from '@/components/RealScout/RealScoutOfficeWidget';
+import { PageHero } from '@/components/ui/PageHero';
 
 export const metadata: Metadata = {
   alternates: { canonical: '/first-time-buyer-challenges' },
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 
 export default function FirstTimeBuyerChallengesPage() {
   return (
-    <div className="min-h-screen bg-gradient-to-br from-red-50 to-orange-50">
+    <div className="min-h-screen bg-[#f4efe6]">
       {/* Breadcrumbs */}
       <div className="bg-white border-b border-gray-200">
         <div className="container py-4">
@@ -26,26 +26,11 @@ export default function FirstTimeBuyerChallengesPage() {
         </div>
       </div>
 
-      {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-red-600 to-orange-600 text-white py-20">
-        <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=2073&q=80')] bg-cover bg-center opacity-20"></div>
-        <div className="container relative z-10">
-          <div className="max-w-4xl mx-auto text-center">
-            <h1 className="text-4xl md:text-6xl font-bold mb-6">
-              Vegas First-Time Buyer Challenges
-            </h1>
-            <p className="text-xl md:text-2xl text-red-100 mb-8">
-              The Real Challenges You Face & How to Overcome Them
-            </p>
-            <div className="bg-white/10 backdrop-blur-sm rounded-lg p-6 max-w-2xl mx-auto">
-              <p className="text-lg font-semibold">
-                "At current prices, only 19.8% of Las Vegas homes are affordable to families earning the median income. But there ARE solutions."
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-      <RealScoutOfficeWidget compact />
+      <PageHero
+        title={"Las Vegas first-time buyer challenges"}
+        subtitle={"Down payment gaps, income math, and homes for sale pressure—with practical next steps from Dr. Jan Duffy. At current prices, only about 19.8% of homes fit median-income budgets—there are still workable paths."}
+        backgroundImageUrl='/images/sections/home-tour.jpg'
+      />
 
 
       {/* Challenges Overview */}
@@ -171,7 +156,7 @@ export default function FirstTimeBuyerChallengesPage() {
               <div className="bg-indigo-50 border-l-4 border-indigo-500 p-6 rounded-lg">
                 <div className="flex items-center mb-4">
                   <IconSymbol symbol='🏠' className='text-amber-600 mr-3 h-5 w-5' ariaLabel='Home icon' />
-                  <h3 className="text-xl font-bold text-gray-900">7. Limited Starter Home Inventory</h3>
+                  <h3 className="text-xl font-bold text-gray-900">7. Fewer Starter Homes for Sale</h3>
                 </div>
                 <div className="space-y-3">
                   <p className="text-gray-700">

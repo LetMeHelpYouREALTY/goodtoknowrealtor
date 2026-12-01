@@ -50,7 +50,7 @@ export default function NorthLasVegasPage() {
         {/* Hero Section */}
         <PageHero
           title="North Las Vegas Real Estate"
-          subtitle="North Las Vegas offers new-build inventory in Aliante and Skye Canyon plus resale along the CC 215 corridor—Dr. Jan Duffy compares square footage, builder incentives, and commute routes. 702-500-1955."
+          subtitle="North Las Vegas offers new-build homes for sale in Aliante and Skye Canyon plus resale along the CC 215 corridor—Dr. Jan Duffy compares square footage, builder incentives, and commute routes. 702-500-1955."
           gradientFromClassName="from-blue-900"
           gradientToClassName="to-blue-800"
         >
@@ -72,10 +72,10 @@ export default function NorthLasVegasPage() {
           <div className="container">
             <div className="max-w-4xl mx-auto">
               <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4 text-center">
-                How do you search North Las Vegas MLS listings?
+                How do you search North Las Vegas homes for sale?
               </h2>
               <p className="text-xl text-gray-600 mb-10 text-center">
-                Filter North Las Vegas, Aliante, and Skye Canyon homes by price, beds, and property type.
+                Filter North Las Vegas, Aliante, and Skye Canyon homes by price, beds, and home type.
               </p>
               <div className="bg-white rounded-3xl shadow-2xl p-8 lg:p-12 border border-gray-100">
                 <SimpleSearch />
@@ -93,7 +93,7 @@ export default function NorthLasVegasPage() {
                   What housing is available in North Las Vegas?
                 </h2>
                 <p className="text-lg text-gray-600 mb-6">
-                  North Las Vegas combines resale neighborhoods with builder inventory in Aliante, Skye Canyon, and Centennial Hills. Dr. Jan Duffy tracks price-per-square-foot, lot premiums, and drive times to the Strip, Nellis, and logistics hubs along I-15 and the 215 Beltway.
+                  North Las Vegas combines resale neighborhoods with builder homes for sale in Aliante, Skye Canyon, and Centennial Hills. Dr. Jan Duffy tracks price-per-square-foot, lot premiums, and drive times to the Strip, Nellis, and logistics hubs along I-15 and the 215 Beltway.
                 </p>
                 <h3 className="text-lg font-semibold text-gray-900 mb-3">North Las Vegas highlights</h3>
                 <ul className="space-y-4">
@@ -128,7 +128,7 @@ export default function NorthLasVegasPage() {
               </div>
               <div className="relative">
                 <Image
-                  src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400&q=80"
+                  src="/images/sections/henderson-home.jpg"
                   alt="North Las Vegas new construction homes for sale"
                   width={600}
                   height={400}
@@ -146,8 +146,8 @@ export default function NorthLasVegasPage() {
               What should you know about North Las Vegas pricing today?
             </h2>
             <p className="text-xl text-gray-600">
-              Pricing, days on market, and list-to-sale ratios vary by community and whether the home is new construction or resale.
-              Dr. Jan Duffy pulls current MLS comps for your target address—call or text{' '}
+              Pricing, how long homes take to sell, and sale price versus asking price vary by community and whether the home is new construction or resale.
+              Dr. Jan Duffy pulls current recent nearby sales for your target address—call or text{' '}
               <a href="tel:702-500-1955" className="font-semibold text-blue-800 underline">
                 702-500-1955
               </a>{' '}
@@ -169,7 +169,7 @@ export default function NorthLasVegasPage() {
               Who helps you buy or sell in North Las Vegas?
             </h2>
             <p className="text-xl mb-8 max-w-3xl mx-auto">
-              Dr. Jan Duffy, Good To Know REALTOR®, negotiates North Las Vegas resale and new-build contracts with Berkshire Hathaway HomeServices Nevada Properties.
+              Dr. Jan Duffy, Good To Know REALTOR®, negotiates North Las Vegas resale and new-build contracts.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a

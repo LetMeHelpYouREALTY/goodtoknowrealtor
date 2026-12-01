@@ -59,29 +59,36 @@ export function RealScoutOfficeWidget({
   return (
     <section
       ref={sectionRef}
-      className={`realscout-office-band border-y border-[#c9a962]/15 bg-[#f8f6f1] ${className}`}
-      aria-label="Office property listings"
+      className={`realscout-office-band border-y border-[#1c1612]/15 bg-[#f4efe6] ${className}`}
+      aria-label="Homes for sale in Las Vegas"
     >
       {!compact ? (
-        <div className="container py-10 text-center">
-          <span className="luxury-accent-line mx-auto" aria-hidden="true" />
-          <h2 className="font-display mt-4 text-3xl font-semibold text-[#0f1419] lg:text-4xl">
-            Featured Las Vegas Properties
+        <div className="container mx-auto px-4 py-10 text-left sm:px-6 sm:text-center">
+          <h2 className="font-display text-3xl font-semibold text-[#1c1612] lg:text-4xl">
+            Homes for sale in Las Vegas
           </h2>
-          <p className="mx-auto mt-3 max-w-3xl text-lg text-gray-600">
-            Browse active MLS listings from Dr. Jan Duffy and Berkshire Hathaway
-            HomeServices Nevada Properties across Summerlin, Henderson, and the
-            Las Vegas Valley.
+          <p className="mx-auto mt-3 max-w-3xl text-lg text-[#3f3832]" data-speakable>
+            Browse current homes with Dr. Jan Duffy in Summerlin, Henderson, and Las Vegas.
+            Call or text (702) 500-1955 to tour.
           </p>
         </div>
-      ) : null}
+      ) : (
+        <div className="container mx-auto px-4 pb-2 pt-8 sm:px-6">
+          <h2 className="font-display text-2xl font-semibold text-[#1c1612] sm:text-3xl">
+            Homes for sale right now
+          </h2>
+          <p className="mt-2 max-w-2xl text-sm text-[#3f3832]">
+            Tap a home for photos, price, and details—or call/text (702) 500-1955 to tour.
+          </p>
+        </div>
+      )}
 
       <div className="realscout-office-widget-shell w-full px-0">
         <style
           dangerouslySetInnerHTML={{
             __html: `
               .realscout-office-widget-shell realscout-office-listings {
-                --rs-listing-divider-color: #c9a962;
+                --rs-listing-divider-color: #8f3d2c;
                 display: block;
                 width: 100% !important;
                 max-width: 100% !important;
@@ -104,25 +111,25 @@ export function RealScoutOfficeWidget({
           />
         ) : (
           <div
-            className="flex min-h-[280px] items-center justify-center text-sm text-gray-500"
+            className="flex min-h-[160px] items-center justify-center text-sm text-[#3f3832]"
             aria-hidden="true"
           >
-            Loading office listings…
+            Loading homes for sale…
           </div>
         )}
       </div>
 
-      {!compact ? (
-        <div className="container pb-12 pt-8 text-center">
-          <a href="/listings" className="btn-luxury-primary inline-flex">
-            View All Properties
+      <div className={`container text-center ${compact ? 'pb-10 pt-6' : 'pb-12 pt-8'}`}>
+        {!compact ? (
+          <a href="/listings" className="inline-flex bg-[#8f3d2c] px-5 py-3 text-sm font-semibold text-white hover:bg-[#6e2e22]">
+            Browse more Las Vegas homes
           </a>
-          <p className="mt-4 text-xs text-gray-500">
-            MLS data courtesy of RealScout. Information deemed reliable but not
-            guaranteed.
-          </p>
-        </div>
-      ) : null}
+        ) : null}
+        <p className={`text-xs text-[#3f3832] ${compact ? '' : 'mt-4'}`}>
+          Home details come from public listings. Details are believed accurate but not
+          guaranteed. Equal housing opportunity.
+        </p>
+      </div>
     </section>
   );
 }

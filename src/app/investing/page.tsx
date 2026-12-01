@@ -10,13 +10,13 @@ import { IconSymbol, type IconSymbolKey } from '@/components/ui/IconSymbol';
 export const metadata: Metadata = generatePageMetadata({
   title: 'Las Vegas Real Estate Investment Properties | Dr. Jan Duffy',
   description:
-    'Rental, fix-and-flip, and commercial investment guidance from Dr. Jan Duffy, Good To Know REALTOR® at Berkshire Hathaway HomeServices Nevada Properties. ROI analysis across Summerlin, Henderson, and the valley. 702-500-1955.',
+    'Rental, fix-and-flip, and commercial investment guidance from Dr. Jan Duffy, Good To Know REALTOR®. ROI analysis across Summerlin, Henderson, and the valley. 702-500-1955.',
   keywords: [
     'Las Vegas real estate investment',
     'rental properties Las Vegas',
     'investment agent Summerlin',
     'Dr. Jan Duffy',
-    'Berkshire Hathaway Nevada Properties',
+    'Las Vegas realtor',
   ],
   url: '/investing',
   image: '/images/investment-properties-og.jpg',
@@ -153,8 +153,8 @@ export default function InvestingPage() {
 
         {/* Hero Section */}
         <PageHero
-          title='Las Vegas Real Estate Investment Guidance'
-          subtitle='Dr. Jan Duffy helps investors evaluate rentals, flips, and commercial assets with local cash-flow models and off-market leads across Summerlin, Henderson, and greater Las Vegas. Call or text 702-500-1955.'
+          title={"Las Vegas Real Estate Investment Guidance"}
+          subtitle={"Dr. Jan Duffy helps investors evaluate rentals, flips, and commercial assets with local cash-flow models and private leads across Summerlin, Henderson, and greater Las Vegas. Call or text 702-500-1955."}
           gradientFromClassName='from-green-900'
           gradientToClassName='to-emerald-800'
         >
@@ -210,7 +210,7 @@ export default function InvestingPage() {
               </div>
               
               <div className="text-center bg-gradient-to-br from-orange-50 to-amber-50 rounded-xl p-6">
-                <IconSymbol symbol='🏠' className='mx-auto mb-4 h-10 w-10 text-amber-600' ariaLabel='Strong rental market icon' />
+                <IconSymbol symbol='🏠' className='mx-auto mb-4 h-10 w-10 text-[#8f3d2c]' ariaLabel='Strong rental market icon' />
                 <h3 className="text-xl font-bold text-gray-900 mb-3">Strong Rental Market</h3>
                 <p className="text-gray-600">High rental demand with competitive yields and low vacancy rates</p>
               </div>

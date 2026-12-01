@@ -25,9 +25,9 @@ const sampleProperties = [
     yearBuilt: 2018,
     propertyType: 'Single Family',
     features: ['Pool', 'Garage', 'Fireplace', 'Hardwood Floors', 'Updated Kitchen'],
-    image: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80',
+    image: '/images/sections/henderson-home.jpg',
     description: 'Beautiful luxury home in prestigious Summerlin community with stunning mountain views and premium amenities.',
-    mlsNumber: 'MLS123456',
+    mlsNumber: 'LV123456',
     status: 'For Sale' as const
   },
   {
@@ -42,9 +42,9 @@ const sampleProperties = [
     yearBuilt: 2020,
     propertyType: 'Condo',
     features: ['Modern Kitchen', 'City Views', 'Concierge', 'Gym', 'Rooftop Pool'],
-    image: 'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80',
+    image: '/images/sections/henderson-home.jpg',
     description: 'Contemporary downtown condo with modern finishes and urban lifestyle amenities.',
-    mlsNumber: 'MLS789012',
+    mlsNumber: 'LV789012',
     status: 'For Sale' as const
   },
   {
@@ -59,9 +59,9 @@ const sampleProperties = [
     yearBuilt: 2015,
     propertyType: 'Single Family',
     features: ['Master Suite', 'Garden', 'Garage', 'Updated Bathrooms', 'Open Floor Plan'],
-    image: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80',
+    image: '/images/sections/luxury-interior.jpg',
     description: 'Perfect family home in Henderson with nearby public schools and community amenities nearby.',
-    mlsNumber: 'MLS345678',
+    mlsNumber: 'LV345678',
     status: 'For Sale' as const
   }
 ];
@@ -73,7 +73,7 @@ const sampleVirtualTours = [
     propertyId: '1',
     title: 'Summerlin Home - 360° Tour',
     type: '360' as const,
-    thumbnail: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80',
+    thumbnail: '/images/sections/henderson-home.jpg',
     url: '#',
     duration: 180,
     rooms: ['Living Room', 'Kitchen', 'Master Bedroom', 'Bathroom', 'Backyard'],
@@ -85,7 +85,7 @@ const sampleVirtualTours = [
     propertyId: '1',
     title: 'Summerlin Home - Video Tour',
     type: 'video' as const,
-    thumbnail: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80',
+    thumbnail: '/images/sections/henderson-home.jpg',
     url: '#',
     duration: 240,
     rooms: ['All Rooms'],
@@ -99,17 +99,16 @@ export default function InteractiveFeaturesPage() {
 
   return (
     <div className="min-h-screen bg-gray-50">
-      {/* Hero Section */}
-      <section className="bg-gradient-to-r from-blue-600 to-blue-800 text-white py-16 lg:py-20">
-        <div className="container">
-          <div className="max-w-4xl mx-auto text-center">
-            <h1 className="text-4xl lg:text-6xl font-bold mb-6">
-              Interactive Real Estate Features & Tools
-            </h1>
-            <p className="text-xl lg:text-2xl text-blue-100 leading-relaxed">
-              Experience the future of real estate with Dr. Jan Duffy's advanced interactive tools and features designed to make your Las Vegas property search effortless and successful.
-            </p>
-          </div>
+      <section className="border-b border-[#1c1612]/15 bg-[#f4efe6] text-[#1c1612]">
+        <div className="container mx-auto px-4 py-14 sm:px-6 lg:py-20">
+          <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#8f3d2c]">Good To Know REALTOR®</p>
+          <h1 className="font-display mt-4 max-w-4xl text-4xl font-semibold leading-tight sm:text-5xl">
+            Interactive real estate tools for Las Vegas buyers
+          </h1>
+          <p className="mt-5 max-w-2xl text-lg text-[#3f3832]">
+            Search filters, comparisons, alerts, and maps—backed by Dr. Jan Duffy. Call or text (702) 500-1955.
+          </p>
+          <img src="/images/dr-jan-duffy-brand-seal.png" alt="Dr. Jan Duffy brand seal" width="72" height="72" className="mt-6 rounded-full" />
         </div>
       </section>
       <RealScoutOfficeWidget compact />
@@ -160,7 +159,7 @@ export default function InteractiveFeaturesPage() {
           <div className="text-center mb-8">
             <h2 className="text-3xl font-bold text-gray-900 mb-4">Advanced Property Search Engine</h2>
             <p className="text-gray-600 max-w-3xl mx-auto leading-relaxed">
-              Find your perfect property with our comprehensive search filters and real-time filtering capabilities. Our advanced search engine analyzes thousands of Las Vegas properties to match your exact criteria.
+              Find your perfect property with our comprehensive search filters and real-time filtering capabilities. Search thousands of Las Vegas homes and filter until the shortlist fits.
             </p>
           </div>
           <div className="bg-white rounded-xl shadow-lg p-8">
@@ -284,8 +283,8 @@ export default function InteractiveFeaturesPage() {
           
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             <div className="text-center">
-              <IconSymbol symbol='🔍' className='mx-auto mb-4 h-8 w-8 text-blue-600' ariaLabel='Advanced search icon' />
-              <h3 className="text-lg font-semibold text-gray-900 mb-2">Advanced Search</h3>
+              <IconSymbol symbol='🔍' className='mx-auto mb-4 h-8 w-8 text-blue-600' ariaLabel='Home search icon' />
+              <h3 className="text-lg font-semibold text-gray-900 mb-2">Home Search</h3>
               <p className="text-gray-600 text-sm">
                 Real-time filtering with comprehensive criteria and instant results
               </p>

@@ -24,7 +24,7 @@ export function TeamSection() {
       phone: '(702) 500-1955',
       email: 'info@drjanduffy.com',
       license: 'S.0192488',
-      image: 'https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80',
+      image: '/images/sections/las-vegas-valley.jpg',
       bio: 'Premier Good To Know REALTOR® with over 15 years of experience in Las Vegas real estate.'
     },
     {
@@ -34,7 +34,7 @@ export function TeamSection() {
       phone: '(702) 555-0123',
       email: 'sarah@goodtoknowrealtor.com',
       license: 'S.0199643',
-      image: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80',
+      image: '/images/sections/las-vegas-valley.jpg',
       bio: 'Specializing in luxury properties and first-time homebuyers.'
     },
     {
@@ -44,7 +44,7 @@ export function TeamSection() {
       phone: '(702) 555-0456',
       email: 'michael@goodtoknowrealtor.com',
       license: 'S.0199407',
-      image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80',
+      image: '/images/sections/las-vegas-valley.jpg',
       bio: 'Investment property specialist with expertise in Las Vegas market trends.'
     },
     {
@@ -54,7 +54,7 @@ export function TeamSection() {
       phone: '(702) 555-0789',
       email: 'lisa@goodtoknowrealtor.com',
       license: 'S.0202786',
-      image: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80',
+      image: '/images/sections/las-vegas-valley.jpg',
       bio: 'New construction specialist helping clients find their dream homes.'
     }
   ];

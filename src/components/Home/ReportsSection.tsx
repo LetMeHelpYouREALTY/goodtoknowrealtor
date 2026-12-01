@@ -6,9 +6,9 @@ export function ReportsSection() {
     {
       title: 'Las Vegas Market Analysis 2025',
       description:
-        'Comprehensive analysis of the Las Vegas real estate market including pricing trends, inventory levels, and investment opportunities.',
+        'Comprehensive analysis of the Las Vegas real estate market including pricing trends, homes for sale levels, and investment opportunities.',
       image:
-        'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=2073&q=80',
+        '/images/sections/luxury-interior.jpg',
       link: '/blog/las-vegas-market-analysis-2025',
       label: 'Market Report',
     },
@@ -17,7 +17,7 @@ export function ReportsSection() {
       description:
         'Explore the premium luxury market in Summerlin with insights on high-end properties, amenities, and lifestyle opportunities.',
       image:
-        'https://images.unsplash.com/photo-1600607687644-c7171b42498b?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80',
+        '/images/sections/luxury-interior.jpg',
       link: '/blog/summerlin-luxury-market',
       label: 'Luxury Guide',
     },
@@ -26,7 +26,7 @@ export function ReportsSection() {
       description:
         "Strategic insights for real estate investors looking at Henderson's growing market and development opportunities.",
       image:
-        'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=2073&q=80',
+        '/images/sections/summerlin-estate.jpg',
       link: '/blog/henderson-investment-opportunities',
       label: 'Investment Guide',
     },

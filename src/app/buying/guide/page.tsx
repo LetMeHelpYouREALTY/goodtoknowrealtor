@@ -55,7 +55,7 @@ export default function BuyingGuidePage() {
               <Link href="/areas/summerlin">Summerlin</Link>,{' '}
               <Link href="/areas/henderson">Henderson</Link>, and{' '}
               <Link href="/areas/green-valley">Green Valley</Link> before you tour homes on the{' '}
-              <Link href="/listings">MLS</Link>.
+              <Link href="/listings">homes for sale</Link>.
             </p>
 
             <h2>What this guide covers</h2>

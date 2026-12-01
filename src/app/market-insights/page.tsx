@@ -9,12 +9,12 @@ import { IconSymbol } from '@/components/ui/IconSymbol';
 export const metadata: Metadata = generatePageMetadata({
   title: 'Las Vegas Real Estate Market Insights & Trends | Dr. Jan Duffy',
   description:
-    'Las Vegas, Summerlin, and Henderson market trends, inventory, and pricing context from Dr. Jan Duffy, Good To Know REALTOR® at Berkshire Hathaway HomeServices Nevada Properties. 702-500-1955.',
+    'Las Vegas, Summerlin, and Henderson market trends, homes for sale, and pricing context from Dr. Jan Duffy, Good To Know REALTOR®. 702-500-1955.',
   keywords: [
     'Las Vegas real estate market trends',
     'Summerlin Henderson market data',
     'Dr. Jan Duffy market report',
-    'Berkshire Hathaway Nevada Properties',
+    'Las Vegas realtor',
   ],
   url: '/market-insights',
   image: '/images/las-vegas-market-insights-og.jpg',
@@ -45,7 +45,7 @@ export default async function MarketInsightsPage() {
         {/* Hero Section */}
         <PageHero
           title="Las Vegas Real Estate Market Insights & Data"
-          subtitle="Dr. Jan Duffy curates valley-wide and hyperlocal updates—inventory, pricing, and timing—for buyers and sellers in Summerlin, Henderson, and Las Vegas. Call or text 702-500-1955 for a personalized market read."
+          subtitle="Dr. Jan Duffy curates valley-wide and hyperlocal updates—homes for sale, pricing, and timing—for buyers and sellers in Summerlin, Henderson, and Las Vegas. Call or text 702-500-1955 for a personalized market read."
         >
           <Link
             href='tel:702-500-1955'
@@ -77,7 +77,7 @@ export default async function MarketInsightsPage() {
                 Why Do Las Vegas Market Insights Matter for Your Move?
               </h2>
               <p className='text-xl text-gray-600 max-w-3xl mx-auto'>
-                Current inventory, days on market, and price movement tell you whether to press ahead or adjust strategy—before you list or write an offer. Dr. Jan Duffy pairs public data with on-the-ground showing feedback so your plan matches today&apos;s conditions, not last year&apos;s headlines.
+                Current homes for sale, how long homes take to sell, and price movement tell you whether to press ahead or adjust strategy—before you list or write an offer. Dr. Jan Duffy pairs public data with on-the-ground showing feedback so your plan matches today's conditions, not last year's headlines.
               </p>
             </div>
 
@@ -99,7 +99,7 @@ export default async function MarketInsightsPage() {
                   <IconSymbol symbol='🏘️' className='text-2xl text-blue-600' ariaLabel='Neighborhood icon' />
                 </div>
                 <h3 className='text-xl font-bold text-gray-900 mb-4'>
-                  Inventory Levels
+                  Homes Available
                 </h3>
                 <p className='text-gray-600'>
                   Understand supply and demand dynamics that affect your buying or selling strategy

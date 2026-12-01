@@ -74,8 +74,8 @@ export default function ServicesPage() {
       <div className='min-h-screen bg-gray-50'>
         {/* Hero Section */}
         <PageHero
-          title='Las Vegas Real Estate Services for Buyers, Sellers & Investors'
-          subtitle='Dr. Jan Duffy, Good To Know REALTOR® with Berkshire Hathaway HomeServices Nevada Properties, coordinates buying, selling, luxury marketing, and investment strategy across Summerlin, Henderson, and the Las Vegas Valley. Call or text 702-500-1955.'
+          title={"Las Vegas Real Estate Services for Buyers, Sellers & Investors"}
+          subtitle={"Dr. Jan Duffy, Good To Know REALTOR®, coordinates buying, selling, luxury marketing, and investment strategy across Summerlin, Henderson, and the Las Vegas Valley. Call or text 702-500-1955."}
         />
 
         {/* Services Overview */}
@@ -86,7 +86,7 @@ export default function ServicesPage() {
                 Who Helps With Buying, Selling & Investing in Las Vegas?
               </h2>
               <p className='text-xl text-gray-600 leading-relaxed'>
-                Dr. Jan Duffy is your single point of contact for move-up, luxury, and investment real estate in Las Vegas—with local pricing insight, MLS search, and negotiation from first meeting through closing. Every client receives a tailored plan, whether you are purchasing in Summerlin, listing in Henderson, or growing a rental portfolio.
+                Dr. Jan Duffy is your single point of contact for move-up, luxury, and investment real estate in Las Vegas—with clear pricing guidance, home search, and negotiation from first meeting through closing. Every client receives a tailored plan, whether you are purchasing in Summerlin, listing in Henderson, or growing a rental portfolio.
               </p>
             </div>
 

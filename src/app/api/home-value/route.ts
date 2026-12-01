@@ -73,7 +73,7 @@ export async function POST(request: NextRequest) {
 
     // Here you would typically:
     // 1. Validate the address with a geocoding service
-    // 2. Get property data from MLS or similar service
+    // 2. Get property data from or similar service
     // 3. Generate a comprehensive market analysis
     // 4. Send the report via email
     

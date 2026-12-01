@@ -1,6 +1,7 @@
 import { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
+import { PageHero } from '@/components/ui/PageHero';
 import { RealScoutOfficeWidget } from '@/components/RealScout/RealScoutOfficeWidget';
 
 export const metadata: Metadata = {
@@ -18,38 +19,11 @@ export const metadata: Metadata = {
 export default function PressPage() {
   return (
     <div className='min-h-screen bg-white'>
-      {/* Hero Section */}
-      <section className='bg-gradient-to-br from-gray-900 to-gray-800 text-white py-20'>
-        <div className='container mx-auto px-4'>
-          <div className='max-w-4xl mx-auto text-center'>
-            <h1 className='text-5xl font-bold mb-6'>
-              Press & Media
-            </h1>
-            <p className='text-xl text-gray-300 mb-8'>
-              Dr. Jan Duffy&apos;s expertise in Las Vegas luxury real estate 
-              has been featured in leading publications and media outlets.
-            </p>
-            <div className='flex flex-col sm:flex-row gap-4 justify-center'>
-              <Link
-                href='/contact'
-                className='bg-amber-600 text-white px-8 py-4 rounded-lg font-semibold hover:bg-amber-700 transition-colors'
-              >
-                Media Inquiries
-              </Link>
-              <Link
-                href='/about'
-                className='border border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-gray-900 transition-colors'
-              >
-                Learn About Dr. Duffy
-              </Link>
-            </div>
-          </div>
-        </div>
-      </section>
-      <RealScoutOfficeWidget compact />
-
-
-      {/* Recent Press */}
+      <PageHero
+        title={"Press & Media"}
+        subtitle={"Dr. Jan Duffy's expertise in Las Vegas luxury real estate has been featured in leading publications and media outlets."}
+      />
+{/* Recent Press */}
       <section className='py-20 bg-white'>
         <div className='container mx-auto px-4'>
           <div className='max-w-6xl mx-auto'>
@@ -58,7 +32,7 @@ export default function PressPage() {
                 Recent Press Coverage
               </h2>
               <p className='text-xl text-gray-600 max-w-3xl mx-auto'>
-                Dr. Jan Duffy&apos;s insights on Las Vegas luxury real estate 
+                Dr. Jan Duffy's insights on Las Vegas luxury real estate 
                 market trends and investment opportunities.
               </p>
             </div>
@@ -66,7 +40,7 @@ export default function PressPage() {
             <div className='grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16'>
               <div className='bg-white rounded-lg shadow-lg overflow-hidden'>
                 <Image
-                  src='https://images.unsplash.com/photo-1504711331083-9c895941bf81?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80'
+                  src='/images/sections/las-vegas-valley.jpg'
                   alt='Las Vegas luxury real estate market trends'
                   width={400}
                   height={250}
@@ -80,7 +54,7 @@ export default function PressPage() {
                   </p>
                   <Link
                     href='/press/recent'
-                    className='text-amber-600 font-semibold hover:text-amber-700'
+                    className='text-[#8f3d2c] font-semibold hover:text-[#8f3d2c]'
                   >
                     Read Full Article →
                   </Link>
@@ -89,7 +63,7 @@ export default function PressPage() {
 
               <div className='bg-white rounded-lg shadow-lg overflow-hidden'>
                 <Image
-                  src='https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80'
+                  src='/images/sections/henderson-home.jpg'
                   alt='Real estate investment strategies'
                   width={400}
                   height={250}
@@ -103,7 +77,7 @@ export default function PressPage() {
                   </p>
                   <Link
                     href='/press/recent'
-                    className='text-amber-600 font-semibold hover:text-amber-700'
+                    className='text-[#8f3d2c] font-semibold hover:text-[#8f3d2c]'
                   >
                     Read Full Article →
                   </Link>
@@ -112,7 +86,7 @@ export default function PressPage() {
 
               <div className='bg-white rounded-lg shadow-lg overflow-hidden'>
                 <Image
-                  src='https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80'
+                  src='/images/sections/las-vegas-valley.jpg'
                   alt='Real estate market insights'
                   width={400}
                   height={250}
@@ -126,7 +100,7 @@ export default function PressPage() {
                   </p>
                   <Link
                     href='/press/recent'
-                    className='text-amber-600 font-semibold hover:text-amber-700'
+                    className='text-[#8f3d2c] font-semibold hover:text-[#8f3d2c]'
                   >
                     Read Full Article →
                   </Link>
@@ -156,25 +130,25 @@ export default function PressPage() {
                 <h3 className='text-2xl font-semibold text-gray-900 mb-4'>Television Appearances</h3>
                 <ul className='space-y-3 text-gray-600'>
                   <li className='flex items-start'>
-                    <svg className='w-5 h-5 text-amber-600 mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
+                    <svg className='w-5 h-5 text-[#8f3d2c] mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
                       <path fillRule='evenodd' d='M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z' clipRule='evenodd' />
                     </svg>
                     Las Vegas Real Estate Market Analysis - Local News
                   </li>
                   <li className='flex items-start'>
-                    <svg className='w-5 h-5 text-amber-600 mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
+                    <svg className='w-5 h-5 text-[#8f3d2c] mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
                       <path fillRule='evenodd' d='M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z' clipRule='evenodd' />
                     </svg>
                     Luxury Property Investment Strategies - Business Channel
                   </li>
                   <li className='flex items-start'>
-                    <svg className='w-5 h-5 text-amber-600 mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
+                    <svg className='w-5 h-5 text-[#8f3d2c] mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
                       <path fillRule='evenodd' d='M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z' clipRule='evenodd' />
                     </svg>
                     Real Estate Market Predictions - Financial News
                   </li>
                   <li className='flex items-start'>
-                    <svg className='w-5 h-5 text-amber-600 mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
+                    <svg className='w-5 h-5 text-[#8f3d2c] mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
                       <path fillRule='evenodd' d='M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z' clipRule='evenodd' />
                     </svg>
                     Luxury Home Buying Guide - Lifestyle Show
@@ -186,25 +160,25 @@ export default function PressPage() {
                 <h3 className='text-2xl font-semibold text-gray-900 mb-4'>Print Publications</h3>
                 <ul className='space-y-3 text-gray-600'>
                   <li className='flex items-start'>
-                    <svg className='w-5 h-5 text-amber-600 mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
+                    <svg className='w-5 h-5 text-[#8f3d2c] mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
                       <path fillRule='evenodd' d='M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z' clipRule='evenodd' />
                     </svg>
                     Las Vegas Review-Journal - Market Analysis
                   </li>
                   <li className='flex items-start'>
-                    <svg className='w-5 h-5 text-amber-600 mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
+                    <svg className='w-5 h-5 text-[#8f3d2c] mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
                       <path fillRule='evenodd' d='M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z' clipRule='evenodd' />
                     </svg>
                     Real Estate Weekly - Investment Insights
                   </li>
                   <li className='flex items-start'>
-                    <svg className='w-5 h-5 text-amber-600 mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
+                    <svg className='w-5 h-5 text-[#8f3d2c] mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
                       <path fillRule='evenodd' d='M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z' clipRule='evenodd' />
                     </svg>
                     Luxury Living Magazine - Property Features
                   </li>
                   <li className='flex items-start'>
-                    <svg className='w-5 h-5 text-amber-600 mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
+                    <svg className='w-5 h-5 text-[#8f3d2c] mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
                       <path fillRule='evenodd' d='M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z' clipRule='evenodd' />
                     </svg>
                     Business Journal - Market Trends
@@ -233,7 +207,7 @@ export default function PressPage() {
             <div className='grid md:grid-cols-2 lg:grid-cols-3 gap-8'>
               <div className='bg-white rounded-lg shadow-lg overflow-hidden'>
                 <Image
-                  src='https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80'
+                  src='/images/sections/las-vegas-valley.jpg'
                   alt='Real estate conference speaking'
                   width={400}
                   height={250}
@@ -247,7 +221,7 @@ export default function PressPage() {
                   </p>
                   <Link
                     href='/press/speaking'
-                    className='text-amber-600 font-semibold hover:text-amber-700'
+                    className='text-[#8f3d2c] font-semibold hover:text-[#8f3d2c]'
                   >
                     Learn More →
                   </Link>
@@ -256,7 +230,7 @@ export default function PressPage() {
 
               <div className='bg-white rounded-lg shadow-lg overflow-hidden'>
                 <Image
-                  src='https://images.unsplash.com/photo-1511578314322-379afb476865?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80'
+                  src='/images/sections/las-vegas-valley.jpg'
                   alt='Real estate seminar'
                   width={400}
                   height={250}
@@ -270,7 +244,7 @@ export default function PressPage() {
                   </p>
                   <Link
                     href='/press/speaking'
-                    className='text-amber-600 font-semibold hover:text-amber-700'
+                    className='text-[#8f3d2c] font-semibold hover:text-[#8f3d2c]'
                   >
                     Learn More →
                   </Link>
@@ -279,7 +253,7 @@ export default function PressPage() {
 
               <div className='bg-white rounded-lg shadow-lg overflow-hidden'>
                 <Image
-                  src='https://images.unsplash.com/photo-1515187029135-18ee286d815b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80'
+                  src='/images/sections/las-vegas-valley.jpg'
                   alt='Real estate workshop'
                   width={400}
                   height={250}
@@ -293,7 +267,7 @@ export default function PressPage() {
                   </p>
                   <Link
                     href='/press/speaking'
-                    className='text-amber-600 font-semibold hover:text-amber-700'
+                    className='text-[#8f3d2c] font-semibold hover:text-[#8f3d2c]'
                   >
                     Learn More →
                   </Link>
@@ -314,14 +288,14 @@ export default function PressPage() {
                   Media Kit & Resources
                 </h2>
                 <p className='text-lg text-gray-600 mb-6'>
-                  Access Dr. Jan Duffy&apos;s professional media kit including 
+                  Access Dr. Jan Duffy's professional media kit including 
                   high-resolution photos, biography, and expert credentials 
                   for media and speaking engagements.
                 </p>
                 
                 <div className='space-y-4'>
                   <div className='flex items-start'>
-                    <div className='w-6 h-6 bg-amber-600 rounded-full flex items-center justify-center mr-4 mt-1'>
+                    <div className='w-6 h-6 bg-[#1c1612] rounded-full flex items-center justify-center mr-4 mt-1'>
                       <svg className='w-3 h-3 text-white' fill='currentColor' viewBox='0 0 20 20'>
                         <path fillRule='evenodd' d='M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z' clipRule='evenodd' />
                       </svg>
@@ -335,7 +309,7 @@ export default function PressPage() {
                   </div>
 
                   <div className='flex items-start'>
-                    <div className='w-6 h-6 bg-amber-600 rounded-full flex items-center justify-center mr-4 mt-1'>
+                    <div className='w-6 h-6 bg-[#1c1612] rounded-full flex items-center justify-center mr-4 mt-1'>
                       <svg className='w-3 h-3 text-white' fill='currentColor' viewBox='0 0 20 20'>
                         <path fillRule='evenodd' d='M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z' clipRule='evenodd' />
                       </svg>
@@ -349,7 +323,7 @@ export default function PressPage() {
                   </div>
 
                   <div className='flex items-start'>
-                    <div className='w-6 h-6 bg-amber-600 rounded-full flex items-center justify-center mr-4 mt-1'>
+                    <div className='w-6 h-6 bg-[#1c1612] rounded-full flex items-center justify-center mr-4 mt-1'>
                       <svg className='w-3 h-3 text-white' fill='currentColor' viewBox='0 0 20 20'>
                         <path fillRule='evenodd' d='M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z' clipRule='evenodd' />
                       </svg>
@@ -366,7 +340,7 @@ export default function PressPage() {
 
               <div className='relative'>
                 <Image
-                  src='https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80'
+                  src='/images/sections/las-vegas-valley.jpg'
                   alt='Dr. Jan Duffy professional headshot'
                   width={600}
                   height={400}
@@ -384,7 +358,7 @@ export default function PressPage() {
       </section>
 
       {/* CTA Section */}
-      <section className='py-20 bg-amber-600'>
+      <section className='py-20 bg-[#1c1612]'>
         <div className='container mx-auto px-4'>
           <div className='max-w-4xl mx-auto text-center text-white'>
             <h2 className='text-4xl font-bold mb-6'>
@@ -396,14 +370,14 @@ export default function PressPage() {
             </p>
             <div className='flex flex-col sm:flex-row gap-4 justify-center'>
               <Link
-                href='/contact'
-                className='bg-white text-amber-600 px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-colors'
+                href='#book-market'
+                className='bg-white text-[#8f3d2c] px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-colors'
               >
                 Contact for Media
               </Link>
               <Link
                 href='/press/media-kit'
-                className='border border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-amber-600 transition-colors'
+                className='border border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-[#8f3d2c] transition-colors'
               >
                 Download Media Kit
               </Link>

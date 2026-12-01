@@ -3,7 +3,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs';
 import { generatePageMetadata, generateBreadcrumbSchema } from '@/lib/seo';
-import { RealScoutOfficeWidget } from '@/components/RealScout/RealScoutOfficeWidget';
+import { PageHero } from '@/components/ui/PageHero';
 
 export const metadata: Metadata = generatePageMetadata({
   title: 'First-Time Home Buyer Guide Las Vegas 2025 | Dr. Jan Duffy Expert Tips',
@@ -79,7 +79,7 @@ export default function FirstTimeBuyerGuide2025Page() {
       title: 'Start Your Home Search',
       description: 'Begin viewing properties that meet your criteria and budget.',
       details: [
-        'Set up MLS alerts for new listings',
+        'Set up alerts for new listings',
         'Schedule property viewings',
         'Take detailed notes and photos',
         'Compare properties objectively',
@@ -216,25 +216,11 @@ export default function FirstTimeBuyerGuide2025Page() {
           </div>
         </div>
 
-        {/* Hero Section */}
-        <section className="relative bg-gradient-to-br from-green-900 to-emerald-800 text-white py-20">
-          <div className="absolute inset-0 bg-black/20"></div>
-          <div className="container relative">
-            <div className="max-w-4xl mx-auto text-center">
-              <div className="text-sm font-semibold text-green-200 mb-4">BUYER ADVICE • JANUARY 2025</div>
-              <h1 className="text-4xl lg:text-6xl font-bold mb-6">
-                Complete First-Time Home Buyer Guide: Las Vegas 2025
-              </h1>
-              <p className="text-xl lg:text-2xl text-green-100 leading-relaxed mb-8">
-                Everything you need to know about buying your first home in Las Vegas, from financing to closing
-              </p>
-              <div className="flex items-center justify-center text-green-200">
-                <span className="text-sm">By Dr. Jan Duffy • Las Vegas Agent</span>
-              </div>
-            </div>
-          </div>
-        </section>
-      <RealScoutOfficeWidget compact />
+        <PageHero
+          title={"Las Vegas first-time home buyer guide"}
+          subtitle={"Budget, neighborhoods, and a clear next step with Dr. Jan Duffy—call or text (702) 500-1955."}
+          backgroundImageUrl='/images/sections/home-tour.jpg'
+        />
 
 
         {/* Article Content */}

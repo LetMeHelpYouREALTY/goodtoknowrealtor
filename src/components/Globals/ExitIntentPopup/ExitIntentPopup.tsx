@@ -1,87 +1,32 @@
 'use client';
 
-import { useState, useEffect } from 'react';
-import Link from 'next/link';
-import { IconSymbol } from '@/components/ui/IconSymbol';
+import { useEffect, useState } from 'react';
+import Image from 'next/image';
+import { BookConsultationLink } from '@/components/ui/BookConsultationLink';
 
-interface ExitIntentPopupProps {
+type ExitIntentPopupProps = {
   onClose: () => void;
-}
+};
 
 export function ExitIntentPopup({ onClose }: ExitIntentPopupProps) {
   const [isVisible, setIsVisible] = useState(false);
-  const [formData, setFormData] = useState({
-    name: '',
-    email: '',
-    phone: '',
-    interest: 'buyer',
-  });
 
   useEffect(() => {
     const handleMouseLeave = (e: MouseEvent) => {
-      // Trigger when mouse leaves the top 10% of the viewport
-      if (e.clientY <= 0) {
-        setIsVisible(true);
-      }
+      if (e.clientY <= 0) setIsVisible(true);
     };
 
-    const handleKeyDown = (e: KeyboardEvent) => {
-      // Trigger on Escape key
-      if (e.key === 'Escape') {
-        setIsVisible(true);
-      }
-    };
-
-    // Only show popup if user hasn't seen it recently
     const hasSeenPopup = localStorage.getItem('exitIntentPopupSeen');
     const lastSeen = localStorage.getItem('exitIntentPopupLastSeen');
     const now = Date.now();
     const oneDay = 24 * 60 * 60 * 1000;
 
-    if (!hasSeenPopup || !lastSeen || (now - parseInt(lastSeen)) > oneDay) {
+    if (!hasSeenPopup || !lastSeen || now - parseInt(lastSeen, 10) > oneDay) {
       document.addEventListener('mouseleave', handleMouseLeave);
-      document.addEventListener('keydown', handleKeyDown);
     }
 
-    return () => {
-      document.removeEventListener('mouseleave', handleMouseLeave);
-      document.removeEventListener('keydown', handleKeyDown);
-    };
+    return () => document.removeEventListener('mouseleave', handleMouseLeave);
   }, []);
-
-  const handleSubmit = async (e: React.FormEvent) => {
-    e.preventDefault();
-    
-    // Track form submission
-    if (typeof window !== 'undefined' && window.gtag) {
-      window.gtag('event', 'form_submit', {
-        event_category: 'lead_generation',
-        event_label: 'exit_intent_popup',
-        value: 1,
-      });
-    }
-
-    // Store lead data (in a real app, this would go to your CRM)
-    const leadData = {
-      ...formData,
-      source: 'exit_intent_popup',
-      timestamp: new Date().toISOString(),
-    };
-
-    // Simulate API call
-    console.log('Lead captured:', leadData);
-    
-    // Mark popup as seen
-    localStorage.setItem('exitIntentPopupSeen', 'true');
-    localStorage.setItem('exitIntentPopupLastSeen', Date.now().toString());
-    
-    // Close popup
-    setIsVisible(false);
-    onClose();
-    
-    // Redirect to thank you page or show success message
-    alert('Thank you! Dr. Jan Duffy will contact you within 24 hours.');
-  };
 
   const handleClose = () => {
     setIsVisible(false);
@@ -93,118 +38,42 @@ export function ExitIntentPopup({ onClose }: ExitIntentPopupProps) {
   if (!isVisible) return null;
 
   return (
-    <div className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 p-4">
-      <div className="bg-white rounded-2xl max-w-md w-full p-8 relative">
-        {/* Close Button */}
+    <div className="fixed inset-0 z-50 flex items-center justify-center bg-[#1c1612]/55 p-4">
+      <div className="relative w-full max-w-md border border-[#1c1612]/15 bg-[#f4efe6] p-8">
         <button
+          type="button"
           onClick={handleClose}
-          className="absolute top-4 right-4 text-gray-400 hover:text-gray-600"
+          className="absolute right-4 top-4 text-sm font-semibold text-[#1c1612] hover:text-[#8f3d2c]"
           aria-label="Close popup"
         >
-          <IconSymbol symbol='✕' className='h-5 w-5' ariaLabel='Close' />
+          Close
         </button>
 
-        {/* Header */}
-        <div className="text-center mb-6">
-          <IconSymbol symbol='🏠' className='mx-auto mb-4 h-12 w-12 text-blue-600' ariaLabel='Home icon' />
-          <h2 className="text-2xl font-bold text-gray-900 mb-2">
-            Wait! Don't Miss Out on Your Dream Home
+        <div className="text-center">
+          <Image
+            src="/images/dr-jan-duffy-brand-seal.png"
+            alt="Dr. Jan Duffy Good To Know REALTOR brand seal"
+            width={88}
+            height={88}
+            className="mx-auto rounded-full"
+          />
+          <h2 className="font-display mt-4 text-2xl font-semibold text-[#1c1612]">
+            Before you go
           </h2>
-          <p className="text-gray-600">
-            Get exclusive access to off-market properties and expert guidance from Las Vegas agent
+          <p className="mt-2 text-[#3f3832]">
+            Book a short call with Dr. Jan Duffy, or call/text (702) 500-1955.
           </p>
-        </div>
-
-        {/* Form */}
-        <form onSubmit={handleSubmit} className="space-y-4">
-          <div>
-            <label htmlFor="name" className="block text-sm font-medium text-gray-700 mb-1">
-              Full Name *
-            </label>
-            <input
-              type="text"
-              id="name"
-              required
-              value={formData.name}
-              onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-              className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
-              placeholder="Enter your full name"
-            />
-          </div>
-
-          <div>
-            <label htmlFor="email" className="block text-sm font-medium text-gray-700 mb-1">
-              Email Address *
-            </label>
-            <input
-              type="email"
-              id="email"
-              required
-              value={formData.email}
-              onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-              className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
-              placeholder="Enter your email"
-            />
-          </div>
-
-          <div>
-            <label htmlFor="phone" className="block text-sm font-medium text-gray-700 mb-1">
-              Phone Number
-            </label>
-            <input
-              type="tel"
-              id="phone"
-              value={formData.phone}
-              onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-              className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
-              placeholder="(702) 555-0123"
-            />
-          </div>
-
-          <div>
-            <label htmlFor="interest" className="block text-sm font-medium text-gray-700 mb-1">
-              I'm interested in:
-            </label>
-            <select
-              id="interest"
-              value={formData.interest}
-              onChange={(e) => setFormData({ ...formData, interest: e.target.value })}
-              className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+          <div className="mt-6 flex flex-col gap-3">
+            <BookConsultationLink className="inline-flex justify-center bg-[#8f3d2c] px-5 py-3 text-sm font-semibold text-white hover:bg-[#6e2e22]">
+              Book Consultation
+            </BookConsultationLink>
+            <a
+              href="tel:702-500-1955"
+              className="inline-flex justify-center border border-[#1c1612] px-5 py-3 text-sm font-semibold text-[#1c1612]"
             >
-              <option value="buyer">Buying a Home</option>
-              <option value="seller">Selling a Home</option>
-              <option value="investor">Real Estate Investment</option>
-              <option value="luxury">Luxury Properties</option>
-            </select>
+              Call (702) 500-1955
+            </a>
           </div>
-
-          <button
-            type="submit"
-            className="w-full bg-blue-600 text-white py-3 px-4 rounded-lg font-semibold hover:bg-blue-700 transition-colors"
-          >
-            Get My Free Consultation
-          </button>
-        </form>
-
-        {/* Trust Indicators */}
-        <div className="mt-6 text-center">
-          <div className="flex items-center justify-center space-x-4 text-sm text-gray-500">
-            <span className='inline-flex items-center gap-2'>
-              <IconSymbol symbol='✓' className='h-4 w-4 text-green-600' ariaLabel='Free consultation' />
-              Free Consultation
-            </span>
-            <span className='inline-flex items-center gap-2'>
-              <IconSymbol symbol='✓' className='h-4 w-4 text-green-600' ariaLabel='No obligation' />
-              No Obligation
-            </span>
-            <span className='inline-flex items-center gap-2'>
-              <IconSymbol symbol='✓' className='h-4 w-4 text-green-600' ariaLabel='Expert guidance' />
-              Expert Guidance
-            </span>
-          </div>
-          <p className="text-xs text-gray-400 mt-2">
-            Dr. Jan Duffy • Las Vegas Agent • $127M+ Sales Volume
-          </p>
         </div>
       </div>
     </div>

@@ -3,12 +3,12 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { generatePageMetadata, generateBreadcrumbSchema } from '@/lib/seo';
 import { IconSymbol } from '@/components/ui/IconSymbol';
-import { RealScoutOfficeWidget } from '@/components/RealScout/RealScoutOfficeWidget';
+import { PageHero } from '@/components/ui/PageHero';
 
 export const metadata: Metadata = generatePageMetadata({
   title: 'Las Vegas Home Cash Offer Program | Dr. Jan Duffy',
   description:
-    'Fast cash-offer guidance for Las Vegas, Summerlin, and Henderson sellers from Dr. Jan Duffy, Good To Know REALTOR® at Berkshire Hathaway HomeServices Nevada Properties. No obligation consult. 702-500-1955.',
+    'Fast cash-offer guidance for Las Vegas, Summerlin, and Henderson sellers from Dr. Jan Duffy, Good To Know REALTOR®. No obligation consult. 702-500-1955.',
   keywords: ['cash offer', 'sell home fast', 'Las Vegas real estate', 'Dr. Jan Duffy', 'quick home sale'],
   url: '/cash-offer',
   image: '/images/cash-offer-og.jpg',
@@ -30,20 +30,11 @@ export default function CashOfferPage() {
         }}
       />
       <div className='min-h-screen bg-white'>
-        {/* Hero Section */}
-        <section className='bg-gradient-to-r from-blue-600 to-indigo-600 text-white py-16 lg:py-20'>
-          <div className='container mx-auto px-4'>
-            <div className='max-w-4xl mx-auto text-center'>
-              <h1 className='text-4xl lg:text-6xl font-bold mb-6'>
-                Las Vegas Home Cash Offer Options With Dr. Jan Duffy
-              </h1>
-              <p className='text-xl lg:text-2xl text-blue-100 leading-relaxed'>
-                When speed or certainty matters more than retail top dollar, Dr. Jan Duffy reviews your home&apos;s condition and comps, then explains cash-offer paths—including trade-offs versus a traditional MLS listing. Many sellers receive a written range within 24 hours. Call or text 702-500-1955.
-              </p>
-            </div>
-          </div>
-        </section>
-      <RealScoutOfficeWidget compact />
+        <PageHero
+          title={"Las Vegas home cash offer options"}
+          subtitle={"When speed or certainty matters more than retail top dollar, Dr. Jan Duffy reviews condition and recent nearby sales, then explains cash paths versus a traditional home listing. Call or text 702-500-1955."}
+          backgroundImageUrl='/images/sections/for-sale-sign.jpg'
+        />
 
 
         {/* Why Cash Offers Section */}

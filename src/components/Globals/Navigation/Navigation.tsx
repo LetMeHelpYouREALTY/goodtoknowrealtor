@@ -31,7 +31,7 @@ type MenuItem = {
 
 const menuItems: MenuItem[] = [
   {
-    label: 'Luxury Listings',
+    label: 'Listings',
     href: '/listings',
     icon: '🏛️',
     description: 'Handpicked luxury estates, penthouses, and signature properties across Las Vegas.',
@@ -82,9 +82,9 @@ const menuItems: MenuItem[] = [
         description: 'Step-by-step playbook tailored to first-time homebuyers.',
       },
       {
-        label: 'Off-Market Access',
+        label: 'Private Access',
         href: '/exclusive/off-market',
-        description: 'Gain access to private listings before they reach the MLS.',
+        description: 'Gain access to private listings before they reach public listings.',
       },
     ],
   },
@@ -103,12 +103,12 @@ const menuItems: MenuItem[] = [
       {
         label: 'Home Value Estimate',
         href: '/home-value',
-        description: 'Pinpoint pricing with AI insights plus expert review.',
+        description: 'Get a pricing estimate, then a local expert review.',
       },
       {
         label: 'Luxury Marketing',
         href: '/selling/luxury',
-        description: 'Film-quality media, international syndication, and private events.',
+        description: 'Film-quality media, global marketing, and private events.',
       },
       {
         label: 'Why List With Us',
@@ -156,7 +156,7 @@ const menuItems: MenuItem[] = [
       {
         label: 'Our Story',
         href: '/about',
-        description: 'Expert leadership backed by Berkshire Hathaway HomeServices.',
+        description: 'Meet Dr. Jan Duffy and how she helps Las Vegas buyers and sellers.',
       },
       {
         label: 'Testimonials',
@@ -185,7 +185,7 @@ interface DropdownMenuProps {
 function DropdownMenu({ children, isOpen }: DropdownMenuProps) {
   if (!isOpen) return null;
   return (
-    <div className='absolute top-full left-1/2 mt-3 w-[640px] max-w-[90vw] -translate-x-1/2 bg-[#faf8f5] rounded-sm shadow-2xl border border-[#c9a962]/20 z-50 transition-all duration-300 opacity-100 visible translate-y-0'>
+    <div className='absolute top-full left-1/2 mt-3 w-[640px] max-w-[90vw] -translate-x-1/2 bg-[#f4efe6] shadow-[0_12px_40px_rgba(28,22,18,0.12)] border border-[#1c1612]/15 z-50 transition-all duration-300 opacity-100 visible translate-y-0'>
       {children}
     </div>
   );
@@ -301,10 +301,10 @@ export function Navigation() {
   };
 
   const navPadding = isScrolled ? 'py-3' : 'py-4';
-  const navClasses = `sticky top-0 z-50 border-b backdrop-blur-md transition-all duration-300 ${
+  const navClasses = `sticky top-0 z-50 border-b transition-all duration-300 ${
     isScrolled
-      ? 'bg-[#0f1419]/97 shadow-[0_4px_30px_rgba(15,20,25,0.35)] border-[#c9a962]/20'
-      : 'bg-[#0f1419]/95 border-[#c9a962]/10'
+      ? 'bg-[#f4efe6]/97 shadow-[0_1px_0_rgba(28,22,18,0.08)] border-[#1c1612]/15'
+      : 'bg-[#f4efe6] border-[#1c1612]/15'
   }`;
 
   const activeDropdownItem = menuItems.find((item) => item.label === activeDropdown);
@@ -324,16 +324,16 @@ export function Navigation() {
           >
             {/* Logo */}
             <div className='flex-shrink-0'>
-              <Link href='/' className='flex items-center gap-3 rounded-lg px-2 py-1 hover:bg-white/5 transition-colors'>
-                <div className='flex items-center justify-center w-9 h-9 bg-[#c9a962] rounded-sm text-[#0f1419] text-xs font-bold tracking-wider shadow-md'>
+              <Link href='/' className='flex items-center gap-3 rounded-lg px-2 py-1 hover:bg-black/5 transition-colors'>
+                <div className='flex items-center justify-center w-9 h-9 bg-[#1c1612] rounded-sm text-[#f4efe6] text-xs font-bold tracking-wider'>
                   BHHS
                 </div>
                 <div className='hidden sm:block'>
-                  <div className='font-display text-lg font-semibold text-[#dfc07a] tracking-wide leading-tight'>
+                  <div className='font-display text-lg font-semibold text-[#1c1612] tracking-wide leading-tight'>
                     Dr. Jan Duffy
                   </div>
-                  <div className='text-[10px] uppercase tracking-[0.2em] text-white/50'>
-                    Luxury Real Estate
+                  <div className='text-[10px] uppercase tracking-[0.22em] text-[#8f3d2c]'>
+                    Street-by-street realtor
                   </div>
                 </div>
               </Link>
@@ -341,7 +341,7 @@ export function Navigation() {
 
             {/* Primary Navigation */}
             <div className='flex min-w-0 flex-1 justify-center'>
-              <ul className='flex min-w-0 items-center gap-2 sm:gap-3 overflow-x-auto py-2 px-1 sm:px-2 w-full justify-start lg:justify-center scroll-smooth'>
+              <ul className='flex min-w-0 items-center gap-2 sm:gap-3 overflow-x-auto py-2 px-1 sm:px-2 w-full justify-start lg:justify-center scroll-smooth [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden'>
                 {menuItems.map((item) => (
                   <li
                     key={item.label}
@@ -353,7 +353,7 @@ export function Navigation() {
                   >
                     <Link
                       href={item.href}
-                      className='flex min-w-max items-center gap-2 text-white/80 hover:text-[#dfc07a] font-medium transition-colors duration-200 px-3 py-2 rounded-sm hover:bg-white/5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#c9a962] focus-visible:outline-offset-2 whitespace-nowrap text-sm tracking-wide'
+                      className='flex min-w-max items-center gap-2 text-[#1c1612] hover:text-[#8f3d2c] font-medium transition-colors duration-200 px-3 py-2 rounded-sm hover:bg-black/5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#8f3d2c] focus-visible:outline-offset-2 whitespace-nowrap text-sm tracking-wide'
                       aria-haspopup={item.children ? 'true' : undefined}
                       aria-expanded={item.children ? activeDropdown === item.label : undefined}
                       data-track='menu_click'
@@ -370,7 +370,7 @@ export function Navigation() {
                       }}
                       onKeyDown={(event: ReactKeyboardEvent<HTMLAnchorElement>) => handleKeyDown(event, item)}
                     >
-                      <IconSymbol symbol={item.icon} className='h-4 w-4 text-[#c9a962]' ariaLabel={`${item.label} icon`} />
+                      <IconSymbol symbol={item.icon} className='hidden lg:block h-4 w-4 text-[#8f3d2c]' ariaLabel={`${item.label} icon`} />
                       {item.label}
                     </Link>
                     {item.children && isDesktop && (
@@ -429,23 +429,21 @@ export function Navigation() {
             <div className='flex items-center gap-2 sm:gap-3'>
               <Link
                 href='tel:702-500-1955'
-                className='flex lg:hidden items-center justify-center gap-2 bg-amber-600 text-white px-3 py-2 rounded-lg font-semibold hover:bg-amber-700 transition-colors text-xs uppercase tracking-wide shadow-md shadow-amber-500/20'
+                className='flex lg:hidden items-center justify-center gap-2 bg-[#8f3d2c] text-white px-3 py-2 font-semibold hover:bg-[#6e2e22] transition-colors text-xs uppercase tracking-wide'
                 aria-label='Call (702) 500-1955'
               >
-                <IconSymbol symbol='phone' className='h-4 w-4' ariaLabel='Phone icon' />
-                <span className='hidden sm:inline'>Call</span>
+                <span>Call</span>
               </Link>
               <div className='hidden lg:flex items-center gap-2 sm:gap-3 ml-2 sm:ml-4'>
                 <Link
                   href={bookHref}
-                  className='flex items-center justify-center gap-2 bg-blue-600 text-white px-4 sm:px-5 py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors text-xs sm:text-sm whitespace-nowrap tracking-wide shadow-md hover:shadow-lg shadow-blue-500/20'
-                  aria-label='Book consultation with Dr. Jan Duffy'
+                  className='flex items-center justify-center gap-2 text-[#1c1612] px-3 py-3 text-xs sm:text-sm whitespace-nowrap tracking-wide underline decoration-[#8f3d2c] underline-offset-4 hover:text-[#8f3d2c]'
                 >
                   Book Consultation
                 </Link>
                 <Link
                   href='tel:702-500-1955'
-                  className='flex items-center justify-center gap-2 bg-amber-600 text-white px-4 sm:px-6 py-3 rounded-lg font-semibold hover:bg-amber-700 transition-colors text-xs sm:text-sm whitespace-nowrap tracking-wide shadow-md hover:shadow-lg shadow-amber-500/20'
+                  className='flex items-center justify-center gap-2 bg-[#8f3d2c] text-white px-4 sm:px-6 py-3 font-semibold hover:bg-[#6e2e22] transition-colors text-xs sm:text-sm whitespace-nowrap tracking-wide'
                   aria-label='Call (702) 500-1955'
                 >
                   <IconSymbol symbol='phone' className='h-4 w-4' ariaLabel='Phone icon' />
@@ -453,7 +451,7 @@ export function Navigation() {
                 </Link>
                 <Link
                   href='sms:702-500-1955'
-                  className='flex items-center justify-center gap-2 bg-white text-gray-900 px-4 sm:px-6 py-3 rounded-lg font-semibold hover:bg-gray-50 transition-colors text-xs sm:text-sm whitespace-nowrap tracking-wide border-2 border-gray-300 shadow-md hover:shadow-lg'
+                  className='flex items-center justify-center gap-2 bg-transparent text-[#1c1612] px-4 sm:px-6 py-3 font-semibold hover:bg-black/5 transition-colors text-xs sm:text-sm whitespace-nowrap tracking-wide border border-[#1c1612]'
                   aria-label='Send Text to (702) 500-1955'
                 >
                   <IconSymbol symbol='chat' className='h-4 w-4' ariaLabel='Text icon' />

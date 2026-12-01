@@ -59,7 +59,7 @@ export function NeighborhoodMap({
       type: 'property',
       lat: 36.1581,
       lng: -115.3061,
-      image: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80',
+      image: '/images/sections/henderson-home.jpg',
       features: ['Pool', 'Garage', 'Fireplace']
     },
     {
@@ -73,7 +73,7 @@ export function NeighborhoodMap({
       type: 'property',
       lat: 36.1716,
       lng: -115.1391,
-      image: 'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80'
+      image: '/images/sections/henderson-home.jpg'
     },
     {
       id: '3',

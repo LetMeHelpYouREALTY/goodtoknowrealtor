@@ -12,14 +12,14 @@ import { IconSymbol } from '@/components/ui/IconSymbol';
 export const metadata: Metadata = generatePageMetadata({
   title: 'Luxury Homes Las Vegas, Summerlin & Henderson | Dr. Jan Duffy',
   description:
-    'Luxury estates, golf homes, and high-rise residences with Dr. Jan Duffy, Good To Know REALTOR® at Berkshire Hathaway HomeServices Nevada Properties. Summerlin, Henderson, Lake Las Vegas. 702-500-1955.',
+    'Luxury estates, golf homes, and high-rise residences with Dr. Jan Duffy, Good To Know REALTOR®. Summerlin, Henderson, Lake Las Vegas. 702-500-1955.',
   keywords: [
     'luxury homes Las Vegas',
     'Summerlin luxury real estate',
     'Henderson estates',
     'Lake Las Vegas homes',
     'Dr. Jan Duffy',
-    'Berkshire Hathaway Nevada Properties',
+    'Las Vegas realtor',
   ],
   url: '/luxury',
   image: '/images/luxury-real-estate-og.jpg',
@@ -37,42 +37,42 @@ export default function LuxuryPage() {
     {
       name: 'Summerlin',
       description: 'Premier master-planned community with luxury estates',
-      image: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+      image: '/images/sections/henderson-home.jpg',
       priceRange: '$800K - $5M+',
       features: ['Golf course communities', 'Mountain views', 'Private amenities', 'Nearby public schools'],
     },
     {
       name: 'Henderson',
       description: 'Luxury neighborhoods with stunning mountain views',
-      image: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+      image: '/images/sections/summerlin-estate.jpg',
       priceRange: '$600K - $3M+',
       features: ['Resort-style living', 'Lake communities', 'Hiking trails', 'Shopping centers'],
     },
     {
       name: 'Lake Las Vegas',
       description: 'Waterfront luxury with resort-style living',
-      image: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+      image: '/images/sections/luxury-interior.jpg',
       priceRange: '$1M - $8M+',
       features: ['Waterfront properties', 'Marina access', 'Golf courses', 'Resort amenities'],
     },
     {
       name: 'The Ridges',
       description: 'Ultra-luxury homes with Strip and valley views',
-      image: 'https://images.unsplash.com/photo-1600607687644-c7171b42498b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+      image: '/images/sections/luxury-interior.jpg',
       priceRange: '$2M - $15M+',
       features: ['Strip views', 'Private golf', 'Gated security', 'Custom estates'],
     },
     {
       name: 'MacDonald Highlands',
       description: 'Exclusive gated community with panoramic views',
-      image: 'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+      image: '/images/sections/las-vegas-valley.jpg',
       priceRange: '$1.5M - $10M+',
       features: ['Mountain views', 'Private amenities', 'Custom homes', 'Exclusive access'],
     },
     {
       name: 'Anthem Country Club',
       description: 'Golf course luxury with resort-style amenities',
-      image: 'https://images.unsplash.com/photo-1600607687644-c7171b42498b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+      image: '/images/sections/luxury-interior.jpg',
       priceRange: '$700K - $4M+',
       features: ['Championship golf', 'Country club', 'Tennis courts', 'Fine dining'],
     },
@@ -121,11 +121,11 @@ export default function LuxuryPage() {
 
         {/* Hero Section */}
         <PageHero
-          title='Luxury Real Estate in Las Vegas, Summerlin & Henderson'
-          subtitle='Dr. Jan Duffy, Good To Know REALTOR® with Berkshire Hathaway HomeServices Nevada Properties, guides discreet buyers and sellers through premier golf, guard-gated, and Strip-adjacent inventory. Call or text 702-500-1955.'
+          title={"Luxury Real Estate in Las Vegas, Summerlin & Henderson"}
+          subtitle={"Dr. Jan Duffy, Good To Know REALTOR®, guides discreet buyers and sellers through premier golf, guard-gated, and Strip-adjacent homes for sale. Call or text 702-500-1955."}
           gradientFromClassName='from-amber-900'
           gradientToClassName='to-amber-800'
-          backgroundImageUrl='https://images.unsplash.com/photo-1600607687644-c7171b42498b?auto=format&fit=crop&w=1973&q=80'
+          backgroundImageUrl='/images/sections/luxury-interior.jpg'
         >
           <Link
             href='/contact'
@@ -150,13 +150,13 @@ export default function LuxuryPage() {
                 Why Work With Dr. Jan Duffy on Luxury Closings?
               </h2>
               <p className="text-xl text-gray-600 leading-relaxed">
-                High-net-worth transactions demand discretion, accurate comps, and contract precision—services delivered through BHHS Nevada Properties and decades of valley luxury sales.
+                High-net-worth transactions demand discretion, accurate recent sales, and careful contracts—services delivered through and decades of valley luxury sales.
               </p>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
               {luxuryFeatures.map((feature, index) => (
-                <div key={index} className="text-center bg-gradient-to-br from-amber-50 to-yellow-50 rounded-xl p-6">
+                <div key={index} className="text-center bg-[#f4efe6] rounded-xl p-6">
                   <div className="text-4xl mb-4">{feature.icon}</div>
                   <h3 className="text-xl font-bold text-gray-900 mb-3">{feature.title}</h3>
                   <p className="text-gray-600">{feature.description}</p>
@@ -175,7 +175,7 @@ export default function LuxuryPage() {
               </h2>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto">
                 From The Ridges and MacDonald Highlands to Lake Las Vegas and Anthem Country Club—browse area pages, then tour active{' '}
-                <Link href='/listings' className='text-amber-700 font-semibold hover:text-amber-800'>MLS luxury listings</Link>.
+                <Link href='/listings' className='text-[#8f3d2c] font-semibold hover:text-amber-800'>luxury listings</Link>.
               </p>
             </div>
 
@@ -199,7 +199,7 @@ export default function LuxuryPage() {
                     <ul className="space-y-2 mb-6">
                       {area.features.map((feature, idx) => (
                         <li key={idx} className="flex items-center text-sm text-gray-600">
-                          <span className="text-amber-600 mr-2">•</span>
+                          <span className="text-[#8f3d2c] mr-2">•</span>
                           {feature}
                         </li>
                       ))}
@@ -225,12 +225,12 @@ export default function LuxuryPage() {
                 What Luxury Property Types Are Common in the Valley?
               </h2>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                Custom estates, tower residences, golf villas, and investment-grade rentals each follow different comp sets—match property type to financing and exit strategy early.
+                Custom estates, tower residences, golf villas, and investment-grade rentals each follow different comp sets—match home type to financing and exit strategy early.
               </p>
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-              <div className="bg-gradient-to-br from-amber-50 to-yellow-50 rounded-xl p-8">
+              <div className="bg-[#f4efe6] rounded-xl p-8">
                 <h3 className="text-2xl font-bold text-gray-900 mb-4">Custom Estates</h3>
                 <p className="text-gray-600 mb-4">
                   One-of-a-kind custom homes designed by renowned architects, featuring premium finishes, smart home technology, and resort-style amenities.
@@ -294,7 +294,7 @@ export default function LuxuryPage() {
           <div className="container">
             <div className="text-center mb-16">
               <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-6">
-                Where Can You Browse Live Luxury MLS Inventory?
+                Where Can You Browse Luxury Homes for Sale?
               </h2>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto">
                 Featured widgets pull current brokerage listings—confirm availability and attribution on each record before scheduling a private showing.
@@ -366,7 +366,7 @@ export default function LuxuryPage() {
         </section>
 
         {/* CTA Section */}
-        <section className="py-16 bg-gradient-to-r from-amber-600 via-yellow-600 to-amber-600 text-white">
+        <section className="py-16 bg-gradient-to-r from-[#1c1612] via-[#2a221c] to-[#1c1612] text-white">
           <div className="container text-center">
             <h2 className="text-3xl lg:text-4xl font-bold mb-6">
               How Do You Schedule a Private Luxury Consultation?

@@ -106,7 +106,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
           __html: JSON.stringify(articleSchema),
         }}
       />
-    <div className='min-h-screen bg-gradient-to-br from-amber-50 to-yellow-50'>
+    <div className='min-h-screen bg-[#f4efe6]'>
       {/* Breadcrumb */}
       <nav className='bg-white border-b border-gray-200'>
         <div className='container py-4'>
@@ -226,7 +226,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
           )}
 
           {/* Call-to-Action */}
-          <div className='mt-12 bg-gradient-to-r from-amber-600 to-yellow-600 text-white rounded-2xl p-8 text-center'>
+          <div className='mt-12 bg-[#1c1612] text-[#f4efe6] rounded-2xl p-8 text-center'>
             <h2 className='text-2xl lg:text-3xl font-bold mb-4'>
               Ready to Explore Las Vegas Real Estate?
             </h2>
@@ -240,7 +240,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                 className='bg-white text-amber-800 px-8 py-4 rounded-lg font-bold text-lg hover:bg-amber-50 transition-colors duration-200 shadow-lg'
               >
                 <Image
-                  src='https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=24&h=24&q=80'
+                  src='/images/dr-jan-duffy-headshot.png'
                   alt='Phone'
                   width={24}
                   height={24}

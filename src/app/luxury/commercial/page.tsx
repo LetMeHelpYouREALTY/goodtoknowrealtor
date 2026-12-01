@@ -1,13 +1,14 @@
 import { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
+import { PageHero } from '@/components/ui/PageHero';
 import { RealScoutOfficeWidget } from '@/components/RealScout/RealScoutOfficeWidget';
 
 export const metadata: Metadata = {
   alternates: { canonical: '/luxury/commercial' },
   title: 'Luxury Commercial Real Estate Las Vegas | Dr. Jan Duffy',
   description:
-    'Office, retail, and mixed-use commercial guidance in Las Vegas with Dr. Jan Duffy, Good To Know REALTOR® at Berkshire Hathaway HomeServices Nevada Properties. 702-500-1955.',
+    'Office, retail, and mixed-use commercial guidance in Las Vegas with Dr. Jan Duffy, Good To Know REALTOR®. 702-500-1955.',
   keywords: 'luxury commercial properties Las Vegas, commercial real estate, office buildings, retail spaces, commercial investment',
   openGraph: {
     title: 'Luxury Commercial Real Estate Las Vegas | Dr. Jan Duffy',
@@ -20,37 +21,11 @@ export const metadata: Metadata = {
 export default function LuxuryCommercialPage() {
   return (
     <div className='min-h-screen bg-white'>
-      {/* Hero Section */}
-      <section className='bg-gradient-to-br from-gray-900 to-gray-800 text-white py-20'>
-        <div className='container mx-auto px-4'>
-          <div className='max-w-4xl mx-auto text-center'>
-            <h1 className='text-5xl font-bold mb-6'>
-              Luxury & Income Commercial Real Estate in Las Vegas
-            </h1>
-            <p className='text-xl text-gray-300 mb-8'>
-              Dr. Jan Duffy connects investors and owner-users to office, retail, and mixed-use assets along Las Vegas&apos;s growth corridors—with cash-flow models and local tenant demand insight. Call or text 702-500-1955.
-            </p>
-            <div className='flex flex-col sm:flex-row gap-4 justify-center'>
-              <Link
-                href='/contact'
-                className='bg-amber-600 text-white px-8 py-4 rounded-lg font-semibold hover:bg-amber-700 transition-colors'
-              >
-                View Commercial Properties
-              </Link>
-              <Link
-                href='/luxury'
-                className='border border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-gray-900 transition-colors'
-              >
-                Explore All Luxury Properties
-              </Link>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <RealScoutOfficeWidget compact />
-
-      {/* Commercial Investment Benefits */}
+      <PageHero
+        title={"Luxury & Income Commercial Real Estate in Las Vegas"}
+        subtitle={"Dr. Jan Duffy connects investors and owner-users to office, retail, and mixed-use assets along Las Vegas's growth corridors—with cash-flow models and local tenant demand insight. Call or text 702-500-1955."}
+      />
+{/* Commercial Investment Benefits */}
       <section className='py-20 bg-white'>
         <div className='container mx-auto px-4'>
           <div className='max-w-6xl mx-auto'>
@@ -65,10 +40,8 @@ export default function LuxuryCommercialPage() {
 
             <div className='grid md:grid-cols-3 gap-8 mb-16'>
               <div className='text-center p-6 bg-gray-50 rounded-lg'>
-                <div className='w-16 h-16 bg-amber-600 rounded-full flex items-center justify-center mx-auto mb-4'>
-                  <svg className='w-8 h-8 text-white' fill='none' stroke='currentColor' viewBox='0 0 24 24'>
-                    <path strokeLinecap='round' strokeLinejoin='round' strokeWidth={2} d='M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1' />
-                  </svg>
+                <div className='mx-auto mb-4 flex h-16 w-16 items-center justify-center'>
+                  <Image src='/images/dr-jan-duffy-brand-seal.png' alt='Dr. Jan Duffy Good To Know REALTOR brand seal' width={64} height={64} className='h-16 w-16 rounded-full object-cover' />
                 </div>
                 <h3 className='text-xl font-semibold text-gray-900 mb-3'>Strong Cash Flow</h3>
                 <p className='text-gray-600'>
@@ -78,23 +51,19 @@ export default function LuxuryCommercialPage() {
               </div>
 
               <div className='text-center p-6 bg-gray-50 rounded-lg'>
-                <div className='w-16 h-16 bg-amber-600 rounded-full flex items-center justify-center mx-auto mb-4'>
-                  <svg className='w-8 h-8 text-white' fill='none' stroke='currentColor' viewBox='0 0 24 24'>
-                    <path strokeLinecap='round' strokeLinejoin='round' strokeWidth={2} d='M13 7h8m0 0v8m0-8l-8 8-4-4-6 6' />
-                  </svg>
+                <div className='mx-auto mb-4 flex h-16 w-16 items-center justify-center'>
+                  <Image src='/images/dr-jan-duffy-brand-seal.png' alt='Dr. Jan Duffy Good To Know REALTOR brand seal' width={64} height={64} className='h-16 w-16 rounded-full object-cover' />
                 </div>
                 <h3 className='text-xl font-semibold text-gray-900 mb-3'>Appreciation Potential</h3>
                 <p className='text-gray-600'>
-                  Las Vegas&apos; growing economy and business expansion drive 
+                  Las Vegas' growing economy and business expansion drive 
                   consistent commercial property value appreciation.
                 </p>
               </div>
 
               <div className='text-center p-6 bg-gray-50 rounded-lg'>
-                <div className='w-16 h-16 bg-amber-600 rounded-full flex items-center justify-center mx-auto mb-4'>
-                  <svg className='w-8 h-8 text-white' fill='none' stroke='currentColor' viewBox='0 0 24 24'>
-                    <path strokeLinecap='round' strokeLinejoin='round' strokeWidth={2} d='M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z' />
-                  </svg>
+                <div className='mx-auto mb-4 flex h-16 w-16 items-center justify-center'>
+                  <Image src='/images/dr-jan-duffy-brand-seal.png' alt='Dr. Jan Duffy Good To Know REALTOR brand seal' width={64} height={64} className='h-16 w-16 rounded-full object-cover' />
                 </div>
                 <h3 className='text-xl font-semibold text-gray-900 mb-3'>Tax Benefits</h3>
                 <p className='text-gray-600'>
@@ -117,7 +86,7 @@ export default function LuxuryCommercialPage() {
               </h2>
               <p className='text-xl text-gray-600 max-w-3xl mx-auto'>
                 Discover our curated selection of premium commercial properties 
-                in Las Vegas&apos; most desirable business locations.
+                in Las Vegas' most desirable business locations.
               </p>
             </div>
 
@@ -142,7 +111,7 @@ export default function LuxuryCommercialPage() {
             <div className='grid md:grid-cols-2 lg:grid-cols-3 gap-8'>
               <div className='bg-white rounded-lg shadow-lg overflow-hidden'>
                 <Image
-                  src='https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80'
+                  src='/images/sections/luxury-condo.jpg'
                   alt='Luxury office building'
                   width={400}
                   height={250}
@@ -156,7 +125,7 @@ export default function LuxuryCommercialPage() {
                   </p>
                   <Link
                     href='/contact'
-                    className='text-amber-600 font-semibold hover:text-amber-700'
+                    className='text-[#8f3d2c] font-semibold hover:text-[#8f3d2c]'
                   >
                     View Office Properties →
                   </Link>
@@ -165,7 +134,7 @@ export default function LuxuryCommercialPage() {
 
               <div className='bg-white rounded-lg shadow-lg overflow-hidden'>
                 <Image
-                  src='https://images.unsplash.com/photo-1441986300917-64674bd600d8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80'
+                  src='/images/sections/luxury-condo.jpg'
                   alt='Premium retail space'
                   width={400}
                   height={250}
@@ -179,7 +148,7 @@ export default function LuxuryCommercialPage() {
                   </p>
                   <Link
                     href='/contact'
-                    className='text-amber-600 font-semibold hover:text-amber-700'
+                    className='text-[#8f3d2c] font-semibold hover:text-[#8f3d2c]'
                   >
                     View Retail Properties →
                   </Link>
@@ -188,7 +157,7 @@ export default function LuxuryCommercialPage() {
 
               <div className='bg-white rounded-lg shadow-lg overflow-hidden'>
                 <Image
-                  src='https://images.unsplash.com/photo-1582407947304-fd86f028f716?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80'
+                  src='/images/sections/investment-home.jpg'
                   alt='Mixed-use development'
                   width={400}
                   height={250}
@@ -202,7 +171,7 @@ export default function LuxuryCommercialPage() {
                   </p>
                   <Link
                     href='/contact'
-                    className='text-amber-600 font-semibold hover:text-amber-700'
+                    className='text-[#8f3d2c] font-semibold hover:text-[#8f3d2c]'
                   >
                     View Mixed-Use Properties →
                   </Link>
@@ -225,12 +194,12 @@ export default function LuxuryCommercialPage() {
                 <p className='text-lg text-gray-600 mb-6'>
                   Our comprehensive investment analysis helps you evaluate commercial 
                   properties based on key financial metrics, market conditions, and 
-                  growth potential in Las Vegas&apos; dynamic business environment.
+                  growth potential in Las Vegas' dynamic business environment.
                 </p>
                 
                 <div className='space-y-4'>
                   <div className='flex items-start'>
-                    <div className='w-6 h-6 bg-amber-600 rounded-full flex items-center justify-center mr-4 mt-1'>
+                    <div className='w-6 h-6 bg-[#1c1612] rounded-full flex items-center justify-center mr-4 mt-1'>
                       <svg className='w-3 h-3 text-white' fill='currentColor' viewBox='0 0 20 20'>
                         <path fillRule='evenodd' d='M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z' clipRule='evenodd' />
                       </svg>
@@ -244,7 +213,7 @@ export default function LuxuryCommercialPage() {
                   </div>
 
                   <div className='flex items-start'>
-                    <div className='w-6 h-6 bg-amber-600 rounded-full flex items-center justify-center mr-4 mt-1'>
+                    <div className='w-6 h-6 bg-[#1c1612] rounded-full flex items-center justify-center mr-4 mt-1'>
                       <svg className='w-3 h-3 text-white' fill='currentColor' viewBox='0 0 20 20'>
                         <path fillRule='evenodd' d='M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z' clipRule='evenodd' />
                       </svg>
@@ -258,7 +227,7 @@ export default function LuxuryCommercialPage() {
                   </div>
 
                   <div className='flex items-start'>
-                    <div className='w-6 h-6 bg-amber-600 rounded-full flex items-center justify-center mr-4 mt-1'>
+                    <div className='w-6 h-6 bg-[#1c1612] rounded-full flex items-center justify-center mr-4 mt-1'>
                       <svg className='w-3 h-3 text-white' fill='currentColor' viewBox='0 0 20 20'>
                         <path fillRule='evenodd' d='M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z' clipRule='evenodd' />
                       </svg>
@@ -275,7 +244,7 @@ export default function LuxuryCommercialPage() {
 
               <div className='relative'>
                 <Image
-                  src='https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80'
+                  src='/images/sections/henderson-home.jpg'
                   alt='Las Vegas commercial district'
                   width={600}
                   height={400}
@@ -311,25 +280,25 @@ export default function LuxuryCommercialPage() {
                 <h3 className='text-2xl font-semibold text-gray-900 mb-4'>Financial Metrics</h3>
                 <ul className='space-y-3 text-gray-600'>
                   <li className='flex items-start'>
-                    <svg className='w-5 h-5 text-amber-600 mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
+                    <svg className='w-5 h-5 text-[#8f3d2c] mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
                       <path fillRule='evenodd' d='M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z' clipRule='evenodd' />
                     </svg>
                     Cap Rate (Capitalization Rate)
                   </li>
                   <li className='flex items-start'>
-                    <svg className='w-5 h-5 text-amber-600 mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
+                    <svg className='w-5 h-5 text-[#8f3d2c] mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
                       <path fillRule='evenodd' d='M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z' clipRule='evenodd' />
                     </svg>
                     Cash-on-Cash Return
                   </li>
                   <li className='flex items-start'>
-                    <svg className='w-5 h-5 text-amber-600 mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
+                    <svg className='w-5 h-5 text-[#8f3d2c] mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
                       <path fillRule='evenodd' d='M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z' clipRule='evenodd' />
                     </svg>
                     Net Operating Income (NOI)
                   </li>
                   <li className='flex items-start'>
-                    <svg className='w-5 h-5 text-amber-600 mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
+                    <svg className='w-5 h-5 text-[#8f3d2c] mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
                       <path fillRule='evenodd' d='M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z' clipRule='evenodd' />
                     </svg>
                     Internal Rate of Return (IRR)
@@ -341,25 +310,25 @@ export default function LuxuryCommercialPage() {
                 <h3 className='text-2xl font-semibold text-gray-900 mb-4'>Market Factors</h3>
                 <ul className='space-y-3 text-gray-600'>
                   <li className='flex items-start'>
-                    <svg className='w-5 h-5 text-amber-600 mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
+                    <svg className='w-5 h-5 text-[#8f3d2c] mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
                       <path fillRule='evenodd' d='M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z' clipRule='evenodd' />
                     </svg>
                     Occupancy Rates and Trends
                   </li>
                   <li className='flex items-start'>
-                    <svg className='w-5 h-5 text-amber-600 mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
+                    <svg className='w-5 h-5 text-[#8f3d2c] mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
                       <path fillRule='evenodd' d='M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z' clipRule='evenodd' />
                     </svg>
                     Rental Rate Growth
                   </li>
                   <li className='flex items-start'>
-                    <svg className='w-5 h-5 text-amber-600 mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
+                    <svg className='w-5 h-5 text-[#8f3d2c] mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
                       <path fillRule='evenodd' d='M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z' clipRule='evenodd' />
                     </svg>
                     Economic Development Plans
                   </li>
                   <li className='flex items-start'>
-                    <svg className='w-5 h-5 text-amber-600 mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
+                    <svg className='w-5 h-5 text-[#8f3d2c] mr-3 mt-0.5' fill='currentColor' viewBox='0 0 20 20'>
                       <path fillRule='evenodd' d='M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z' clipRule='evenodd' />
                     </svg>
                     Supply and Demand Dynamics
@@ -372,7 +341,7 @@ export default function LuxuryCommercialPage() {
       </section>
 
       {/* CTA Section */}
-      <section className='py-20 bg-amber-600'>
+      <section className='py-20 bg-[#1c1612]'>
         <div className='container mx-auto px-4'>
           <div className='max-w-4xl mx-auto text-center text-white'>
             <h2 className='text-4xl font-bold mb-6'>
@@ -384,14 +353,14 @@ export default function LuxuryCommercialPage() {
             </p>
             <div className='flex flex-col sm:flex-row gap-4 justify-center'>
               <Link
-                href='/contact'
-                className='bg-white text-amber-600 px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-colors'
+                href='#book-market'
+                className='bg-white text-[#8f3d2c] px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-colors'
               >
                 Schedule Investment Consultation
               </Link>
               <Link
                 href='/luxury'
-                className='border border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-amber-600 transition-colors'
+                className='border border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-[#8f3d2c] transition-colors'
               >
                 Explore All Luxury Properties
               </Link>

@@ -31,7 +31,7 @@ export default function TeamPage() {
       experience: '20+ Years',
       specialties: ['Luxury Properties', 'Investment Real Estate', 'First-Time Buyers', 'Market Analysis'],
       bio: 'Dr. Jan Duffy leads Las Vegas\'s premier real estate team with $127M+ in sales volume and 500+ successful transactions. Her expertise spans luxury properties, investment real estate, and first-time buyer guidance.',
-      image: 'https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=400&q=80',
+      image: '/images/sections/las-vegas-valley.jpg',
       achievements: [
         'Las Vegas Real Estate Agent',
         '$127M+ Total Sales Volume',
@@ -50,7 +50,7 @@ export default function TeamPage() {
       experience: '8+ Years',
       specialties: ['First-Time Buyers', 'Luxury Homes', 'New Construction', 'Relocation Services'],
       bio: 'Sarah specializes in guiding first-time buyers through the Las Vegas market. Her attention to detail and market knowledge help clients find their perfect home.',
-      image: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=400&q=80',
+      image: '/images/sections/las-vegas-valley.jpg',
       achievements: [
         '200+ First-Time Buyer Transactions',
         'Luxury Home Specialist',
@@ -69,7 +69,7 @@ export default function TeamPage() {
       experience: '12+ Years',
       specialties: ['Investment Properties', 'Rental Analysis', 'Portfolio Building', 'Market Timing'],
       bio: 'Michael helps clients build wealth through strategic real estate investments. His analytical approach and market insights guide successful investment decisions.',
-      image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=400&q=80',
+      image: '/images/sections/las-vegas-valley.jpg',
       achievements: [
         '$50M+ Investment Sales Volume',
         'Portfolio Building Expert',
@@ -88,7 +88,7 @@ export default function TeamPage() {
       experience: '10+ Years',
       specialties: ['Luxury Estates', 'High-End Condos', 'Golf Course Homes', 'Communities'],
       bio: 'Jennifer specializes in luxury properties and luxury communities. Her discretion and market knowledge serve high-net-worth clients throughout Las Vegas.',
-      image: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=400&q=80',
+      image: '/images/sections/las-vegas-valley.jpg',
       achievements: [
         'Luxury Property Expert',
         'Luxury community Specialist',
@@ -332,7 +332,7 @@ export default function TeamPage() {
                   </li>
                   <li className="flex items-center">
                     <IconSymbol symbol='🎯' className='text-blue-500 mr-3 h-5 w-5' ariaLabel='Results icon' />
-                    <span className="text-gray-700">Dedicated specialists for different property types</span>
+                    <span className="text-gray-700">Dedicated specialists for different home types</span>
                   </li>
                   <li className="flex items-center">
                     <IconSymbol symbol='⚡' className='text-blue-500 mr-3 h-5 w-5' ariaLabel='Fast response icon' />
@@ -352,7 +352,7 @@ export default function TeamPage() {
               </div>
               <div className="relative">
                 <Image
-                  src="https://images.unsplash.com/photo-1521791136064-7986c2920216?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400&q=80"
+                  src="/images/sections/las-vegas-valley.jpg"
                   alt="Las Vegas real estate team collaboration"
                   width={600}
                   height={400}

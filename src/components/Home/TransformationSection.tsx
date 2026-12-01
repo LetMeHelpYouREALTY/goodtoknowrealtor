@@ -39,7 +39,7 @@ const personas: PersonaCard[] = [
     persona: 'buyers',
     headline: 'Stop Losing Homes to Higher Offers',
     painPoint: 'I searched 3 homes but lost every offer to higher bids. I kept getting outbid, paying above asking, or watching my dream home go to cash buyers. I was stuck in bidding wars with no advantage.',
-    approach: 'Dr. Jan leverages her agent network to give you access to off-market properties that never hit public listings. She uses insider market knowledge to craft winning offers without overpaying. Her negotiation strategy helps clients secure homes at asking price—not above it.',
+    approach: 'Dr. Jan leverages her agent network to give you access to private properties that never hit public listings. She uses insider market knowledge to craft winning offers without overpaying. Her negotiation strategy helps clients secure homes at asking price—not above it.',
     result: {
       headline: 'First offer accepted, $850K home in Summerlin, 18 days to closing—UNDER asking price.',
       details: '$850K Purchase | 18 Days to Close'
@@ -47,17 +47,17 @@ const personas: PersonaCard[] = [
     client: {
       name: 'Sarah & Mike Johnson',
       location: 'Summerlin',
-      quote: 'Lost 3 homes to higher offers. Dr. Jan found us an off-market property—first offer accepted, UNDER asking price.',
-      image: 'https://images.unsplash.com/photo-1556157382-97eda2d62296?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&h=150&q=80',
+      quote: 'Lost 3 homes to higher offers. Dr. Jan found us an private home—first offer accepted, UNDER asking price.',
+      image: '/images/sections/las-vegas-valley.jpg',
       rating: 5
     },
     stats: [
-      { partiallyHighlighted: '40%', full: 'of buyer clients secure off-market properties' },
+      { partiallyHighlighted: '40%', full: 'of buyer clients secure private properties' },
       { partiallyHighlighted: '$25K-$50K', full: 'average savings vs. competitive bidding' },
       { partiallyHighlighted: '22 days', full: 'average time to close (vs. industry 35-45 days)' }
     ],
     cta: {
-      text: 'See Off-Market Properties',
+      text: 'See Private Home Opportunities',
       link: '/exclusive'
     },
     icon: '🏠'
@@ -70,13 +70,13 @@ const personas: PersonaCard[] = [
     approach: "Dr. Jan's data-driven pricing strategy analyzes 200+ comparable properties, not just automated estimates. She uses professional staging and targeted marketing to attract 8+ qualified offers. Her approach maximizes your sale price while minimizing time on market.",
     result: {
       headline: 'Sold for $125K over asking in just 6 days. Eight competing offers. Closed in 14 days total.',
-      details: '$125K Over Asking | 6 Days on Market'
+      details: '$125K Over Asking | 6 How Long Homes Take to Sell'
     },
     client: {
       name: 'Robert & Diane Chen',
       location: 'Henderson',
       quote: "Worried we'd sit on market for months. Dr. Jan's staging and pricing strategy: 8 offers in 6 days, $125K over asking.",
-      image: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&h=150&q=80',
+      image: '/images/sections/las-vegas-valley.jpg',
       rating: 5
     },
     stats: [
@@ -104,7 +104,7 @@ const personas: PersonaCard[] = [
       name: 'Alex Martinez',
       location: 'Las Vegas',
       quote: "Built a $2.3M rental portfolio with Dr. Jan's guidance. Cash flow increased 340% since 2022.",
-      image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&h=150&q=80',
+      image: '/images/sections/las-vegas-valley.jpg',
       rating: 5
     },
     stats: [
@@ -186,7 +186,7 @@ export function TransformationSection() {
                     />
                   </div>
                   <div className='flex-1'>
-                    <h4 className='font-bold text-gray-900'>{persona.client.name}</h4>
+                    <p className='font-bold text-gray-900'>{persona.client.name}</p>
                     <p className='text-sm text-gray-600'>{persona.client.location}</p>
                     <div className='flex text-amber-400 mt-1'>
                       {[...Array(persona.client.rating)].map((_, i) => (
@@ -233,7 +233,7 @@ export function TransformationSection() {
         </div>
 
         {/* Master CTA */}
-        <div className='text-center bg-gradient-to-r from-amber-50 to-yellow-50 rounded-2xl p-12'>
+        <div className='text-center bg-[#f4efe6] rounded-2xl p-12'>
           <h3 className='text-2xl md:text-3xl font-bold text-gray-900 mb-4'>
             Ready to Transform Your Real Estate Experience?
           </h3>

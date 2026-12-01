@@ -44,7 +44,7 @@ export default function NotFound() {
             className='inline-flex items-center bg-amber-600 text-white px-6 py-2 rounded-lg font-semibold hover:bg-amber-700 transition-colors duration-200'
           >
             <Image
-              src='https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=24&h=24&q=80'
+              src='/images/dr-jan-duffy-headshot.png'
               alt='Phone'
               width={24}
               height={24}

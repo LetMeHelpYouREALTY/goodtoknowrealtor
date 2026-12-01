@@ -30,7 +30,7 @@ const trustBadges: TrustBadge[] = [
     title: '$127M+ Luxury Sales',
     description: 'Proven track record in high-end properties and exclusive listings',
     icon: '💰',
-    verification: 'MLS verified statistics'
+    verification: 'verified statistics'
   },
   {
     id: '4',
@@ -41,15 +41,15 @@ const trustBadges: TrustBadge[] = [
   },
   {
     id: '5',
-    title: 'Berkshire Hathaway',
-    description: 'Berkshire Hathaway HomeServices Nevada Properties',
+    title: 'Local market depth',
+    description: 'Street-level pricing across Las Vegas, Summerlin, and Henderson',
     icon: '🏢',
-    verification: 'Official franchise member'
+    verification: '117+ neighborhoods covered'
   },
   {
     id: '6',
     title: 'Exclusive Access',
-    description: 'Off-market properties and pre-market listings',
+    description: 'Private homes and coming-soon listings',
     icon: '🔑',
     verification: 'Network verified'
   }
@@ -57,7 +57,7 @@ const trustBadges: TrustBadge[] = [
 
 export function TrustBadges() {
   return (
-    <div className='bg-gradient-to-br from-amber-50 to-yellow-50 py-12'>
+    <div className='bg-[#f4efe6] py-12'>
       <div className='container mx-auto px-4'>
         <div className='text-center mb-8'>
           <h2 className='text-2xl md:text-3xl font-bold text-gray-900 mb-4'>

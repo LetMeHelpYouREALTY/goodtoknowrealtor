@@ -60,7 +60,7 @@ export async function POST(request: NextRequest) {
     }
 
     // Here you would typically:
-    // 1. Query your database or MLS system
+    // 1. Query your database or system
     // 2. Apply filters (price range, bedrooms, etc.)
     // 3. Return formatted results
     
@@ -79,7 +79,7 @@ export async function POST(request: NextRequest) {
         bedrooms: 3,
         bathrooms: 2,
         sqft: 1800,
-        image: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300&q=80'
+        image: '/images/sections/henderson-home.jpg'
       },
       {
         id: '2',
@@ -88,7 +88,7 @@ export async function POST(request: NextRequest) {
         bedrooms: 4,
         bathrooms: 3,
         sqft: 2200,
-        image: 'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300&q=80'
+        image: '/images/sections/henderson-home.jpg'
       }
     ];
 

@@ -41,8 +41,8 @@ export default function MarketInsightsFullPage() {
       <div className='min-h-screen bg-gray-50'>
         {/* Hero Section */}
         <PageHero
-          title='Las Vegas Real Estate Market Insights'
-          subtitle='Comprehensive market analysis, trends, and data-driven insights from Dr. Jan Duffy, your Premier Good To Know REALTOR®'
+          title={"Las Vegas Real Estate Market Insights"}
+          subtitle={"Comprehensive market analysis, trends, and data-driven insights from Dr. Jan Duffy, your Premier Good To Know REALTOR®"}
           showOfficeListings={false}
         />
 
@@ -98,14 +98,14 @@ export default function MarketInsightsFullPage() {
                 Need Personalized Market Analysis?
               </h2>
               <p className='text-xl text-gray-600 mb-8'>
-                Dr. Jan Duffy provides customized market insights tailored to your specific neighborhood and property type
+                Dr. Jan Duffy provides customized market insights tailored to your specific neighborhood and home type
               </p>
               
               <div className='grid grid-cols-1 md:grid-cols-2 gap-6'>
                 <div className='bg-gradient-to-br from-blue-50 to-indigo-50 rounded-xl p-6'>
                   <h3 className='text-xl font-bold text-gray-900 mb-4'>Free Market Consultation</h3>
                   <p className='text-gray-600 mb-4'>
-                    Get a personalized market analysis for your specific area and property type
+                    Get a personalized market analysis for your specific area and home type
                   </p>
                   <a 
                     href='/contact'

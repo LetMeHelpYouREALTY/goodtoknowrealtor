@@ -112,7 +112,7 @@ export function MarketVisualizations({ area = 'Las Vegas Valley', className = ''
   const getMetricLabel = (metric: string) => {
     switch (metric) {
       case 'price': return 'Average Price';
-      case 'inventory': return 'Active Listings';
+      case 'homes for sale': return 'Active Listings';
       case 'sales': return 'Monthly Sales';
       default: return metric;
     }
@@ -224,7 +224,7 @@ export function MarketVisualizations({ area = 'Las Vegas Valley', className = ''
             <div className="text-2xl font-bold text-yellow-600">
               {marketData.daysOnMarket}
             </div>
-            <div className="text-sm text-yellow-800">Days on Market</div>
+            <div className="text-sm text-yellow-800">How Long Homes Take to Sell</div>
             <div className="text-xs text-yellow-600 mt-1">
               Average time to sell
             </div>
@@ -251,7 +251,7 @@ export function MarketVisualizations({ area = 'Las Vegas Valley', className = ''
           <div className="flex gap-2">
             {[
               { value: 'price', label: 'Price' },
-              { value: 'inventory', label: 'Inventory' },
+              { value: 'inventory', label: 'Homes Available' },
               { value: 'sales', label: 'Sales' }
             ].map(metric => (
               <button
@@ -314,7 +314,7 @@ export function MarketVisualizations({ area = 'Las Vegas Valley', className = ''
           </div>
           <p className="text-sm text-blue-800">
             {selectedMetric === 'price' && 'Home prices have shown steady growth over the past year, with the average price increasing by 8.5%. This indicates a strong seller\'s market.'}
-            {selectedMetric === 'inventory' && 'Active listings have been gradually increasing, providing more options for buyers. Inventory levels remain balanced for the current market conditions.'}
+            {selectedMetric === 'inventory' && 'Active listings have been gradually increasing, providing more options for buyers. Homes for sale remain balanced for the current market conditions.'}
             {selectedMetric === 'sales' && 'Monthly sales activity has been consistent, showing healthy market momentum. Sales typically peak in spring and summer months.'}
           </p>
         </div>
@@ -367,7 +367,7 @@ export function MarketVisualizations({ area = 'Las Vegas Valley', className = ''
       <div className="p-4 border-t border-gray-200 bg-yellow-50">
         <p className="text-xs text-yellow-800">
           <strong>Disclaimer:</strong> Market data is provided for informational purposes only and should not be considered as investment advice. 
-          Real estate markets can be unpredictable and vary significantly by neighborhood and property type. 
+          Real estate markets can be unpredictable and vary significantly by neighborhood and home type. 
           Consult with a qualified real estate professional for personalized market analysis.
         </p>
       </div>

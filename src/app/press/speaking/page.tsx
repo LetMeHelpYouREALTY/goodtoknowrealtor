@@ -1,6 +1,7 @@
 import { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
+import { PageHero } from '@/components/ui/PageHero';
 import { RealScoutOfficeWidget } from '@/components/RealScout/RealScoutOfficeWidget';
 
 export const metadata: Metadata = {
@@ -18,38 +19,11 @@ export const metadata: Metadata = {
 export default function SpeakingEngagementsPage() {
   return (
     <div className='min-h-screen bg-white'>
-      {/* Hero Section */}
-      <section className='bg-gradient-to-br from-gray-900 to-gray-800 text-white py-20'>
-        <div className='container mx-auto px-4'>
-          <div className='max-w-4xl mx-auto text-center'>
-            <h1 className='text-5xl font-bold mb-6'>
-              Speaking Engagements
-            </h1>
-            <p className='text-xl text-gray-300 mb-8'>
-              Book Dr. Jan Duffy for expert presentations on Las Vegas luxury 
-              real estate market trends, investment strategies, and market insights.
-            </p>
-            <div className='flex flex-col sm:flex-row gap-4 justify-center'>
-              <Link
-                href='/contact'
-                className='bg-amber-600 text-white px-8 py-4 rounded-lg font-semibold hover:bg-amber-700 transition-colors'
-              >
-                Book Speaking Engagement
-              </Link>
-              <Link
-                href='/press'
-                className='border border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-gray-900 transition-colors'
-              >
-                View All Press
-              </Link>
-            </div>
-          </div>
-        </div>
-      </section>
-      <RealScoutOfficeWidget compact />
-
-
-      {/* Speaking Topics */}
+      <PageHero
+        title={"Speaking Engagements"}
+        subtitle={"Book Dr. Jan Duffy for expert presentations on Las Vegas luxury real estate market trends, investment strategies, and market insights."}
+      />
+{/* Speaking Topics */}
       <section className='py-20 bg-white'>
         <div className='container mx-auto px-4'>
           <div className='max-w-6xl mx-auto'>
@@ -66,7 +40,7 @@ export default function SpeakingEngagementsPage() {
             <div className='grid md:grid-cols-2 lg:grid-cols-3 gap-8'>
               <div className='bg-white rounded-lg shadow-lg overflow-hidden'>
                 <Image
-                  src='https://images.unsplash.com/photo-1554224155-6726b3ff858f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80'
+                  src='/images/sections/market-desk.jpg'
                   alt='Luxury real estate market trends'
                   width={400}
                   height={250}
@@ -80,7 +54,7 @@ export default function SpeakingEngagementsPage() {
                   </p>
                   <Link
                     href='/contact'
-                    className='text-amber-600 font-semibold hover:text-amber-700'
+                    className='text-[#8f3d2c] font-semibold hover:text-[#8f3d2c]'
                   >
                     Book This Topic →
                   </Link>
@@ -89,7 +63,7 @@ export default function SpeakingEngagementsPage() {
 
               <div className='bg-white rounded-lg shadow-lg overflow-hidden'>
                 <Image
-                  src='https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80'
+                  src='/images/sections/henderson-home.jpg'
                   alt='Real estate investment strategies'
                   width={400}
                   height={250}
@@ -103,7 +77,7 @@ export default function SpeakingEngagementsPage() {
                   </p>
                   <Link
                     href='/contact'
-                    className='text-amber-600 font-semibold hover:text-amber-700'
+                    className='text-[#8f3d2c] font-semibold hover:text-[#8f3d2c]'
                   >
                     Book This Topic →
                   </Link>
@@ -112,7 +86,7 @@ export default function SpeakingEngagementsPage() {
 
               <div className='bg-white rounded-lg shadow-lg overflow-hidden'>
                 <Image
-                  src='https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80'
+                  src='/images/sections/las-vegas-valley.jpg'
                   alt='Las Vegas market insights'
                   width={400}
                   height={250}
@@ -126,7 +100,7 @@ export default function SpeakingEngagementsPage() {
                   </p>
                   <Link
                     href='/contact'
-                    className='text-amber-600 font-semibold hover:text-amber-700'
+                    className='text-[#8f3d2c] font-semibold hover:text-[#8f3d2c]'
                   >
                     Book This Topic →
                   </Link>
@@ -138,7 +112,7 @@ export default function SpeakingEngagementsPage() {
       </section>
 
       {/* CTA Section */}
-      <section className='py-20 bg-amber-600'>
+      <section className='py-20 bg-[#1c1612]'>
         <div className='container mx-auto px-4'>
           <div className='max-w-4xl mx-auto text-center text-white'>
             <h2 className='text-4xl font-bold mb-6'>
@@ -150,14 +124,14 @@ export default function SpeakingEngagementsPage() {
             </p>
             <div className='flex flex-col sm:flex-row gap-4 justify-center'>
               <Link
-                href='/contact'
-                className='bg-white text-amber-600 px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-colors'
+                href='#book-market'
+                className='bg-white text-[#8f3d2c] px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-colors'
               >
                 Book Speaking Engagement
               </Link>
               <Link
                 href='/press'
-                className='border border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-amber-600 transition-colors'
+                className='border border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-[#8f3d2c] transition-colors'
               >
                 View All Press
               </Link>

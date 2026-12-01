@@ -9,7 +9,7 @@ import { EXPERT_NEIGHBORHOODS, nameToSlug } from '@/data/neighborhoods';
 export const metadata: Metadata = generatePageMetadata({
   title: 'Las Vegas & Henderson Communities | Dr. Jan Duffy',
   description:
-    'Browse 117+ Las Vegas Valley neighborhoods with Dr. Jan Duffy, Good To Know REALTOR®. Luxury and resale homes in Summerlin, Henderson, Green Valley, Downtown, and North Las Vegas. MLS search. 702-500-1955.',
+    'Browse 117+ Las Vegas Valley neighborhoods with Dr. Jan Duffy, Good To Know REALTOR®. Luxury and resale homes in Summerlin, Henderson, Green Valley, Downtown, and North Las Vegas. Search homes for sale. 702-500-1955.',
   keywords: [
     'Las Vegas communities',
     'Las Vegas neighborhoods',
@@ -36,7 +36,7 @@ export default function CommunitiesPage() {
       id: 'las-vegas',
       name: 'Las Vegas',
       href: '/listings',
-      image: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+      image: '/images/sections/luxury-interior.jpg',
       description: 'Urban condos, older subdivisions, and infill lots with Strip and freeway commute options.',
       avgPrice: '$450,000',
       propertiesCount: 1250,
@@ -46,7 +46,7 @@ export default function CommunitiesPage() {
       id: 'summerlin',
       name: 'Summerlin',
       href: '/areas/summerlin',
-      image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+      image: '/images/sections/summerlin-estate.jpg',
       description: '22,000-acre master plan with golf villages, custom estates, and Red Rock views.',
       avgPrice: '$750,000',
       propertiesCount: 890,
@@ -56,7 +56,7 @@ export default function CommunitiesPage() {
       id: 'henderson',
       name: 'Henderson',
       href: '/areas/henderson',
-      image: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+      image: '/images/sections/summerlin-estate.jpg',
       description: 'Master-planned villages, lakefront homes, and executive housing south of the Strip.',
       avgPrice: '$525,000',
       propertiesCount: 1100,
@@ -66,8 +66,8 @@ export default function CommunitiesPage() {
       id: 'north-las-vegas',
       name: 'North Las Vegas',
       href: '/areas/north-las-vegas',
-      image: 'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
-      description: 'Builder inventory in Aliante and Skye Canyon plus resale along the 215 Beltway.',
+      image: '/images/sections/henderson-home.jpg',
+      description: 'Builder homes for sale in Aliante and Skye Canyon plus resale along the 215 Beltway.',
       avgPrice: '$350,000',
       propertiesCount: 750,
       highlights: ['Aliante & Skye Canyon', 'CC 215 access', 'Nellis-adjacent employment']
@@ -76,7 +76,7 @@ export default function CommunitiesPage() {
       id: 'downtown',
       name: 'Downtown Las Vegas',
       href: '/areas/downtown',
-      image: 'https://images.unsplash.com/photo-1600607687644-c7171b42498b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+      image: '/images/sections/luxury-interior.jpg',
       description: 'High-rise and mid-rise condos with Fremont Street and Arts District walkability.',
       avgPrice: '$400,000',
       propertiesCount: 450,
@@ -86,7 +86,7 @@ export default function CommunitiesPage() {
       id: 'green-valley',
       name: 'Green Valley',
       href: '/areas/green-valley',
-      image: 'https://images.unsplash.com/photo-1600607687644-c7171b42498b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+      image: '/images/sections/luxury-interior.jpg',
       description: 'Established Henderson addresses with golf access and District at Green Valley Ranch retail.',
       avgPrice: '$600,000',
       propertiesCount: 680,
@@ -125,7 +125,7 @@ export default function CommunitiesPage() {
                 Which major Las Vegas market fits your search?
               </h2>
               <p className='text-lg text-gray-600 mb-12 text-center max-w-3xl mx-auto'>
-                Start with a primary corridor—each links to luxury and resale MLS inventory, market snapshots, and hyperlocal guides from Dr. Jan Duffy.
+                Start with a primary corridor—each links to luxury and resale homes for sale, market snapshots, and hyperlocal guides from Dr. Jan Duffy.
               </p>
               
               <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8'>
@@ -191,7 +191,7 @@ export default function CommunitiesPage() {
                 Where can you browse all 117 expert neighborhoods?
               </h2>
               <p className='text-center text-gray-600 mb-10 max-w-2xl mx-auto'>
-                Each link opens a hyperlocal guide with question-led market copy, MLS search, and RealScout office listings for that exact community name.
+                Each link opens a hyperlocal guide with question-led market copy, live homes for sale for that exact community name.
               </p>
               <div className='flex flex-wrap justify-center gap-x-4 gap-y-2'>
                 {EXPERT_NEIGHBORHOODS.map((name) => (
@@ -216,7 +216,7 @@ export default function CommunitiesPage() {
                 What do valley-wide market stats look like today?
               </h2>
               <p className='text-lg text-gray-600 mb-8'>
-                Median pricing, days on market, and list-to-sale ratios shift by corridor—use these benchmarks, then request neighborhood-level comps from Dr. Jan Duffy.
+                Median pricing, how long homes take to sell, and sale price versus asking price shift by corridor—use these benchmarks, then ask for recent nearby sales from Dr. Jan Duffy.
               </p>
               
               <div className='grid grid-cols-1 md:grid-cols-3 gap-8'>
@@ -226,7 +226,7 @@ export default function CommunitiesPage() {
                 </div>
                 <div className='text-center'>
                   <div className='text-3xl font-bold text-blue-600 mb-2'>22 Days</div>
-                  <div className='text-gray-600'>Average Days on Market</div>
+                  <div className='text-gray-600'>Average How Long Homes Take to Sell</div>
                 </div>
                 <div className='text-center'>
                   <div className='text-3xl font-bold text-blue-600 mb-2'>98%</div>
@@ -244,14 +244,14 @@ export default function CommunitiesPage() {
               How do you start a Las Vegas neighborhood search?
             </h2>
             <p className='text-xl text-blue-100 mb-8 max-w-2xl mx-auto'>
-              Call or text Dr. Jan Duffy at 702-500-1955 for MLS alerts, showing plans, and pricing strategy tailored to your target community.
+              Call or text Dr. Jan Duffy at 702-500-1955 for alerts, showing plans, and pricing strategy tailored to your target community.
             </p>
             <div className='flex flex-col sm:flex-row gap-4 justify-center'>
               <Link
                 href='/listings'
                 className='bg-white text-blue-600 px-8 py-4 rounded-lg font-semibold text-lg hover:bg-blue-50 transition-colors'
               >
-                Search MLS Listings
+                Search Listings
               </Link>
               <Link
                 href='tel:702-500-1955'

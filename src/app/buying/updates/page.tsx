@@ -20,7 +20,7 @@ export default function BuyingUpdatesPage() {
       id: '1',
       title: 'Las Vegas Real Estate Market Report: January 2025',
       excerpt: 'Latest sales data, price trends, and market insights for Las Vegas real estate.',
-      image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+      image: '/images/sections/market-desk.jpg',
       date: '2025-01-18',
       readTime: '6 min read',
       category: 'Market Analysis',
@@ -29,8 +29,8 @@ export default function BuyingUpdatesPage() {
     {
       id: '2',
       title: 'California Migration Impact on Las Vegas Home Prices',
-      excerpt: 'How California transplants are affecting Las Vegas real estate prices and inventory.',
-      image: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+      excerpt: 'How California transplants are affecting Las Vegas real estate prices and homes for sale.',
+      image: '/images/sections/luxury-interior.jpg',
       date: '2025-01-06',
       readTime: '7 min read',
       category: 'Market Trends'
@@ -39,7 +39,7 @@ export default function BuyingUpdatesPage() {
       id: '3',
       title: 'Summerlin Luxury Market Update: Q4 2024',
       excerpt: 'Exclusive insights into Summerlin\'s luxury real estate market performance.',
-      image: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+      image: '/images/sections/henderson-home.jpg',
       date: '2025-01-02',
       readTime: '5 min read',
       category: 'Neighborhood Focus'
@@ -48,7 +48,7 @@ export default function BuyingUpdatesPage() {
       id: '4',
       title: 'Interest Rate Trends and Buyer Impact',
       excerpt: 'How current mortgage rates are affecting Las Vegas homebuyers in 2025.',
-      image: 'https://images.unsplash.com/photo-1554224155-6726b3ff858f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+      image: '/images/sections/market-desk.jpg',
       date: '2024-12-28',
       readTime: '8 min read',
       category: 'Finance'
@@ -64,18 +64,18 @@ export default function BuyingUpdatesPage() {
       description: 'Year-over-year increase'
     },
     {
-      label: 'Average Days on Market',
+      label: 'Average How Long Homes Take to Sell',
       value: '28 days',
       change: '-5 days',
       changeType: 'positive',
       description: 'Faster than last quarter'
     },
     {
-      label: 'Inventory Level',
+      label: 'Homes Available',
       value: '2.1 months',
       change: '-0.3 months',
       changeType: 'neutral',
-      description: 'Low inventory continues'
+      description: 'Fewer homes for sale continues'
     },
     {
       label: 'New Listings',
@@ -122,7 +122,7 @@ export default function BuyingUpdatesPage() {
   ];
 
   return (
-    <div className='min-h-screen bg-gradient-to-br from-amber-50 to-yellow-50'>
+    <div className='min-h-screen bg-[#f4efe6]'>
       {/* Breadcrumbs */}
       <div className='bg-white border-b border-gray-200'>
         <div className='container py-4'>
@@ -130,20 +130,11 @@ export default function BuyingUpdatesPage() {
         </div>
       </div>
 
-      {/* Hero Section */}
-      <section className='bg-gradient-to-r from-amber-600 to-yellow-600 text-white py-16 lg:py-20'>
-        <div className='container'>
-          <div className='max-w-4xl mx-auto text-center'>
-            <h1 className='text-4xl lg:text-6xl font-bold mb-6'>
-              Las Vegas Real Estate Market Updates
-            </h1>
-            <p className='text-xl lg:text-2xl text-amber-100 leading-relaxed'>
-              Stay informed with the latest market trends, statistics, and opportunities 
-              from Dr. Jan Duffy, your Premier Good To Know REALTOR®
-            </p>
-          </div>
-        </div>
-      </section>
+      <PageHero
+        title={"Las Vegas real estate market updates"}
+        subtitle={"Street-level trends, homes for sale, and pricing notes from Dr. Jan Duffy for buyers watching Summerlin, Henderson, and the valley."}
+        backgroundImageUrl='/images/sections/market-desk.jpg'
+      />
 
       {/* Market Statistics */}
       <section className='py-16 bg-white'>
@@ -205,7 +196,7 @@ export default function BuyingUpdatesPage() {
                     style={{ objectFit: 'cover' }}
                   />
                   <div className='absolute top-4 left-4'>
-                    <span className='bg-amber-600 text-white px-3 py-1 rounded-full text-sm font-semibold'>
+                    <span className='bg-[#1c1612] text-white px-3 py-1 rounded-full text-sm font-semibold'>
                       {marketUpdates[0].category}
                     </span>
                   </div>
@@ -224,7 +215,7 @@ export default function BuyingUpdatesPage() {
                   </p>
                   <Link
                     href='/market-insights'
-                    className='inline-flex items-center text-amber-600 font-semibold hover:text-amber-700 transition-colors'
+                    className='inline-flex items-center text-[#8f3d2c] font-semibold hover:text-[#8f3d2c] transition-colors'
                   >
                     Read Full Report →
                   </Link>
@@ -262,7 +253,7 @@ export default function BuyingUpdatesPage() {
                   </p>
                   <Link
                     href='/market-insights'
-                    className='inline-flex items-center text-amber-600 font-semibold hover:text-amber-700 transition-colors text-sm'
+                    className='inline-flex items-center text-[#8f3d2c] font-semibold hover:text-[#8f3d2c] transition-colors text-sm'
                   >
                     Read More →
                   </Link>
@@ -307,11 +298,11 @@ export default function BuyingUpdatesPage() {
                     </div>
                   </div>
                   <div>
-                    <div className='text-sm text-gray-600'>Avg. Days on Market</div>
+                    <div className='text-sm text-gray-600'>Avg. How Long Homes Take to Sell</div>
                     <div className='font-semibold text-gray-900'>{neighborhood.avgDaysOnMarket} days</div>
                   </div>
                   <div>
-                    <div className='text-sm text-gray-600'>Inventory</div>
+                    <div className='text-sm text-gray-600'>Homes Available</div>
                     <div className='font-semibold text-gray-900'>{neighborhood.inventory}</div>
                   </div>
                   <div className='pt-2 border-t border-gray-200'>
@@ -326,7 +317,7 @@ export default function BuyingUpdatesPage() {
       </section>
 
       {/* Assessment CTA Section */}
-      <section className='py-16 bg-gradient-to-r from-amber-50 to-yellow-50'>
+      <section className='py-16 bg-[#f4efe6]'>
         <div className='container'>
           <div className='max-w-4xl mx-auto'>
             <AssessmentCTA type="buyer-readiness" />
@@ -348,7 +339,7 @@ export default function BuyingUpdatesPage() {
 
           <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8'>
             <div className='bg-gray-50 rounded-2xl p-8 text-center'>
-              <div className='w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-6'>
+              <div className='w-16 h-16 bg-[#f4efe6] rounded-full flex items-center justify-center mx-auto mb-6'>
                 <IconSymbol symbol='📊' className='text-2xl text-blue-600' ariaLabel='Market trends icon' />
               </div>
               <h3 className='text-xl font-bold text-gray-900 mb-4'>
@@ -359,14 +350,14 @@ export default function BuyingUpdatesPage() {
               </p>
               <Link
                 href='/market-insights'
-                className='inline-flex items-center text-amber-600 font-semibold hover:text-amber-700 transition-colors'
+                className='inline-flex items-center text-[#8f3d2c] font-semibold hover:text-[#8f3d2c] transition-colors'
               >
                 View Reports →
               </Link>
             </div>
 
             <div className='bg-gray-50 rounded-2xl p-8 text-center'>
-              <div className='w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-6'>
+              <div className='w-16 h-16 bg-[#f4efe6] rounded-full flex items-center justify-center mx-auto mb-6'>
                 <IconSymbol symbol='📋' className='text-2xl text-blue-600' ariaLabel='Checklist icon' />
               </div>
               <h3 className='text-xl font-bold text-gray-900 mb-4'>
@@ -377,14 +368,14 @@ export default function BuyingUpdatesPage() {
               </p>
               <Link
                 href='/blog'
-                className='inline-flex items-center text-amber-600 font-semibold hover:text-amber-700 transition-colors'
+                className='inline-flex items-center text-[#8f3d2c] font-semibold hover:text-[#8f3d2c] transition-colors'
               >
                 Read Blog →
               </Link>
             </div>
 
             <div className='bg-gray-50 rounded-2xl p-8 text-center'>
-              <div className='w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-6'>
+              <div className='w-16 h-16 bg-[#f4efe6] rounded-full flex items-center justify-center mx-auto mb-6'>
                 <IconSymbol symbol='🏘️' className='text-2xl text-blue-600' ariaLabel='Neighborhood icon' />
               </div>
               <h3 className='text-xl font-bold text-gray-900 mb-4'>
@@ -395,7 +386,7 @@ export default function BuyingUpdatesPage() {
               </p>
               <Link
                 href='/listings'
-                className='inline-flex items-center text-amber-600 font-semibold hover:text-amber-700 transition-colors'
+                className='inline-flex items-center text-[#8f3d2c] font-semibold hover:text-[#8f3d2c] transition-colors'
               >
                 Search Properties →
               </Link>
@@ -405,7 +396,7 @@ export default function BuyingUpdatesPage() {
       </section>
 
       {/* CTA Section */}
-      <section className='py-20 bg-gradient-to-r from-amber-600 to-yellow-600 text-white'>
+      <section className='py-20 bg-[#1c1612] text-[#f4efe6]'>
         <div className='container text-center'>
           <h2 className='text-3xl lg:text-4xl font-bold mb-6'>
             Ready to Make Your Move?
@@ -420,7 +411,7 @@ export default function BuyingUpdatesPage() {
               className='bg-white text-amber-800 px-8 py-4 rounded-lg font-bold text-lg hover:bg-amber-50 transition-colors duration-200 shadow-lg'
             >
               <Image
-                src='https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=24&h=24&q=80'
+                src='/images/dr-jan-duffy-headshot.png'
                 alt='Phone'
                 width={24}
                 height={24}

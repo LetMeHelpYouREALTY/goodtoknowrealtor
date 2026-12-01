@@ -38,8 +38,8 @@ export default function SummerlinPage() {
     <div className="min-h-screen">
       {/* Hero Section */}
       <PageHero
-        title='Summerlin Real Estate'
-        subtitle="Summerlin master-planned communities span 22,000+ acres of luxury estates, golf, and Red Rock views—Dr. Jan Duffy delivers MLS-backed search and negotiation across every village. Call/text 702-500-1955."
+        title={"Summerlin Real Estate"}
+        subtitle="Summerlin master-planned communities span 22,000+ acres of luxury estates, golf, and Red Rock views—Dr. Jan Duffy helps you search homes and negotiate across every village. Call/text 702-500-1955."
         gradientFromClassName='from-blue-900'
         gradientToClassName='to-blue-800'
       >
@@ -63,10 +63,10 @@ export default function SummerlinPage() {
           <div className="max-w-4xl mx-auto">
             <div className="text-center mb-12">
               <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
-                How do you search Summerlin MLS listings?
+                How do you search Summerlin homes for sale?
               </h2>
               <p className="text-xl text-gray-600">
-                Filter Summerlin inventory by price, beds, baths, and property type with live MLS data below.
+                Filter Summerlin homes by price, beds, baths, and home type with current home listings below.
               </p>
             </div>
             
@@ -110,7 +110,7 @@ export default function SummerlinPage() {
             </div>
             <div className="relative">
               <Image
-                src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400&q=80"
+                src="/images/sections/henderson-home.jpg"
                 alt="Summerlin luxury homes"
                 width={600}
                 height={400}
@@ -128,8 +128,8 @@ export default function SummerlinPage() {
             What should you know about Summerlin pricing today?
           </h2>
           <p className="text-xl text-gray-600">
-            Pricing, days on market, and list-to-sale ratios move by village and price tier.
-            Dr. Jan Duffy pulls current MLS comps for your target address—call or text{' '}
+            Pricing, how long homes take to sell, and sale price versus asking price move by village and price tier.
+            Dr. Jan Duffy pulls current recent nearby sales for your target address—call or text{' '}
             <a href="tel:702-500-1955" className="font-semibold text-blue-800 underline">
               702-500-1955
             </a>{' '}

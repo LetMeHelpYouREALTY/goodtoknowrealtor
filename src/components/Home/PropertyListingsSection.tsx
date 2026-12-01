@@ -69,11 +69,11 @@ export function PropertyListingsSection() {
             HOME LISTINGS
           </h2>
           <p className='text-xl text-gray-600 max-w-3xl mx-auto'>
-            Find your perfect Las Vegas home with our advanced search tools and expert guidance
+            Find your Las Vegas home with clear search tools and Dr. Jan Duffy's guidance
           </p>
         </div>
 
-        {/* RealScout Advanced Search Widget */}
+        {/* RealScout Home Search Widget */}
         <div className='max-w-4xl mx-auto mb-16'>
           <div className='bg-white rounded-3xl shadow-2xl p-8 lg:p-12 border border-gray-100'>
             <div className='text-center mb-8'>
@@ -81,7 +81,7 @@ export function PropertyListingsSection() {
                 Search Properties
               </h3>
               <p className='text-gray-600'>
-                Use our advanced search to find properties that match your exact criteria
+                Search by price, beds, baths, and area to match what you want
               </p>
             </div>
             <div className='flex justify-center'>

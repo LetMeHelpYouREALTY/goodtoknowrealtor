@@ -37,8 +37,8 @@ export default function HendersonPage() {
     <div className="min-h-screen">
       {/* Hero Section */}
       <PageHero
-        title='Henderson Real Estate'
-        subtitle="Henderson spans master-planned villages, lakefront enclaves, and executive housing south of the Strip—Dr. Jan Duffy aligns MLS search with your commute and amenity priorities. 702-500-1955."
+        title={"Henderson Real Estate"}
+        subtitle="Henderson spans master-planned villages, lakefront enclaves, and executive housing south of the Strip—Dr. Jan Duffy helps you match homes to your commute and must-haves. 702-500-1955."
         gradientFromClassName='from-blue-900'
         gradientToClassName='to-blue-800'
       >
@@ -62,10 +62,10 @@ export default function HendersonPage() {
           <div className="max-w-4xl mx-auto">
             <div className="text-center mb-12">
               <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
-                How do you search Henderson MLS listings?
+                How do you search Henderson homes for sale?
               </h2>
               <p className="text-xl text-gray-600">
-                Narrow Henderson and Green Valley inventory by price, square footage, beds, and baths with the MLS search below.
+                Narrow Henderson and Green Valley homes by price, size, beds, and baths with the search below.
               </p>
             </div>
             
@@ -109,7 +109,7 @@ export default function HendersonPage() {
             </div>
             <div className="relative">
               <Image
-                src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400&q=80"
+                src="/images/sections/henderson-home.jpg"
                 alt="Henderson family homes"
                 width={600}
                 height={400}
@@ -127,8 +127,8 @@ export default function HendersonPage() {
             What should you know about Henderson pricing today?
           </h2>
           <p className="text-xl text-gray-600">
-            Pricing, days on market, and list-to-sale ratios vary by neighborhood and price tier.
-            Dr. Jan Duffy pulls current MLS comps for your target address—call or text{' '}
+            Pricing, how long homes take to sell, and sale price versus asking price vary by neighborhood and price tier.
+            Dr. Jan Duffy pulls current recent nearby sales for your target address—call or text{' '}
             <a href="tel:702-500-1955" className="font-semibold text-blue-800 underline">
               702-500-1955
             </a>{' '}
@@ -150,7 +150,7 @@ export default function HendersonPage() {
             Who represents buyers and sellers in Henderson?
           </h2>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
-            Dr. Jan Duffy, Good To Know REALTOR®, negotiates across Henderson villages with Berkshire Hathaway HomeServices Nevada Properties representation.
+            Dr. Jan Duffy, Good To Know REALTOR®, negotiates across Henderson villages representation.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a 

@@ -6,13 +6,13 @@ import { generatePageMetadata, generateBreadcrumbSchema } from '@/lib/seo';
 import { PageHero } from '@/components/ui/PageHero';
 
 export const metadata: Metadata = generatePageMetadata({
-  title: 'Why List Luxury Homes with Dr. Jan Duffy | BHHS Nevada Properties',
+  title: 'Why List Luxury Homes with Dr. Jan Duffy |',
   description:
-    'Why sellers in Las Vegas, Summerlin, and Henderson list with Dr. Jan Duffy, Good To Know REALTOR® at Berkshire Hathaway HomeServices Nevada Properties—marketing, pricing, and negotiation. 702-500-1955.',
+    'Why sellers in Las Vegas, Summerlin, and Henderson list with Dr. Jan Duffy, Good To Know REALTOR®—marketing, pricing, and negotiation. 702-500-1955.',
   keywords: [
     'why list with Dr Jan Duffy',
     'luxury listing agent Las Vegas',
-    'Berkshire Hathaway Nevada Properties',
+    'Las Vegas realtor',
     'sell home Summerlin',
   ],
   url: '/why-list-with-us',
@@ -69,7 +69,7 @@ export default function WhyListWithUsPage() {
       details: [
         'Professional photography',
         'Virtual tours and staging',
-        'MLS and online marketing',
+        'and online marketing',
         'Social media promotion'
       ],
     },
@@ -138,8 +138,8 @@ export default function WhyListWithUsPage() {
         </div>
 
         <PageHero
-          title='Why List With Dr. Jan Duffy in Las Vegas?'
-          subtitle='Good To Know REALTOR® with Berkshire Hathaway HomeServices Nevada Properties—discreet luxury marketing, data-led pricing, and negotiation for sellers across Summerlin, Henderson, and the valley. Call or text 702-500-1955.'
+          title={"Why List With Dr. Jan Duffy in Las Vegas?"}
+          subtitle={"Good To Know REALTOR®—discreet luxury marketing, data-led pricing, and negotiation for sellers across Summerlin, Henderson, and the valley. Call or text 702-500-1955."}
           gradientFromClassName='from-blue-900'
           gradientToClassName='to-indigo-800'
         >
@@ -222,7 +222,7 @@ export default function WhyListWithUsPage() {
                 Who Has Listed Successfully With Dr. Jan Duffy?
               </h2>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                Sellers in Summerlin, Henderson, and North Las Vegas share outcomes after listing with Berkshire Hathaway HomeServices Nevada Properties.
+                Sellers in Summerlin, Henderson, and North Las Vegas share outcomes after listing.
               </p>
             </div>
 
@@ -251,7 +251,7 @@ export default function WhyListWithUsPage() {
                   How Does Local Market Knowledge Affect Your List Price?
                 </h2>
                 <p className="text-lg text-gray-600 mb-6">
-                  Micro-market trends in Summerlin, Green Valley, and master-planned Henderson communities change weekly—Dr. Jan Duffy reads MLS absorption before recommending go-live timing.
+                  Micro-market trends in Summerlin, Green Valley, and master-planned Henderson communities change weekly—Dr. Jan Duffy reads absorption before recommending go-live timing.
                 </p>
                 <ul className="space-y-4 mb-8">
                   <li className="flex items-center">
@@ -280,7 +280,7 @@ export default function WhyListWithUsPage() {
               </div>
               <div className="relative">
                 <Image
-                  src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400&q=80"
+                  src="/images/sections/henderson-home.jpg"
                   alt="Las Vegas real estate market expertise"
                   width={600}
                   height={400}

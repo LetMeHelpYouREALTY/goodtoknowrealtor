@@ -92,10 +92,10 @@ export default async function NeighborhoodPage({ params }: PageProps) {
         <div className="container">
           <div className="max-w-4xl mx-auto">
             <h2 id="neighborhood-search-heading" className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4 text-center">
-              How do you filter MLS results in {name}?
+              How do you filter results in {name}?
             </h2>
             <p className="text-xl text-gray-600 mb-10 text-center max-w-2xl mx-auto">
-              Use the MLS search below to narrow listings in {name} and surrounding {corridor} inventory by price, beds, baths, and property type.
+              Use the search below to narrow homes in {name} and nearby {corridor} homes by price, beds, baths, and home type.
             </p>
             <div className="bg-white rounded-3xl shadow-2xl p-8 lg:p-12 border border-gray-100">
               <SimpleSearch />
@@ -135,7 +135,7 @@ export default async function NeighborhoodPage({ params }: PageProps) {
             </div>
             <div className="relative">
               <Image
-                src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400&q=80"
+                src="/images/sections/henderson-home.jpg"
                 alt={`Residences for sale in ${name}, ${corridor}`}
                 width={600}
                 height={400}

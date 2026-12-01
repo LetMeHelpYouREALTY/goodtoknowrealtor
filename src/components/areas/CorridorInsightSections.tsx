@@ -14,7 +14,7 @@ const CORRIDOR_INSIGHTS: Record<PrimaryAreaSlug, InsightBlock[]> = {
     {
       heading: 'Which Summerlin villages fit luxury buyers?',
       answer:
-        'The Ridges, Red Rock Country Club, Queensridge, The Vistas, and Summerlin West concentrate custom estates, golf memberships, and Red Rock canyon views. Resale and townhome inventory sits across The Willows, Peccole Ranch, and Sun City Summerlin for lower maintenance footprints.',
+        'The Ridges, Red Rock Country Club, Queensridge, The Vistas, and Summerlin West concentrate custom estates, golf memberships, and Red Rock canyon views. Resale and townhome homes for sale sits across The Willows, Peccole Ranch, and Sun City Summerlin for lower maintenance footprints.',
       bullets: [
         'Guard-gated golf and custom-estate villages along the western ridge line',
         'Downtown Summerlin retail and Red Rock Casino Resort within short drives',
@@ -36,7 +36,7 @@ const CORRIDOR_INSIGHTS: Record<PrimaryAreaSlug, InsightBlock[]> = {
     {
       heading: 'What should buyers know about Henderson master plans?',
       answer:
-        'Henderson inventory ranges from Green Valley and Anthem to Inspirada, Cadence, Seven Hills, and Lake Las Vegas. Compare square footage, golf or lake amenities, and access to the I-215 / I-515 corridors rather than relying on citywide averages.',
+        'Henderson homes for sale ranges from Green Valley and Anthem to Inspirada, Cadence, Seven Hills, and Lake Las Vegas. Compare square footage, golf or lake amenities, and access to the I-215 / I-515 corridors rather than relying on citywide averages.',
       bullets: [
         'Green Valley and Anthem offer established golf and resort-adjacent living',
         'Inspirada and Cadence concentrate newer construction and active-adult options',
@@ -74,7 +74,7 @@ const CORRIDOR_INSIGHTS: Record<PrimaryAreaSlug, InsightBlock[]> = {
     {
       heading: 'What residences define Downtown Las Vegas?',
       answer:
-        'Downtown inventory centers on high-rise condos, lofts, and mid-rise residences near Fremont Street, the Arts District, and Symphony Park. Compare interior square footage, HOA dues, parking, and view premiums floor by floor.',
+        'Downtown homes for sale centers on high-rise condos, lofts, and mid-rise residences near Fremont Street, the Arts District, and Symphony Park. Compare interior square footage, HOA dues, parking, and view premiums floor by floor.',
       links: [
         { href: '/luxury/condos', label: 'Las Vegas luxury condos' },
         { href: '/listings', label: 'Search Las Vegas listings' },
@@ -129,7 +129,7 @@ export function CorridorInsightSections({
             How does Dr. Jan Duffy advise {areaName} clients?
           </h2>
           <p className="mt-3 text-lg text-gray-600">
-            Subdivision-level comps, MLS strategy, and clear next steps—call or text{' '}
+            Subdivision-level comps, strategy, and clear next steps—call or text{' '}
             <a href="tel:702-500-1955" className="font-medium text-[#0f1419] underline">
               702-500-1955
             </a>

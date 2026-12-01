@@ -12,13 +12,13 @@ import { IconSymbol } from '@/components/ui/IconSymbol';
 export const metadata: Metadata = generatePageMetadata({
   title: 'Sell Luxury Homes in Las Vegas, Summerlin & Henderson | Dr. Jan Duffy',
   description:
-    'List with Dr. Jan Duffy, Good To Know REALTOR® at Berkshire Hathaway HomeServices Nevada Properties. Discreet luxury marketing, pricing strategy, and negotiation across Las Vegas. Call or text 702-500-1955.',
+    'List with Dr. Jan Duffy, Good To Know REALTOR®. Discreet luxury marketing, pricing strategy, and negotiation across Las Vegas. Call or text 702-500-1955.',
   keywords: [
     'sell luxury home Las Vegas',
     'Summerlin listing agent',
     'Henderson home seller',
     'Dr. Jan Duffy',
-    'Berkshire Hathaway Nevada Properties',
+    'Las Vegas realtor',
   ],
   url: '/selling',
   image: '/images/selling-las-vegas-homes-og.jpg',
@@ -26,7 +26,7 @@ export const metadata: Metadata = generatePageMetadata({
 
 export default function SellingPage() {
   return (
-    <div className='min-h-screen bg-gradient-to-br from-amber-50 to-yellow-50'>
+    <div className='min-h-screen bg-[#f4efe6]'>
       {/* Breadcrumbs */}
       <div className='bg-white border-b border-gray-200'>
         <div className='container py-4'>
@@ -36,8 +36,8 @@ export default function SellingPage() {
 
       {/* Hero Section */}
       <PageHero
-        title='Sell Luxury Homes in Las Vegas, Summerlin & Henderson'
-        subtitle='Dr. Jan Duffy, Good To Know REALTOR® with Berkshire Hathaway HomeServices Nevada Properties, delivers discreet marketing, pricing discipline, and negotiation for luxury and move-up sellers. Call or text 702-500-1955.'
+        title={"Sell Luxury Homes in Las Vegas, Summerlin & Henderson"}
+        subtitle={"Dr. Jan Duffy, Good To Know REALTOR®, delivers discreet marketing, pricing discipline, and negotiation for luxury and move-up sellers. Call or text 702-500-1955."}
         gradientFromClassName='from-amber-600'
         gradientToClassName='to-yellow-600'
       >
@@ -59,7 +59,7 @@ export default function SellingPage() {
                 What Is Your Las Vegas Home Worth Today?
               </h2>
               <p className='text-xl text-gray-600'>
-                Run an instant estimate below, then request a broker price opinion from Dr. Jan Duffy for Summerlin, Henderson, or valley-wide comps.
+                Run an instant estimate below, then request a broker price opinion from Dr. Jan Duffy for Summerlin, Henderson, or valley-wide recent sales.
               </p>
             </div>
             <div className='card p-8'>
@@ -77,28 +77,28 @@ export default function SellingPage() {
               How Does Selling a Luxury Home in Las Vegas Work?
             </h2>
             <p className='text-xl text-gray-600 max-w-3xl mx-auto'>
-              From pricing in <Link href='/areas/summerlin' className='text-amber-700 font-semibold hover:text-amber-800'>Summerlin</Link> to closing in Henderson, Dr. Jan Duffy coordinates prep, marketing, and offers so you stay informed at every stage.
+              From pricing in <Link href='/areas/summerlin' className='text-[#8f3d2c] font-semibold hover:text-amber-800'>Summerlin</Link> to closing in Henderson, Dr. Jan Duffy coordinates prep, marketing, and offers so you stay informed at every stage.
             </p>
           </div>
 
           <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8'>
             {/* Step 1 */}
             <div className='text-center'>
-              <div className='w-20 h-20 bg-amber-600 text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-6'>
+              <div className='w-20 h-20 bg-[#1c1612] text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-6'>
                 1
               </div>
               <h3 className='text-xl font-bold text-gray-900 mb-4'>
                 Market Analysis
               </h3>
               <p className='text-gray-600'>
-                Comprehensive evaluation of your home&apos;s value and current market
+                Comprehensive evaluation of your home's value and current market
                 conditions.
               </p>
             </div>
 
             {/* Step 2 */}
             <div className='text-center'>
-              <div className='w-20 h-20 bg-amber-600 text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-6'>
+              <div className='w-20 h-20 bg-[#1c1612] text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-6'>
                 2
               </div>
               <h3 className='text-xl font-bold text-gray-900 mb-4'>
@@ -106,13 +106,13 @@ export default function SellingPage() {
               </h3>
               <p className='text-gray-600'>
                 Strategic improvements and professional staging to showcase your
-                home&apos;s best features.
+                home's best features.
               </p>
             </div>
 
             {/* Step 3 */}
             <div className='text-center'>
-              <div className='w-20 h-20 bg-amber-600 text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-6'>
+              <div className='w-20 h-20 bg-[#1c1612] text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-6'>
                 3
               </div>
               <h3 className='text-xl font-bold text-gray-900 mb-4'>
@@ -126,7 +126,7 @@ export default function SellingPage() {
 
             {/* Step 4 */}
             <div className='text-center'>
-              <div className='w-20 h-20 bg-amber-600 text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-6'>
+              <div className='w-20 h-20 bg-[#1c1612] text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-6'>
                 4
               </div>
               <h3 className='text-xl font-bold text-gray-900 mb-4'>
@@ -156,8 +156,8 @@ export default function SellingPage() {
           <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8'>
             {/* Tips For Sellers */}
             <div className='card p-8'>
-              <div className='w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mb-6'>
-                <IconSymbol symbol='💡' className='text-2xl text-amber-600' ariaLabel='Tip icon' />
+              <div className='w-16 h-16 bg-[#f4efe6] rounded-full flex items-center justify-center mb-6'>
+                <IconSymbol symbol='💡' className='text-2xl text-[#8f3d2c]' ariaLabel='Tip icon' />
               </div>
               <h3 className='text-2xl font-bold text-gray-900 mb-4'>
                 Tips For Sellers
@@ -182,9 +182,9 @@ export default function SellingPage() {
 
             {/* Home Value Report */}
             <div className='card p-8'>
-              <div className='w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mb-6'>
+              <div className='w-16 h-16 bg-[#f4efe6] rounded-full flex items-center justify-center mb-6'>
                 <Image
-                  src='https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=32&h=32&q=80'
+                  src='/images/sections/market-desk.jpg'
                   alt='Analytics'
                   width={32}
                   height={32}
@@ -195,7 +195,7 @@ export default function SellingPage() {
                 Home Value Report
               </h3>
               <p className='text-gray-600 mb-6'>
-                Get a comprehensive analysis of your home&apos;s current market value
+                Get a comprehensive analysis of your home's current market value
                 and selling potential.
               </p>
               <ul className='space-y-2 text-gray-600 mb-6'>
@@ -215,7 +215,7 @@ export default function SellingPage() {
 
             {/* Market Activity */}
             <div className='card p-8'>
-              <div className='w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mb-6'>
+              <div className='w-16 h-16 bg-[#f4efe6] rounded-full flex items-center justify-center mb-6'>
                 <IconSymbol symbol='📈' className='text-2xl text-emerald-600' ariaLabel='Growth icon' />
               </div>
               <h3 className='text-2xl font-bold text-gray-900 mb-4'>
@@ -228,7 +228,7 @@ export default function SellingPage() {
               <ul className='space-y-2 text-gray-600 mb-6'>
                 <li>• Monthly market reports</li>
                 <li>• Neighborhood statistics</li>
-                <li>• Days on market trends</li>
+                <li>• How long homes take to sell</li>
                 <li>• Price per square foot</li>
               </ul>
               <Link
@@ -242,14 +242,14 @@ export default function SellingPage() {
 
             {/* Professional Photography */}
             <div className='card p-8'>
-              <div className='w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mb-6'>
+              <div className='w-16 h-16 bg-[#f4efe6] rounded-full flex items-center justify-center mb-6'>
                 <IconSymbol symbol='📸' className='text-2xl text-blue-600' ariaLabel='Photography icon' />
               </div>
               <h3 className='text-2xl font-bold text-gray-900 mb-4'>
                 Professional Photography
               </h3>
               <p className='text-gray-600 mb-6'>
-                High-quality photos and virtual tours that showcase your home&apos;s
+                High-quality photos and virtual tours that showcase your home's
                 best features.
               </p>
               <ul className='space-y-2 text-gray-600 mb-6'>
@@ -269,8 +269,8 @@ export default function SellingPage() {
 
             {/* Staging Services */}
             <div className='card p-8'>
-              <div className='w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mb-6'>
-                <IconSymbol symbol='🏡' className='text-2xl text-amber-600' ariaLabel='Home icon' />
+              <div className='w-16 h-16 bg-[#f4efe6] rounded-full flex items-center justify-center mb-6'>
+                <IconSymbol symbol='🏡' className='text-2xl text-[#8f3d2c]' ariaLabel='Home icon' />
               </div>
               <h3 className='text-2xl font-bold text-gray-900 mb-4'>
                 Staging Services
@@ -295,7 +295,7 @@ export default function SellingPage() {
 
             {/* Marketing Strategy */}
             <div className='card p-8'>
-              <div className='w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mb-6'>
+              <div className='w-16 h-16 bg-[#f4efe6] rounded-full flex items-center justify-center mb-6'>
                 <IconSymbol symbol='📢' className='text-2xl text-rose-500' ariaLabel='Marketing icon' />
               </div>
               <h3 className='text-2xl font-bold text-gray-900 mb-4'>
@@ -331,14 +331,14 @@ export default function SellingPage() {
               What Do Las Vegas Seller Metrics Mean Right Now?
             </h2>
             <p className='text-xl text-gray-600 max-w-3xl mx-auto'>
-              Median price, days on market, and list-to-sale ratio shape how Dr. Jan Duffy positions your listing—see{' '}
-              <Link href='/market-insights' className='text-amber-700 font-semibold hover:text-amber-800'>Las Vegas market insights</Link> for deeper trends.
+              Median price, how long homes take to sell, and sale-versus-asking ratio shape how Dr. Jan Duffy positions your listing—see{' '}
+              <Link href='/market-insights' className='text-[#8f3d2c] font-semibold hover:text-amber-800'>Las Vegas market insights</Link> for deeper trends.
             </p>
           </div>
 
           <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8'>
             <div className='text-center bg-gray-50 rounded-2xl p-8'>
-              <div className='text-3xl font-bold text-amber-600 mb-2'>
+              <div className='text-3xl font-bold text-[#8f3d2c] mb-2'>
                 $450K
               </div>
               <p className='text-gray-600'>Median Home Price</p>
@@ -348,21 +348,21 @@ export default function SellingPage() {
             </div>
 
             <div className='text-center bg-gray-50 rounded-2xl p-8'>
-              <div className='text-3xl font-bold text-amber-600 mb-2'>28</div>
-              <p className='text-gray-600'>Days on Market</p>
+              <div className='text-3xl font-bold text-[#8f3d2c] mb-2'>28</div>
+              <p className='text-gray-600'>How Long Homes Take to Sell</p>
               <p className='text-sm text-green-600 mt-2'>
                 -5 days from last year
               </p>
             </div>
 
             <div className='text-center bg-gray-50 rounded-2xl p-8'>
-              <div className='text-3xl font-bold text-amber-600 mb-2'>2.1</div>
+              <div className='text-3xl font-bold text-[#8f3d2c] mb-2'>2.1</div>
               <p className='text-gray-600'>Months Supply</p>
-              <p className='text-sm text-orange-600 mt-2'>Seller&apos;s market</p>
+              <p className='text-sm text-orange-600 mt-2'>Seller's market</p>
             </div>
 
             <div className='text-center bg-gray-50 rounded-2xl p-8'>
-              <div className='text-3xl font-bold text-amber-600 mb-2'>
+              <div className='text-3xl font-bold text-[#8f3d2c] mb-2'>
                 98.5%
               </div>
               <p className='text-gray-600'>List to Sale Ratio</p>
@@ -373,7 +373,7 @@ export default function SellingPage() {
       </section>
 
       {/* Success Stories */}
-      <section className='py-20 bg-gradient-to-br from-amber-50 to-yellow-50'>
+      <section className='py-20 bg-[#f4efe6]'>
         <div className='container'>
           <div className='text-center mb-16'>
             <h2 className='text-3xl lg:text-4xl font-bold text-gray-900 mb-4'>
@@ -399,8 +399,8 @@ export default function SellingPage() {
                 were invaluable.&rdquo;
               </p>
               <div className='flex items-center'>
-                <div className='w-12 h-12 bg-amber-100 rounded-full flex items-center justify-center mr-4'>
-                  <span className='text-amber-600 font-bold'>JL</span>
+                <div className='w-12 h-12 bg-[#f4efe6] rounded-full flex items-center justify-center mr-4'>
+                  <span className='text-[#8f3d2c] font-bold'>JL</span>
                 </div>
                 <div>
                   <h4 className='font-semibold text-gray-900'>
@@ -425,8 +425,8 @@ export default function SellingPage() {
                 best possible outcome.&rdquo;
               </p>
               <div className='flex items-center'>
-                <div className='w-12 h-12 bg-amber-100 rounded-full flex items-center justify-center mr-4'>
-                  <span className='text-amber-600 font-bold'>MW</span>
+                <div className='w-12 h-12 bg-[#f4efe6] rounded-full flex items-center justify-center mr-4'>
+                  <span className='text-[#8f3d2c] font-bold'>MW</span>
                 </div>
                 <div>
                   <h4 className='font-semibold text-gray-900'>
@@ -446,13 +446,13 @@ export default function SellingPage() {
                 </div>
               </div>
               <p className='text-gray-600 mb-6'>
-                &ldquo;Dr. Duffy&apos;s market expertise and negotiation skills helped us
+                &ldquo;Dr. Duffy's market expertise and negotiation skills helped us
                 sell our investment property for maximum profit. Highly
                 recommend her services.&rdquo;
               </p>
               <div className='flex items-center'>
-                <div className='w-12 h-12 bg-amber-100 rounded-full flex items-center justify-center mr-4'>
-                  <span className='text-amber-600 font-bold'>DK</span>
+                <div className='w-12 h-12 bg-[#f4efe6] rounded-full flex items-center justify-center mr-4'>
+                  <span className='text-[#8f3d2c] font-bold'>DK</span>
                 </div>
                 <div>
                   <h4 className='font-semibold text-gray-900'>David Kim</h4>
@@ -473,12 +473,12 @@ export default function SellingPage() {
                 Why Use Discreet Luxury Marketing in Las Vegas?
               </h2>
               <p className='text-xl text-gray-700 font-medium'>
-                High-value homes often benefit from controlled exposure, professional staging, and qualified buyer outreach—core tools Dr. Jan Duffy uses through Berkshire Hathaway HomeServices Nevada Properties.
+                High-value homes often benefit from controlled exposure, professional staging, and qualified buyer outreach—core tools Dr. Jan Duffy uses.
               </p>
             </div>
             <div className='grid grid-cols-1 md:grid-cols-2 gap-8 mb-12'>
-              <div className='card p-8 bg-gradient-to-br from-amber-50 to-yellow-50 border-2 border-amber-200'>
-                <div className='w-16 h-16 bg-amber-600 text-white rounded-full flex items-center justify-center text-2xl mb-6'>
+              <div className='card p-8 bg-[#f4efe6] border border-[#1c1612]/15'>
+                <div className='w-16 h-16 bg-[#1c1612] text-white rounded-full flex items-center justify-center text-2xl mb-6'>
                   🔒
                 </div>
                 <h3 className='text-2xl font-bold text-gray-900 mb-4'>Discreet Marketing</h3>
@@ -491,13 +491,13 @@ export default function SellingPage() {
                   <li>• Exclusive buyer network access</li>
                 </ul>
               </div>
-              <div className='card p-8 bg-gradient-to-br from-amber-50 to-yellow-50 border-2 border-amber-200'>
-                <div className='w-16 h-16 bg-amber-600 text-white rounded-full flex items-center justify-center text-2xl mb-6'>
+              <div className='card p-8 bg-[#f4efe6] border border-[#1c1612]/15'>
+                <div className='w-16 h-16 bg-[#1c1612] text-white rounded-full flex items-center justify-center text-2xl mb-6'>
                   💎
                 </div>
                 <h3 className='text-2xl font-bold text-gray-900 mb-4'>Luxury Staging</h3>
                 <p className='text-gray-700 mb-4'>
-                  Professional staging with high-end furnishings to showcase your property&apos;s potential and maximize buyer appeal.
+                  Professional staging with high-end furnishings to showcase your property's potential and maximize buyer appeal.
                 </p>
                 <ul className='space-y-2 text-gray-600 mb-6'>
                   <li>• Designer staging consultation</li>
@@ -514,14 +514,14 @@ export default function SellingPage() {
       </section>
 
       {/* CTA Section */}
-      <section className='py-20 bg-gradient-to-r from-amber-600 to-yellow-600 text-white'>
+      <section className='py-20 bg-[#1c1612] text-[#f4efe6]'>
         <div className='container text-center'>
           <h2 className='text-3xl lg:text-4xl font-bold mb-6'>
             How Do You List with Dr. Jan Duffy?
           </h2>
           <p className='text-xl text-white/95 mb-8 max-w-3xl mx-auto font-medium'>
             Book a listing consultation or call <a href='tel:702-500-1955' className='underline font-semibold'>702-500-1955</a> to review pricing, timing, and{' '}
-            <Link href='/why-list-with-us' className='underline font-semibold text-white'>why sellers choose BHHS Nevada Properties</Link>.
+            <Link href='/why-list-with-us' className='underline font-semibold text-white'>why sellers choose</Link>.
           </p>
           <ConsultationCTA variant='white' source='selling-page-cta' />
         </div>
