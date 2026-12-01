@@ -82,7 +82,7 @@ const DESKS: Desk[] = [
   },
   {
     area: 'Las Vegas',
-    href: '/areas/las-vegas',
+    href: '/listings',
     note: 'Central streets, including Downtown.',
     places: [
       place('Downtown Las Vegas', '/areas/downtown'),

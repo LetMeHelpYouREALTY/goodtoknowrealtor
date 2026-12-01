@@ -35,7 +35,7 @@ export function AgentPortrait({
   const isPlate = variant === 'plate';
 
   return (
-    <figure className={`inline-flex flex-col items-start ${className}`}>
+    <figure className={`inline-flex flex-col ${isPlate ? 'items-start' : 'items-center'} ${className}`}>
       {isPlate ? (
         <div className="relative aspect-[4/5] w-full max-w-[280px] overflow-hidden border border-[#1c1612] bg-[#e7e3d4]">
           <Image
