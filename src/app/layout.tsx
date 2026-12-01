@@ -13,7 +13,8 @@ import { ScreenReaderAnnouncementsProvider } from '@/components/ui/ScreenReaderA
 import { WebVitalsMonitor } from '@/components/WebVitalsMonitor';
 import { getGoogleVerificationMetadata } from '@/lib/google-search-console';
 import { SEO_CONFIG, generateRealEstateAgentSchema, generateLocalBusinessSchema, generateWebSiteSchema, generateSiteNavigationElementSchema } from '@/lib/seo';
-import FubScript from 'next/script';
+import Script from 'next/script';
+import { WidgetFrameTitle } from '@/components/ui/WidgetFrameTitle';
 
 // Font loaders must be called at module scope
 const dmSans = DM_Sans({
@@ -103,16 +104,11 @@ export default function RootLayout({
   return (
     <html lang='en' className={`h-full ${dmSans.variable} ${cormorant.variable}`}>
       <head>
-        <script
-          src='https://em.realscout.com/widgets/realscout-web-components.umd.js'
-          type='module'
-          async
-        ></script>
         <style
           dangerouslySetInnerHTML={{
             __html: `
             realscout-office-listings {
-              --rs-listing-divider-color: #c9a962;
+              --rs-listing-divider-color: #8f3d2c;
               display: block;
               width: 100% !important;
               max-width: 100% !important;
@@ -209,18 +205,6 @@ export default function RootLayout({
           />
         )}
 
-        {/* SVG Loading Script */}
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `
-              document.addEventListener('DOMContentLoaded', function() {
-                document.querySelectorAll('svg').forEach(svg => {
-                  svg.classList.add('loaded');
-                });
-              });
-            `,
-          }}
-        />
       </head>
       <body className="h-full flex flex-col">
         {/* Google Tag Manager (noscript) */}
@@ -228,6 +212,7 @@ export default function RootLayout({
           <noscript>
             <iframe
               src={`https://www.googletagmanager.com/ns.html?id=${process.env.NEXT_PUBLIC_GTM_ID}`}
+              title="Google Tag Manager"
               height="0"
               width="0"
               style={{ display: 'none', visibility: 'hidden' }}
@@ -248,6 +233,7 @@ export default function RootLayout({
           >
             Skip to navigation
           </a>
+        <WidgetFrameTitle />
         <Navigation />
         <main id="main-content" className='flex-1 content-flow'>{children}</main>
         <PageEngagement />
@@ -257,9 +243,15 @@ export default function RootLayout({
         <Analytics />
         <SpeedInsights />
         </ScreenReaderAnnouncementsProvider>
-        <FubScript
+        <Script
+          id="realscout-widgets"
+          src="https://em.realscout.com/widgets/realscout-web-components.umd.js"
+          type="module"
+          strategy="lazyOnload"
+        />
+        <Script
           id="fub-widget-tracker"
-          strategy="afterInteractive"
+          strategy="lazyOnload"
           dangerouslySetInnerHTML={{
             __html: `(function(w,i,d,g,e,t){w["WidgetTrackerObject"]=g;(w[g]=w[g]||function() {(w[g].q=w[g].q||[]).push(arguments);}),(w[g].ds=1*new Date());(e="script"), (t=d.createElement(e)),(e=d.getElementsByTagName(e)[0]);t.async=1;t.src=i; e.parentNode.insertBefore(t,e);}) (window,"https://widgetbe.com/agent",document,"widgetTracker"); window.widgetTracker("create", "WT-XQHVYQWW"); window.widgetTracker("send", "pageview");`,
           }}

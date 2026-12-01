@@ -702,15 +702,16 @@ export function generateServiceSchema() {
 // Page-specific SEO configurations
 export const PAGE_SEO = {
   home: {
-    title: 'Las Vegas Luxury Real Estate | Dr. Jan Duffy, Good To Know REALTOR®',
+    title: 'Las Vegas Realtor for Summerlin, Henderson, and Green Valley',
     description:
-      'Dr. Jan Duffy, Good To Know REALTOR® at Berkshire Hathaway HomeServices Nevada Properties, guides luxury buyers and sellers in Summerlin, Henderson, and Las Vegas. $127M+ volume. Call or text 702-500-1955.',
+      'Dr. Jan Duffy lists, buys, and prices homes street by street in Summerlin, Henderson, Green Valley, and Las Vegas. Call or text 702-500-1955. Berkshire Hathaway HomeServices Nevada Properties.',
     keywords: [
-      'Las Vegas luxury real estate',
+      'Las Vegas realtor',
       'Dr. Jan Duffy',
+      'homes for sale in Summerlin',
+      'homes for sale in Henderson',
+      'homes for sale in Green Valley',
       'Good To Know REALTOR',
-      'Summerlin luxury homes',
-      'Henderson luxury homes',
     ],
   },
   about: {

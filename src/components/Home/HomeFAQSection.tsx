@@ -6,7 +6,7 @@ const FAQ_ITEMS: { question: string; answer: string }[] = [
   {
     question: 'What areas do you serve?',
     answer:
-      'We specialize in Las Vegas and Henderson, Nevada, including Summerlin, Green Valley, and surrounding communities. Our expertise covers residential, luxury, and investment properties throughout Southern Nevada.',
+      'Las Vegas, Summerlin, Henderson, Green Valley, North Las Vegas, and Downtown Las Vegas. The full list of named neighborhoods is on the communities page.',
   },
   {
     question: 'How long does the home buying process take?',
@@ -21,7 +21,7 @@ const FAQ_ITEMS: { question: string; answer: string }[] = [
   {
     question: 'What makes you different from other real estate agents?',
     answer:
-      'Dr. Jan Duffy combines proven performance with doctoral-level market research, 20+ years of experience, and the Berkshire Hathaway HomeServices network. You get white-glove service and proven results.',
+      'The work is priced and negotiated by street, not by a lifestyle slogan. Dr. Jan Duffy has 20+ years and $127M+ in closed volume with Berkshire Hathaway HomeServices Nevada Properties.',
   },
   {
     question: 'Can you help with investment properties?',
@@ -39,7 +39,7 @@ export function HomeFAQSection() {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   return (
-    <section className="py-16 bg-white">
+    <section className="py-16 bg-[#f4efe6]">
       <div className="container mx-auto px-4">
         <div className="text-center mb-10">
           <h2 className="text-2xl lg:text-4xl font-bold text-gray-900 mb-3">

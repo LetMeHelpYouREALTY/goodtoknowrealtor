@@ -109,7 +109,7 @@ export function TestimonialsSection() {
                   )}
                 </div>
                 <div>
-                  <h4 className="font-bold text-gray-900">{testimonial.author}</h4>
+                  <p className="font-bold text-gray-900">{testimonial.author}</p>
                   <p className="text-sm text-gray-600">{testimonial.location}</p>
                   {testimonial.community && (
                     <p className="text-sm text-blue-600 font-medium">{testimonial.community}</p>

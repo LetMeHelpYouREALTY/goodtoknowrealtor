@@ -36,28 +36,27 @@ export function LuxuryAuthorityBand({
   return (
     <div className={className}>
       <section
-        className="border-y border-[#c9a962]/15 bg-[#0f1419] py-14 text-white lg:py-16"
+        className="border-y border-[#1c1612]/15 bg-[#f4efe6] py-14 text-[#1c1612] lg:py-16"
         aria-labelledby="authority-band-heading"
       >
         <div className="container">
           <div className="mx-auto flex max-w-5xl flex-col items-center gap-8 text-center md:flex-row md:items-start md:text-left">
             <AgentPortrait size="lg" priority={false} className="shrink-0" />
             <div className="flex-1">
-              <span className="luxury-accent-line md:mx-0" aria-hidden="true" />
               <h2
                 id="authority-band-heading"
                 className="font-display mt-4 text-3xl font-semibold tracking-tight lg:text-4xl"
               >
                 {h2}
               </h2>
-              <p className="mt-3 max-w-2xl text-lg font-light text-[#e8d5a8]/90">
+              <p className="mt-3 max-w-2xl text-lg text-[#3f3832]">
                 {lead}
               </p>
-              <p className="mt-4 text-sm text-white/70">
+              <p className="mt-4 text-sm text-[#3f3832]">
                 Dr. Jan Duffy · Call/Text{' '}
                 <a
                   href="tel:702-500-1955"
-                  className="font-medium text-[#c9a962] underline-offset-2 hover:underline"
+                  className="font-medium text-[#8f3d2c] underline-offset-2 hover:underline"
                 >
                   702-500-1955
                 </a>{' '}
@@ -65,15 +64,15 @@ export function LuxuryAuthorityBand({
                 S.0197614.LLC
               </p>
               <div className="mt-6 flex flex-col items-center gap-3 sm:flex-row md:justify-start">
-                <a href="tel:702-500-1955" className="btn-luxury-primary">
+                <a href="tel:702-500-1955" className="inline-flex bg-[#8f3d2c] px-5 py-3 text-sm font-semibold text-white hover:bg-[#6e2e22]">
                   Call 702-500-1955
                 </a>
-                <a href="sms:702-500-1955" className="btn-luxury-secondary">
+                <a href="sms:702-500-1955" className="inline-flex border border-[#1c1612] px-5 py-3 text-sm font-semibold text-[#1c1612] hover:bg-[#1c1612] hover:text-[#f4efe6]">
                   Text Dr. Jan
                 </a>
                 <Link
                   href={`#book-${calendlyEvent}`}
-                  className="text-sm font-medium text-[#c9a962] underline-offset-4 hover:underline"
+                  className="text-sm font-medium text-[#8f3d2c] underline-offset-4 hover:underline"
                 >
                   Or book {event.name} ↓
                 </Link>

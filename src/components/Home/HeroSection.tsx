@@ -1,167 +1,230 @@
-'use client';
-
-import Image from 'next/image';
 import Link from 'next/link';
 import { AgentPortrait } from '@/components/ui/AgentPortrait';
-import { RealScoutSimpleSearch } from '@/components/PropertySearch/RealScoutSimpleSearch';
+import { EXPERT_NEIGHBORHOODS, nameToSlug } from '@/data/neighborhoods';
 
-const HIGHLIGHT_STATS = [
+const PHONE_HREF = 'tel:702-500-1955';
+
+const SERVICES = [
   {
-    label: 'Average Days on Market',
-    value: '6',
-    helper: 'vs. city average of 27',
+    name: 'Sell a home',
+    work: 'Price it, prepare it, and carry the offers through close.',
+    href: '/selling',
+    anchor: 'Selling homes in Las Vegas',
   },
   {
-    label: 'Over Asking Achieved',
-    value: '$125K+',
-    helper: 'for luxury listings in 2024',
+    name: 'Buy a home',
+    work: 'Search one street, tour it, and write the offer.',
+    href: '/buying',
+    anchor: 'Buying homes in Las Vegas',
   },
   {
-    label: 'Client Satisfaction',
-    value: '4.97/5',
-    helper: 'from 500+ verified reviews',
+    name: 'Price a property',
+    work: 'A number you can use before you list.',
+    href: '/home-value',
+    anchor: 'Home value in Las Vegas',
+  },
+  {
+    name: 'Off-market search',
+    work: 'Homes that are not on the public feed yet.',
+    href: '/exclusive/off-market',
+    anchor: 'Off-market Las Vegas homes',
+  },
+  {
+    name: 'Investment review',
+    work: 'Rent, price, and hold math for one address.',
+    href: '/investing',
+    anchor: 'Investing in Las Vegas',
+  },
+] as const;
+
+type DeskPlace = {
+  name: string;
+  href: string;
+};
+
+type Desk = {
+  area: string;
+  href: string;
+  note: string;
+  places: DeskPlace[];
+};
+
+function place(name: string, href?: string): DeskPlace {
+  return { name, href: href ?? `/areas/${nameToSlug(name)}` };
+}
+
+const DESKS: Desk[] = [
+  {
+    area: 'Summerlin',
+    href: '/areas/summerlin',
+    note: 'West-side listings, purchases, and pricing.',
+    places: [
+      place('The Ridges'),
+      place('Red Rock Country Club'),
+      place('Queensridge'),
+      place('Summerlin South'),
+      place('The Pueblo'),
+      place('Sun City Summerlin'),
+    ],
+  },
+  {
+    area: 'Henderson',
+    href: '/areas/henderson',
+    note: 'The same services, south of the airport.',
+    places: [
+      place('Green Valley', '/areas/green-valley'),
+      place('MacDonald Highlands'),
+      place('Seven Hills'),
+      place('Anthem'),
+      place('Inspirada'),
+      place('Lake Las Vegas'),
+    ],
+  },
+  {
+    area: 'Las Vegas',
+    href: '/areas/las-vegas',
+    note: 'Central streets, including Downtown.',
+    places: [
+      place('Downtown Las Vegas', '/areas/downtown'),
+      place('Spanish Trail'),
+      place('Southern Highlands'),
+      place('Spring Valley'),
+      place('The Lakes'),
+      place('Las Vegas Country Club'),
+    ],
+  },
+  {
+    area: 'North Las Vegas',
+    href: '/areas/north-las-vegas',
+    note: 'North-valley work, named community by community.',
+    places: [
+      place('Aliante'),
+      place('Skye Canyon'),
+      place('Centennial Hills'),
+      place('Providence'),
+      place('Sun City Aliante'),
+    ],
   },
 ];
 
-const HERO_TESTIMONIAL = {
-  quote:
-    '“Dr. Duffy sold our Summerlin estate in six days with eight offers—$132K over list. Her team delivers the most polished marketing we have ever seen.”',
-  name: 'Alicia & Marcus Bennett',
-  location: 'The Ridges • Summerlin',
-};
-
+/**
+ * Homepage masthead. A working desk of services and named streets,
+ * not a dark gold mansion brochure.
+ */
 export function HeroSection() {
   return (
-    <section className='relative overflow-hidden bg-[#0f1419] bg-gradient-to-br from-[#0a0e14] via-[#0f1419] to-[#1a2332] text-white'>
-      {/* Background overlays */}
-      <div className='pointer-events-none absolute inset-0 opacity-70 mix-blend-screen'>
-        <div className='absolute -left-32 top-0 h-[480px] w-[480px] rounded-full bg-[#c9a962]/25 blur-[160px]' />
-        <div className='absolute right-[-180px] top-1/2 h-[520px] w-[520px] rounded-full bg-[#1a2332]/60 blur-[160px]' />
-      </div>
-      <div className='absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(201,169,98,0.14),_transparent_55%)]' />
-      <div className='absolute inset-0 bg-[linear-gradient(135deg,_rgba(255,255,255,0.06),_rgba(255,255,255,0)_60%)]' />
-
-      <div className='container relative z-10 mx-auto px-4 py-16 sm:py-20 lg:py-28'>
-        <div className='grid items-center gap-12 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)]'>
-          {/* Left rail */}
-          <div className='space-y-8 text-center lg:text-left'>
-            <div className='luxury-badge mx-auto lg:mx-0'>
-              <span>Berkshire Hathaway HomeServices Nevada Properties</span>
-            </div>
-
-            <div className='space-y-5'>
-              <h1 className='font-display text-3xl font-semibold leading-tight sm:text-4xl lg:text-5xl xl:text-6xl tracking-tight'>
-                <span className='bg-gradient-to-r from-[#dfc07a] via-[#f5f0e8] to-[#c9a962] bg-clip-text text-transparent'>
-                  Las Vegas & Henderson luxury real estate
-                </span>{' '}
-                with Dr. Jan Duffy, Good To Know REALTOR®
-              </h1>
-              <p className='mx-auto max-w-2xl text-base text-[#e8d5a8]/80 sm:text-lg lg:text-xl font-light leading-relaxed'>
-                Unlock private inventory, command $50K–$125K over asking, and build wealth with the only Las Vegas advisor who combines doctoral market research with 20+ years of negotiation mastery.
-              </p>
-            </div>
-
-            {/* Stats */}
-            <dl className='grid gap-4 sm:grid-cols-3'>
-              {HIGHLIGHT_STATS.map((stat) => (
-                <div
-                  key={stat.label}
-                  className='rounded-sm border border-[#c9a962]/20 bg-white/5 p-4 text-left shadow-lg backdrop-blur-lg'
-                >
-                  <dd className='font-display text-2xl font-semibold text-[#dfc07a] sm:text-3xl'>{stat.value}</dd>
-                  <dt className='mt-1 text-xs font-semibold uppercase tracking-[0.18em] text-white/70'>
-                    {stat.label}
-                  </dt>
-                  <p className='mt-2 text-[11px] text-[#e8d5a8]/70'>{stat.helper}</p>
-                </div>
-              ))}
-            </dl>
-
-            {/* CTAs */}
-            <div className='flex flex-col items-center justify-center gap-3 sm:flex-row sm:justify-start'>
+    <div className="bg-[#f4efe6] text-[#1c1612]">
+      <section className="border-b border-[#1c1612]/15">
+        <div className="container mx-auto grid gap-10 px-4 py-12 sm:px-6 lg:grid-cols-12 lg:py-16">
+          <div className="lg:col-span-7">
+            <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#8f3d2c]">
+              Good To Know REALTOR®
+            </p>
+            <h1 className="font-display mt-4 max-w-[14ch] text-[2.6rem] font-semibold leading-[0.95] tracking-tight sm:text-6xl lg:text-7xl">
+              A Las Vegas realtor who works one street at a time.
+            </h1>
+            <p className="mt-6 max-w-xl text-lg leading-relaxed text-[#3f3832]">
+              Dr. Jan Duffy lists, buys, and prices homes in Summerlin, Henderson, and Green Valley.
+            </p>
+            <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
               <a
-                href='tel:702-500-1955'
-                className='btn-luxury-primary inline-flex w-full sm:w-auto'
+                href={PHONE_HREF}
+                className="inline-flex items-center justify-center bg-[#8f3d2c] px-5 py-3 text-sm font-semibold text-white hover:bg-[#6e2e22]"
               >
-                Call (702) 500-1955
+                Call or text 702-500-1955
               </a>
-              <Link href='#book-market' className='btn-luxury-outline inline-flex w-full sm:w-auto'>
-                Book Consultation
+              <Link
+                href="#book-market"
+                className="text-sm font-semibold text-[#1c1612] underline decoration-[#8f3d2c] underline-offset-4"
+              >
+                Book a 15-minute market call
               </Link>
             </div>
-
-            {/* Search */}
-            <div className='mx-auto max-w-xl rounded-2xl border border-white/10 bg-white/5 p-4 shadow-2xl shadow-blue-900/30 backdrop-blur-lg lg:mx-0'>
-              <div className='mb-3 flex items-center justify-between text-xs font-semibold uppercase tracking-[0.25em] text-white/70'>
-                <span>Find your next address</span>
-                <span className='rounded-full bg-white/10 px-2 py-1 text-[10px] text-white/80'>Powered by RealScout</span>
-              </div>
-              <RealScoutSimpleSearch />
-            </div>
+            <p className="mt-6 text-sm text-[#3f3832]">
+              20+ years in the valley. $127M+ closed. License S.0197614.LLC.
+            </p>
+            <p className="mt-1 text-sm text-[#3f3832]">
+              Berkshire Hathaway HomeServices Nevada Properties · Las Vegas, Nevada
+            </p>
           </div>
 
-          {/* Right rail card */}
-          <div className='relative mx-auto w-full max-w-lg lg:mx-0'>
-            <div className='relative overflow-hidden rounded-[28px] border border-white/15 bg-white/5 shadow-2xl shadow-blue-900/30 backdrop-blur-2xl'>
-              <div className='relative h-48 w-full overflow-hidden'>
-                <Image
-                  src='https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=900&q=80'
-                  alt='Las Vegas luxury skyline'
-                  fill
-                  className='h-full w-full object-cover'
-                  priority
-                />
-                <div className='absolute inset-0 bg-gradient-to-t from-blue-950/90 via-blue-900/30 to-transparent' />
-                <div className='absolute bottom-4 left-4 flex items-center gap-3 rounded-full bg-white/90 px-4 py-2 text-sm font-semibold text-blue-900 shadow-lg'>
-                  <AgentPortrait size='sm' className='!inline-flex shrink-0' />
-                  <div>
-                    Dr. Jan Duffy
-                    <p className='text-xs font-medium text-blue-600'>Good To Know REALTOR® · License S.0197614.LLC</p>
-                  </div>
-                </div>
-              </div>
-
-              <div className='space-y-6 px-6 py-7'>
-                <p className='text-xs font-semibold uppercase tracking-[0.2em] text-blue-100'>
-                  Client spotlight
-                </p>
-                <blockquote className='text-sm text-blue-50 md:text-base'>
-                  {HERO_TESTIMONIAL.quote}
-                </blockquote>
-                <div className='flex items-center justify-between text-xs text-blue-100/90'>
-                  <div>
-                    <p className='font-semibold uppercase tracking-[0.18em]'>{HERO_TESTIMONIAL.name}</p>
-                    <p className='mt-1 text-[11px]'>{HERO_TESTIMONIAL.location}</p>
-                  </div>
-                  <p className='text-amber-300 font-medium' aria-label='5 out of 5 rating'>
-                    5/5
-                  </p>
-                </div>
-
-                <div className='grid grid-cols-2 gap-3 rounded-2xl border border-white/10 bg-white/5 p-4 text-left text-xs text-blue-100/90'>
-                  <div>
-                    <p className='font-semibold uppercase tracking-[0.18em] text-white'>2024 Buyer Wins</p>
-                    <p className='mt-1 text-sm font-semibold text-amber-200'>$2.3M Portfolio</p>
-                    <p className='text-[11px]'>Cash flows $8.2K/mo across three units.</p>
-                  </div>
-                  <div>
-                    <p className='font-semibold uppercase tracking-[0.18em] text-white'>Seller Wins</p>
-                    <p className='mt-1 text-sm font-semibold text-amber-200'>$132K Over Ask</p>
-                    <p className='text-[11px]'>Summerlin estate closed in only six days.</p>
-                  </div>
-                </div>
-
-                <Link
-                  href='/why-list-with-us'
-                  className='inline-flex w-full items-center justify-between rounded-xl border border-white/10 bg-white/10 px-4 py-3 text-sm font-semibold text-white transition-colors hover:border-white/30 hover:bg-white/20'
-                >
-                  Discover the playbook →
-                </Link>
-              </div>
-            </div>
+          <div className="lg:col-span-5 lg:pt-8">
+            <AgentPortrait variant="plate" priority showCaption className="w-full max-w-xs" />
           </div>
         </div>
-      </div>
-    </section>
+      </section>
+
+      <section className="border-b border-[#1c1612]/15" aria-labelledby="service-ledger-heading">
+        <div className="container mx-auto px-4 py-12 sm:px-6 lg:py-16">
+          <div className="mb-8 max-w-xl">
+            <h2 id="service-ledger-heading" className="font-display text-4xl font-semibold tracking-tight">
+              The services
+            </h2>
+            <p className="mt-3 text-sm text-[#3f3832]">
+              Five jobs. One phone. The neighborhood comes after you pick the work.
+            </p>
+          </div>
+          <ol className="border-t border-[#1c1612]">
+            {SERVICES.map((service, index) => (
+              <li key={service.href} className="grid gap-2 border-b border-[#1c1612]/20 py-5 sm:grid-cols-12 sm:items-baseline sm:gap-6">
+                <span className="font-display text-2xl text-[#8f3d2c] sm:col-span-1">
+                  {String(index + 1).padStart(2, '0')}
+                </span>
+                <h3 className="font-display text-2xl font-semibold sm:col-span-3">{service.name}</h3>
+                <p className="text-[#3f3832] sm:col-span-5">{service.work}</p>
+                <Link
+                  href={service.href}
+                  className="text-sm font-semibold underline decoration-[#8f3d2c] underline-offset-4 sm:col-span-3"
+                >
+                  {service.anchor}
+                </Link>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      <section className="border-b border-[#1c1612]/15" aria-labelledby="street-index-heading">
+        <div className="container mx-auto px-4 py-12 sm:px-6 lg:py-16">
+          <div className="mb-10 max-w-2xl">
+            <h2 id="street-index-heading" className="font-display text-4xl font-semibold tracking-tight">
+              The streets
+            </h2>
+            <p className="mt-3 text-[#3f3832]">
+              {EXPERT_NEIGHBORHOODS.length} named neighborhoods. The desks below are where most of the work starts.
+            </p>
+          </div>
+          <div className="grid gap-10 md:grid-cols-2 xl:grid-cols-4">
+            {DESKS.map((desk) => (
+              <div key={desk.area}>
+                <h3 className="font-display text-3xl font-semibold">
+                  <Link href={desk.href} className="hover:text-[#8f3d2c]">
+                    Homes for sale in {desk.area}
+                  </Link>
+                </h3>
+                <p className="mt-2 text-sm text-[#3f3832]">{desk.note}</p>
+                <ul className="mt-4 space-y-2 border-t border-[#1c1612]/20 pt-4">
+                  {desk.places.map((item) => (
+                    <li key={item.href}>
+                      <Link
+                        href={item.href}
+                        className="text-sm underline decoration-[#1c1612]/25 underline-offset-4 hover:decoration-[#8f3d2c]"
+                      >
+                        Homes for sale in {item.name}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+          <p className="mt-10 text-sm">
+            <Link href="/communities" className="font-semibold underline decoration-[#8f3d2c] underline-offset-4">
+              All Las Vegas and Henderson communities
+            </Link>
+          </p>
+        </div>
+      </section>
+    </div>
   );
 }

@@ -17,7 +17,7 @@ type BookConsultationLinkProps = {
 export function BookConsultationLink({
   className = '',
   children = 'Book Consultation',
-  'aria-label': ariaLabel = 'Book consultation with Dr. Jan Duffy',
+  'aria-label': ariaLabel,
 }: BookConsultationLinkProps) {
   const pathname = usePathname() || '/';
   const href = `#book-${calendlyIntentForPath(pathname)}`;

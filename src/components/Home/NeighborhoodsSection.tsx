@@ -127,7 +127,7 @@ export function NeighborhoodsSection() {
           <Link
             href='/communities'
             className='inline-flex items-center bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors'
-            aria-label='Explore all Las Vegas and Henderson communities'
+            aria-label='View All Neighborhoods'
           >
             View All Neighborhoods →
           </Link>

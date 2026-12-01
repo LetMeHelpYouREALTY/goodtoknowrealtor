@@ -146,7 +146,6 @@ export function PersonalizedCTA({ onPersonaSelect, className = '' }: Personalize
                 focus:outline-none focus:ring-4 focus:ring-offset-2
                 focus:ring-opacity-50
               `}
-              aria-label={`Select ${persona.headline}`}
             >
               {/* Icon */}
               <IconSymbol

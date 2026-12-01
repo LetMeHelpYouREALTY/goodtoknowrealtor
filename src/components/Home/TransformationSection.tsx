@@ -186,7 +186,7 @@ export function TransformationSection() {
                     />
                   </div>
                   <div className='flex-1'>
-                    <h4 className='font-bold text-gray-900'>{persona.client.name}</h4>
+                    <p className='font-bold text-gray-900'>{persona.client.name}</p>
                     <p className='text-sm text-gray-600'>{persona.client.location}</p>
                     <div className='flex text-amber-400 mt-1'>
                       {[...Array(persona.client.rating)].map((_, i) => (
