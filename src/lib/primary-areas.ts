@@ -45,8 +45,9 @@ export function generatePrimaryAreaMetadata({
   keywords,
   ogImage,
 }: PrimaryAreaSeoOptions): Metadata {
+  // Short title only — generatePageMetadata appends SEO_CONFIG.siteName once.
   return generatePageMetadata({
-    title: `${areaName} Real Estate | Dr. Jan Duffy - Premier Good To Know REALTOR®`,
+    title: `${areaName} Real Estate`,
     description,
     keywords,
     url: `/areas/${slug}`,

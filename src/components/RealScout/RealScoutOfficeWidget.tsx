@@ -1,5 +1,6 @@
 'use client';
 
+import { useEffect, useRef, useState } from 'react';
 import {
   REALSCOUT_AGENT_ENCODED_ID,
   REALSCOUT_OFFICE_LISTINGS_DEFAULTS,
@@ -22,12 +23,42 @@ type RealScoutOfficeWidgetProps = {
   className?: string;
 };
 
+/**
+ * RealScout office listings band. Mounts the custom element only when near
+ * the viewport to reduce above-the-fold main-thread work (CWV).
+ */
 export function RealScoutOfficeWidget({
   compact = false,
   className = '',
 }: RealScoutOfficeWidgetProps) {
+  const sectionRef = useRef<HTMLElement | null>(null);
+  const [shouldMount, setShouldMount] = useState(false);
+
+  useEffect(() => {
+    const node = sectionRef.current;
+    if (!node) return;
+
+    if (typeof IntersectionObserver === 'undefined') {
+      setShouldMount(true);
+      return;
+    }
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) {
+          setShouldMount(true);
+          observer.disconnect();
+        }
+      },
+      { rootMargin: '160px 0px' }
+    );
+    observer.observe(node);
+    return () => observer.disconnect();
+  }, []);
+
   return (
     <section
+      ref={sectionRef}
       className={`realscout-office-band border-y border-[#c9a962]/15 bg-[#f8f6f1] ${className}`}
       aria-label="Office property listings"
     >
@@ -63,13 +94,22 @@ export function RealScoutOfficeWidget({
             `,
           }}
         />
-        <realscout-office-listings
-          agent-encoded-id={REALSCOUT_AGENT_ENCODED_ID}
-          sort-order={REALSCOUT_OFFICE_LISTINGS_DEFAULTS.sortOrder}
-          listing-status={REALSCOUT_OFFICE_LISTINGS_DEFAULTS.listingStatus}
-          property-types={REALSCOUT_OFFICE_LISTINGS_DEFAULTS.propertyTypes}
-          className="block w-full"
-        />
+        {shouldMount ? (
+          <realscout-office-listings
+            agent-encoded-id={REALSCOUT_AGENT_ENCODED_ID}
+            sort-order={REALSCOUT_OFFICE_LISTINGS_DEFAULTS.sortOrder}
+            listing-status={REALSCOUT_OFFICE_LISTINGS_DEFAULTS.listingStatus}
+            property-types={REALSCOUT_OFFICE_LISTINGS_DEFAULTS.propertyTypes}
+            className="block w-full"
+          />
+        ) : (
+          <div
+            className="flex min-h-[280px] items-center justify-center text-sm text-gray-500"
+            aria-hidden="true"
+          >
+            Loading office listings…
+          </div>
+        )}
       </div>
 
       {!compact ? (
