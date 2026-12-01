@@ -100,19 +100,22 @@ export const validateCSRFToken = (token: string, sessionToken: string): boolean 
   return token === sessionToken && token.length === 64;
 };
 
-// Secure headers configuration
+/**
+ * Sitewide CSP applied in middleware (overrides next.config headers on matched routes).
+ * Must allow RealScout (em + www) and Calendly embeds for luxury engagement widgets.
+ */
 export const securityHeaders = {
   'Content-Security-Policy': [
     "default-src 'self'",
-    "script-src https://widgetbe.com https://*.widgetbe.com 'self' 'unsafe-inline' 'unsafe-eval' https://vercel.live https://vercel.com",
-    "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
-    "font-src 'self' https://fonts.gstatic.com",
-    "img-src https://widgetbe.com https://*.widgetbe.com 'self' data: https: blob:",
-    "connect-src https://widgetbe.com https://*.widgetbe.com 'self' https://api.realscout.com https://*.vercel.app",
-    "frame-src https://widgetbe.com https://*.widgetbe.com 'none'",
+    "script-src https://widgetbe.com https://*.widgetbe.com 'self' 'unsafe-inline' 'unsafe-eval' https://vercel.live https://vercel.com https://em.realscout.com https://www.realscout.com https://embed.homebotapp.com https://assets.calendly.com https://calendly.com",
+    "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://assets.calendly.com",
+    "font-src 'self' https://fonts.gstatic.com https://assets.calendly.com",
+    "img-src https://widgetbe.com https://*.widgetbe.com 'self' data: https: blob: https://em.realscout.com https://www.realscout.com https://images.unsplash.com https://assets.calendly.com https://calendly.com",
+    "connect-src https://widgetbe.com https://*.widgetbe.com 'self' https://em.realscout.com https://www.realscout.com https://api.realscout.com https://*.vercel.app https://embed.homebotapp.com https://calendly.com https://*.calendly.com https://assets.calendly.com https://www.simplifyingthemarket.com",
+    "frame-src https://widgetbe.com https://*.widgetbe.com 'self' https://calendly.com https://*.calendly.com https://www.simplifyingthemarket.com https://embed.homebotapp.com",
     "object-src 'none'",
     "base-uri 'self'",
-    "form-action 'self'",
+    "form-action 'self' https://calendly.com",
     "frame-ancestors 'none'",
     "upgrade-insecure-requests"
   ].join('; '),
