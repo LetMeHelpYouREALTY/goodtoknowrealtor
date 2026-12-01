@@ -12,16 +12,10 @@ import { PRIMARY_AREA_SLUGS } from '@/lib/primary-areas';
 
 type SitemapEntry = MetadataRoute.Sitemap[number];
 
-function nowIso(): string {
-  return new Date().toISOString();
-}
-
 /** Core marketing / service / legal URLs (stable). */
 export function buildStaticSitemapEntries(baseUrl = SEO_CONFIG.siteUrl): SitemapEntry[] {
-  const currentDate = nowIso();
   return STATIC_SITEMAP_ROUTES.map((route) => ({
     url: route.path === '/' ? baseUrl : `${baseUrl}${route.path}`,
-    lastModified: currentDate,
     changeFrequency: route.changeFrequency,
     priority: route.priority,
   }));
@@ -29,18 +23,14 @@ export function buildStaticSitemapEntries(baseUrl = SEO_CONFIG.siteUrl): Sitemap
 
 /** Primary corridors + 117 expert neighborhoods under /areas/*. */
 export function buildAreasSitemapEntries(baseUrl = SEO_CONFIG.siteUrl): SitemapEntry[] {
-  const currentDate = nowIso();
-
   const neighborhoodUrls = NEIGHBORHOOD_SLUGS.map((slug) => ({
     url: `${baseUrl}/areas/${slug}`,
-    lastModified: currentDate,
     changeFrequency: 'weekly' as const,
     priority: slug === 'summerlin' || slug === 'henderson' ? 0.8 : 0.7,
   }));
 
   const primaryAreaUrls = PRIMARY_AREA_SLUGS.map((slug) => ({
     url: `${baseUrl}/areas/${slug}`,
-    lastModified: currentDate,
     changeFrequency: 'weekly' as const,
     priority: slug === 'summerlin' || slug === 'henderson' ? 0.85 : 0.8,
   }));
@@ -52,26 +42,23 @@ export function buildAreasSitemapEntries(baseUrl = SEO_CONFIG.siteUrl): SitemapE
 export async function buildBlogSitemapEntries(
   baseUrl = SEO_CONFIG.siteUrl
 ): Promise<SitemapEntry[]> {
-  const currentDate = nowIso();
   const posts = await getPostsWithCache();
 
   const blogPostUrls = posts.map((post) => ({
     url: `${baseUrl}/blog/${post.slug}`,
-    lastModified: post.dateModified || post.date || currentDate,
+    lastModified: post.dateModified || post.date || undefined,
     changeFrequency: 'weekly' as const,
     priority: 0.6,
   }));
 
   const staticBlogUrls = STATIC_BLOG_SLUGS.map((slug) => ({
     url: `${baseUrl}/blog/${slug}`,
-    lastModified: currentDate,
     changeFrequency: 'weekly' as const,
     priority: 0.6,
   }));
 
   const blogCategoryUrls = blogCategories.map((category) => ({
     url: `${baseUrl}/blog/category/${category.slug}`,
-    lastModified: currentDate,
     changeFrequency: 'weekly' as const,
     priority: 0.7,
   }));
@@ -79,7 +66,6 @@ export async function buildBlogSitemapEntries(
   return dedupeSitemapEntries([
     {
       url: `${baseUrl}/blog`,
-      lastModified: currentDate,
       changeFrequency: 'daily',
       priority: 0.8,
     },
