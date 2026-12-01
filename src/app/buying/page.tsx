@@ -12,12 +12,12 @@ import { IconSymbol } from '@/components/ui/IconSymbol';
 export const metadata: Metadata = generatePageMetadata({
   title: 'Buy Luxury Homes in Las Vegas, Summerlin & Henderson | Dr. Jan Duffy',
   description:
-    'Dr. Jan Duffy, Good To Know REALTOR® at Berkshire Hathaway HomeServices Nevada Properties, helps buyers secure luxury and move-up homes across Las Vegas. Off-market access, negotiation, and local expertise. Call or text 702-500-1955.',
+    'Dr. Jan Duffy, Good To Know REALTOR® at Berkshire Hathaway HomeServices Nevada Properties, helps buyers secure luxury and move-up homes across Las Vegas. Private home access, negotiation, and local expertise. Call or text 702-500-1955.',
   keywords: [
     'luxury home buyer Las Vegas',
     'buy homes Summerlin',
     'Henderson buyer agent',
-    'off-market Las Vegas',
+    'private Las Vegas',
     'Dr. Jan Duffy',
     'Berkshire Hathaway Nevada Properties',
   ],
@@ -38,7 +38,7 @@ export default function BuyingPage() {
       {/* Hero Section */}
       <PageHero
         title={"Luxury Home Buying in Las Vegas, Summerlin & Henderson"}
-        subtitle={"Dr. Jan Duffy, Good To Know REALTOR® with Berkshire Hathaway HomeServices Nevada Properties, guides buyers from search through closing—with MLS tools, off-market insight, and calm negotiation. Call or text 702-500-1955."}
+        subtitle={"Dr. Jan Duffy, Good To Know REALTOR® with Berkshire Hathaway HomeServices Nevada Properties, guides buyers from search through closing—with home search tools, private-home insight, and calm negotiation. Call or text 702-500-1955."}
         gradientFromClassName='from-amber-600'
         gradientToClassName='to-yellow-600'
       >
@@ -60,7 +60,7 @@ export default function BuyingPage() {
                 Where Can You Search Las Vegas Luxury Listings?
               </h2>
               <p className='text-xl text-gray-600'>
-                Search homes below in Summerlin, Henderson, Green Valley, and greater Las Vegas—or ask Dr. Jan Duffy for personalized matches and off-market introductions.
+                Search homes below in Summerlin, Henderson, Green Valley, and greater Las Vegas—or ask Dr. Jan Duffy for personalized matches and early private showings.
               </p>
             </div>
             <div className='card p-8'>
@@ -362,7 +362,7 @@ export default function BuyingPage() {
               Which Las Vegas Areas Do Luxury Buyers Explore First?
             </h2>
             <p className='text-xl text-gray-600 max-w-3xl mx-auto'>
-              Master-planned Summerlin, lake-and-golf Henderson, and growth corridors in North Las Vegas each offer distinct inventory—browse area guides, then tour with a licensed local agent.
+              Master-planned Summerlin, lake-and-golf Henderson, and growth corridors in North Las Vegas each offer a different mix of homes—browse area guides, then tour with a licensed local agent.
             </p>
           </div>
 
@@ -483,10 +483,10 @@ export default function BuyingPage() {
             <div className='card p-8 bg-[#f4efe6] border border-[#1c1612]/15'>
               <div className='text-center mb-8'>
                 <h2 className='text-3xl lg:text-4xl font-bold text-gray-900 mb-4'>
-                  Can You Tour Homes Before They Hit Public MLS?
+                  Can You Tour Homes Before They Hit public home listings?
                 </h2>
                 <p className='text-lg text-gray-700'>
-                  Strong Las Vegas listings often receive interest early. Through Berkshire Hathaway HomeServices Nevada Properties and Dr. Jan Duffy's network, qualified buyers may preview pocket and pre-market homes when sellers allow.
+                  Strong Las Vegas listings often receive interest early. Through Berkshire Hathaway HomeServices Nevada Properties and Dr. Jan Duffy's network, qualified buyers may preview private and coming-soon homes when sellers allow.
                 </p>
               </div>
               <div className='grid grid-cols-1 md:grid-cols-2 gap-6 mb-8'>
@@ -495,7 +495,7 @@ export default function BuyingPage() {
                     ✓
                   </div>
                   <div>
-                    <h3 className='font-bold text-gray-900 mb-2'>Pre-Market Listings</h3>
+                    <h3 className='font-bold text-gray-900 mb-2'>Coming-Soon Homes</h3>
                     <p className='text-gray-600'>First access to properties before they're publicly listed</p>
                   </div>
                 </div>
@@ -504,7 +504,7 @@ export default function BuyingPage() {
                     ✓
                   </div>
                   <div>
-                    <h3 className='font-bold text-gray-900 mb-2'>Off-Market Opportunities</h3>
+                    <h3 className='font-bold text-gray-900 mb-2'>Private Home Opportunities</h3>
                     <p className='text-gray-600'>Exclusive properties available only through our network</p>
                   </div>
                 </div>

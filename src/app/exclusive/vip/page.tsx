@@ -44,7 +44,7 @@ export default function VIPServicesPage() {
                 </div>
                 <h3 className='text-xl font-semibold text-gray-900 mb-3'>Exclusive Access</h3>
                 <p className='text-gray-600'>
-                  First access to off-market properties, pre-market listings, 
+                  First access to private properties, coming-soon listings, 
                   and exclusive opportunities not available to the public.
                 </p>
               </div>

@@ -6,9 +6,9 @@ import Link from 'next/link';
 
 const STATS = [
   { value: '$450K', label: 'Median Home Price', sub: '+4.2% YoY' },
-  { value: '28', label: 'Avg Days on Market', sub: 'Las Vegas Valley' },
-  { value: '4,850', label: 'Active Listings', sub: 'Current inventory' },
-  { value: '2.1', label: 'Months Inventory', sub: 'Supply indicator' },
+  { value: '28', label: 'Avg How Long Homes Take to Sell', sub: 'Las Vegas Valley' },
+  { value: '4,850', label: 'Active Listings', sub: 'Current homes for sale' },
+  { value: '2.1', label: 'Months of Homes for Sale', sub: 'Supply indicator' },
 ];
 
 export function MarketSnapshotSection() {

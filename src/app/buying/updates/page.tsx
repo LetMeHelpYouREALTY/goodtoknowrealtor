@@ -29,7 +29,7 @@ export default function BuyingUpdatesPage() {
     {
       id: '2',
       title: 'California Migration Impact on Las Vegas Home Prices',
-      excerpt: 'How California transplants are affecting Las Vegas real estate prices and inventory.',
+      excerpt: 'How California transplants are affecting Las Vegas real estate prices and homes for sale.',
       image: '/images/sections/luxury-interior.jpg',
       date: '2025-01-06',
       readTime: '7 min read',
@@ -64,18 +64,18 @@ export default function BuyingUpdatesPage() {
       description: 'Year-over-year increase'
     },
     {
-      label: 'Average Days on Market',
+      label: 'Average How Long Homes Take to Sell',
       value: '28 days',
       change: '-5 days',
       changeType: 'positive',
       description: 'Faster than last quarter'
     },
     {
-      label: 'Inventory Level',
+      label: 'Homes Available',
       value: '2.1 months',
       change: '-0.3 months',
       changeType: 'neutral',
-      description: 'Low inventory continues'
+      description: 'Fewer homes for sale continues'
     },
     {
       label: 'New Listings',
@@ -132,7 +132,7 @@ export default function BuyingUpdatesPage() {
 
       <PageHero
         title={"Las Vegas real estate market updates"}
-        subtitle={"Street-level trends, inventory, and pricing notes from Dr. Jan Duffy for buyers watching Summerlin, Henderson, and the valley."}
+        subtitle={"Street-level trends, homes for sale, and pricing notes from Dr. Jan Duffy for buyers watching Summerlin, Henderson, and the valley."}
         backgroundImageUrl='/images/sections/market-desk.jpg'
       />
 
@@ -298,11 +298,11 @@ export default function BuyingUpdatesPage() {
                     </div>
                   </div>
                   <div>
-                    <div className='text-sm text-gray-600'>Avg. Days on Market</div>
+                    <div className='text-sm text-gray-600'>Avg. How Long Homes Take to Sell</div>
                     <div className='font-semibold text-gray-900'>{neighborhood.avgDaysOnMarket} days</div>
                   </div>
                   <div>
-                    <div className='text-sm text-gray-600'>Inventory</div>
+                    <div className='text-sm text-gray-600'>Homes Available</div>
                     <div className='font-semibold text-gray-900'>{neighborhood.inventory}</div>
                   </div>
                   <div className='pt-2 border-t border-gray-200'>

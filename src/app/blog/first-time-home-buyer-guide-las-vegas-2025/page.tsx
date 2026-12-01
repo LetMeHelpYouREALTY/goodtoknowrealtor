@@ -79,7 +79,7 @@ export default function FirstTimeBuyerGuide2025Page() {
       title: 'Start Your Home Search',
       description: 'Begin viewing properties that meet your criteria and budget.',
       details: [
-        'Set up MLS alerts for new listings',
+        'Set up alerts for new listings',
         'Schedule property viewings',
         'Take detailed notes and photos',
         'Compare properties objectively',

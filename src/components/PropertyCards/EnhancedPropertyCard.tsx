@@ -155,7 +155,7 @@ export function EnhancedPropertyCard({
               {formatCurrency(property.price)}
             </div>
             <div className="text-sm text-gray-600">
-              MLS #{property.mlsNumber}
+              #{property.mlsNumber}
             </div>
           </div>
 

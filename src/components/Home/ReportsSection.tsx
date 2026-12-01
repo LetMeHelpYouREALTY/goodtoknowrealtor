@@ -6,7 +6,7 @@ export function ReportsSection() {
     {
       title: 'Las Vegas Market Analysis 2025',
       description:
-        'Comprehensive analysis of the Las Vegas real estate market including pricing trends, inventory levels, and investment opportunities.',
+        'Comprehensive analysis of the Las Vegas real estate market including pricing trends, homes for sale levels, and investment opportunities.',
       image:
         '/images/sections/luxury-interior.jpg',
       link: '/blog/las-vegas-market-analysis-2025',

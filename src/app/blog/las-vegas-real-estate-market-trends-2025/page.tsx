@@ -7,7 +7,7 @@ import { PageHero } from '@/components/ui/PageHero';
 
 export const metadata: Metadata = generatePageMetadata({
   title: 'Las Vegas Real Estate Market Trends 2025 | Dr. Jan Duffy Expert Analysis',
-  description: 'Get expert insights on Las Vegas real estate market trends for 2025. Dr. Jan Duffy analyzes price movements, inventory levels, and investment opportunities.',
+  description: 'Get expert insights on Las Vegas real estate market trends for 2025. Dr. Jan Duffy analyzes price movements, homes for sale levels, and investment opportunities.',
   keywords: ['Las Vegas real estate trends 2025', 'Las Vegas housing market', 'Las Vegas home prices', 'Las Vegas real estate forecast', 'Dr. Jan Duffy market analysis'],
   url: '/blog/las-vegas-real-estate-market-trends-2025',
   image: '/images/las-vegas-market-trends-2025-og.jpg',
@@ -29,13 +29,13 @@ export default function LasVegasMarketTrends2025Page() {
       trend: 'up',
     },
     {
-      title: 'Inventory Levels Stabilizing',
-      description: 'After months of low inventory, we\'re seeing more balanced market conditions.',
+      title: 'Homes Available Stabilizing',
+      description: 'After months of low homes for sale, we\'re seeing more balanced market conditions.',
       data: '2.1 months supply',
       trend: 'stable',
     },
     {
-      title: 'Days on Market Decreasing',
+      title: 'How Long Homes Take to Sell Decreasing',
       description: 'Well-priced properties are selling faster as buyer demand remains strong.',
       data: '22 days average',
       trend: 'down',
@@ -99,7 +99,7 @@ export default function LasVegasMarketTrends2025Page() {
 
         <PageHero
           title={"Las Vegas real estate market trends"}
-          subtitle={"Data-backed notes on pricing, inventory, and buyer demand from Dr. Jan Duffy."}
+          subtitle={"Data-backed notes on pricing, homes for sale, and buyer demand from Dr. Jan Duffy."}
           backgroundImageUrl='/images/sections/market-desk.jpg'
         />
 
@@ -123,7 +123,7 @@ export default function LasVegasMarketTrends2025Page() {
               <div className="mb-12">
                 <h2 className="text-3xl font-bold text-gray-900 mb-6">Market Overview: A Balanced Approach</h2>
                 <p className="text-lg text-gray-700 leading-relaxed mb-6">
-                  The Las Vegas real estate market in 2025 presents a more balanced landscape compared to the extreme seller's market we experienced in recent years. While demand remains strong, we're seeing healthier inventory levels and more sustainable price growth patterns.
+                  The Las Vegas real estate market in 2025 presents a more balanced landscape compared to the extreme seller's market we experienced in recent years. While demand remains strong, we're seeing healthier homes for sale levels and more sustainable price growth patterns.
                 </p>
                 
                 <div className="bg-blue-50 rounded-xl p-6 mb-6">
@@ -135,11 +135,11 @@ export default function LasVegasMarketTrends2025Page() {
                     </div>
                     <div>
                       <div className="text-2xl font-bold text-blue-600 mb-1">22 Days</div>
-                      <div className="text-sm text-gray-600">Average Days on Market</div>
+                      <div className="text-sm text-gray-600">Average How Long Homes Take to Sell</div>
                     </div>
                     <div>
                       <div className="text-2xl font-bold text-blue-600 mb-1">2.1 Months</div>
-                      <div className="text-sm text-gray-600">Inventory Supply</div>
+                      <div className="text-sm text-gray-600">Homes for Sale Supply</div>
                     </div>
                     <div>
                       <div className="text-2xl font-bold text-blue-600 mb-1">98.5%</div>
@@ -253,8 +253,8 @@ export default function LasVegasMarketTrends2025Page() {
                   <div className="flex items-start">
                     <span className="text-blue-500 mr-3 text-xl">🏠</span>
                     <div>
-                      <h4 className="font-semibold text-gray-900">Inventory Will Continue Growing</h4>
-                      <p className="text-gray-600">New construction and existing inventory will provide more options for buyers.</p>
+                      <h4 className="font-semibold text-gray-900">More Homes Will Keep Coming to Market</h4>
+                      <p className="text-gray-600">New construction and existing homes for sale will provide more options for buyers.</p>
                     </div>
                   </div>
                   <div className="flex items-start">

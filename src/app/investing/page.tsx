@@ -154,7 +154,7 @@ export default function InvestingPage() {
         {/* Hero Section */}
         <PageHero
           title={"Las Vegas Real Estate Investment Guidance"}
-          subtitle={"Dr. Jan Duffy helps investors evaluate rentals, flips, and commercial assets with local cash-flow models and off-market leads across Summerlin, Henderson, and greater Las Vegas. Call or text 702-500-1955."}
+          subtitle={"Dr. Jan Duffy helps investors evaluate rentals, flips, and commercial assets with local cash-flow models and private leads across Summerlin, Henderson, and greater Las Vegas. Call or text 702-500-1955."}
           gradientFromClassName='from-green-900'
           gradientToClassName='to-emerald-800'
         >

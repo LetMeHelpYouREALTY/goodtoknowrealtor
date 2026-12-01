@@ -67,7 +67,7 @@ export default function CommunitiesPage() {
       name: 'North Las Vegas',
       href: '/areas/north-las-vegas',
       image: '/images/sections/henderson-home.jpg',
-      description: 'Builder inventory in Aliante and Skye Canyon plus resale along the 215 Beltway.',
+      description: 'Builder homes for sale in Aliante and Skye Canyon plus resale along the 215 Beltway.',
       avgPrice: '$350,000',
       propertiesCount: 750,
       highlights: ['Aliante & Skye Canyon', 'CC 215 access', 'Nellis-adjacent employment']
@@ -125,7 +125,7 @@ export default function CommunitiesPage() {
                 Which major Las Vegas market fits your search?
               </h2>
               <p className='text-lg text-gray-600 mb-12 text-center max-w-3xl mx-auto'>
-                Start with a primary corridor—each links to luxury and resale MLS inventory, market snapshots, and hyperlocal guides from Dr. Jan Duffy.
+                Start with a primary corridor—each links to luxury and resale homes for sale, market snapshots, and hyperlocal guides from Dr. Jan Duffy.
               </p>
               
               <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8'>
@@ -216,7 +216,7 @@ export default function CommunitiesPage() {
                 What do valley-wide market stats look like today?
               </h2>
               <p className='text-lg text-gray-600 mb-8'>
-                Median pricing, days on market, and list-to-sale ratios shift by corridor—use these benchmarks, then request neighborhood-level comps from Dr. Jan Duffy.
+                Median pricing, how long homes take to sell, and sale price versus asking price shift by corridor—use these benchmarks, then ask for recent nearby sales from Dr. Jan Duffy.
               </p>
               
               <div className='grid grid-cols-1 md:grid-cols-3 gap-8'>
@@ -226,7 +226,7 @@ export default function CommunitiesPage() {
                 </div>
                 <div className='text-center'>
                   <div className='text-3xl font-bold text-blue-600 mb-2'>22 Days</div>
-                  <div className='text-gray-600'>Average Days on Market</div>
+                  <div className='text-gray-600'>Average How Long Homes Take to Sell</div>
                 </div>
                 <div className='text-center'>
                   <div className='text-3xl font-bold text-blue-600 mb-2'>98%</div>
@@ -244,14 +244,14 @@ export default function CommunitiesPage() {
               How do you start a Las Vegas neighborhood search?
             </h2>
             <p className='text-xl text-blue-100 mb-8 max-w-2xl mx-auto'>
-              Call or text Dr. Jan Duffy at 702-500-1955 for MLS alerts, showing plans, and pricing strategy tailored to your target community.
+              Call or text Dr. Jan Duffy at 702-500-1955 for alerts, showing plans, and pricing strategy tailored to your target community.
             </p>
             <div className='flex flex-col sm:flex-row gap-4 justify-center'>
               <Link
                 href='/listings'
                 className='bg-white text-blue-600 px-8 py-4 rounded-lg font-semibold text-lg hover:bg-blue-50 transition-colors'
               >
-                Search MLS Listings
+                Search Listings
               </Link>
               <Link
                 href='tel:702-500-1955'

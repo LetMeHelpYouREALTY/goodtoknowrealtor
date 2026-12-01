@@ -27,7 +27,7 @@ const sampleProperties = [
     features: ['Pool', 'Garage', 'Fireplace', 'Hardwood Floors', 'Updated Kitchen'],
     image: '/images/sections/henderson-home.jpg',
     description: 'Beautiful luxury home in prestigious Summerlin community with stunning mountain views and premium amenities.',
-    mlsNumber: 'MLS123456',
+    mlsNumber: 'LV123456',
     status: 'For Sale' as const
   },
   {
@@ -44,7 +44,7 @@ const sampleProperties = [
     features: ['Modern Kitchen', 'City Views', 'Concierge', 'Gym', 'Rooftop Pool'],
     image: '/images/sections/henderson-home.jpg',
     description: 'Contemporary downtown condo with modern finishes and urban lifestyle amenities.',
-    mlsNumber: 'MLS789012',
+    mlsNumber: 'LV789012',
     status: 'For Sale' as const
   },
   {
@@ -61,7 +61,7 @@ const sampleProperties = [
     features: ['Master Suite', 'Garden', 'Garage', 'Updated Bathrooms', 'Open Floor Plan'],
     image: '/images/sections/luxury-interior.jpg',
     description: 'Perfect family home in Henderson with nearby public schools and community amenities nearby.',
-    mlsNumber: 'MLS345678',
+    mlsNumber: 'LV345678',
     status: 'For Sale' as const
   }
 ];

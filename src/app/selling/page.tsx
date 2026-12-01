@@ -59,7 +59,7 @@ export default function SellingPage() {
                 What Is Your Las Vegas Home Worth Today?
               </h2>
               <p className='text-xl text-gray-600'>
-                Run an instant estimate below, then request a broker price opinion from Dr. Jan Duffy for Summerlin, Henderson, or valley-wide comps.
+                Run an instant estimate below, then request a broker price opinion from Dr. Jan Duffy for Summerlin, Henderson, or valley-wide recent sales.
               </p>
             </div>
             <div className='card p-8'>
@@ -228,7 +228,7 @@ export default function SellingPage() {
               <ul className='space-y-2 text-gray-600 mb-6'>
                 <li>• Monthly market reports</li>
                 <li>• Neighborhood statistics</li>
-                <li>• Days on market trends</li>
+                <li>• How long homes take to sell</li>
                 <li>• Price per square foot</li>
               </ul>
               <Link
@@ -331,7 +331,7 @@ export default function SellingPage() {
               What Do Las Vegas Seller Metrics Mean Right Now?
             </h2>
             <p className='text-xl text-gray-600 max-w-3xl mx-auto'>
-              Median price, days on market, and list-to-sale ratio shape how Dr. Jan Duffy positions your listing—see{' '}
+              Median price, how long homes take to sell, and sale-versus-asking ratio shape how Dr. Jan Duffy positions your listing—see{' '}
               <Link href='/market-insights' className='text-[#8f3d2c] font-semibold hover:text-amber-800'>Las Vegas market insights</Link> for deeper trends.
             </p>
           </div>
@@ -349,7 +349,7 @@ export default function SellingPage() {
 
             <div className='text-center bg-gray-50 rounded-2xl p-8'>
               <div className='text-3xl font-bold text-[#8f3d2c] mb-2'>28</div>
-              <p className='text-gray-600'>Days on Market</p>
+              <p className='text-gray-600'>How Long Homes Take to Sell</p>
               <p className='text-sm text-green-600 mt-2'>
                 -5 days from last year
               </p>

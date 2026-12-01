@@ -60,7 +60,7 @@ export async function POST(request: NextRequest) {
     }
 
     // Here you would typically:
-    // 1. Query your database or MLS system
+    // 1. Query your database or system
     // 2. Apply filters (price range, bedrooms, etc.)
     // 3. Return formatted results
     

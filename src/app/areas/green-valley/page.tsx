@@ -30,7 +30,7 @@ export default function GreenValleyPage() {
       {/* Hero Section */}
       <PageHero
         title={"Green Valley Real Estate"}
-        subtitle="Green Valley pairs golf-front estates with District at Green Valley Ranch retail—Dr. Jan Duffy aligns MLS tours with your square-footage and commute targets along the 215 Beltway. 702-500-1955."
+        subtitle="Green Valley pairs golf-front estates with District at Green Valley Ranch retail—Dr. Jan Duffy aligns tours with your square-footage and commute targets along the 215 Beltway. 702-500-1955."
         gradientFromClassName='from-blue-900'
         gradientToClassName='to-blue-800'
       >
@@ -52,10 +52,10 @@ export default function GreenValleyPage() {
         <div className="container">
           <div className="max-w-4xl mx-auto">
             <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4 text-center">
-              How do you search Green Valley MLS listings?
+              How do you search Green Valley homes for sale?
             </h2>
             <p className="text-xl text-gray-600 mb-10 text-center">
-              Filter Green Valley and Green Valley Ranch homes by price, beds, baths, and property type.
+              Filter Green Valley and Green Valley Ranch homes by price, beds, baths, and home type.
             </p>
             <div className="bg-white rounded-3xl shadow-2xl p-8 lg:p-12 border border-gray-100">
               <SimpleSearch />
@@ -126,8 +126,8 @@ export default function GreenValleyPage() {
             What should you know about Green Valley pricing today?
           </h2>
           <p className="text-xl text-gray-600">
-            Pricing, days on market, and list-to-sale ratios vary by subdivision and price tier.
-            Dr. Jan Duffy pulls current MLS comps for your target address—call or text{' '}
+            Pricing, how long homes take to sell, and sale price versus asking price vary by subdivision and price tier.
+            Dr. Jan Duffy pulls current recent nearby sales for your target address—call or text{' '}
             <a href="tel:702-500-1955" className="font-semibold text-blue-800 underline">
               702-500-1955
             </a>{' '}

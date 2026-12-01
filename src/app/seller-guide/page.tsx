@@ -55,7 +55,7 @@ export default function SellerGuidePage() {
                 <div className="border-l-4 border-blue-600 pl-6">
                   <h2 className="text-2xl font-bold text-gray-900 mb-4">How Do You Prepare a Las Vegas Home for Market?</h2>
                   <p className="text-gray-600 mb-4">
-                    Clean, repair, and stage to showcase light, flow, and curb appeal—preparation often shortens days on market in Summerlin and Henderson.
+                    Clean, repair, and stage to showcase light, flow, and curb appeal—preparation often shortens how long homes take to sell in Summerlin and Henderson.
                   </p>
                   <ul className="list-disc list-inside text-gray-600 space-y-2">
                     <li>Deep clean every room and declutter</li>
@@ -69,7 +69,7 @@ export default function SellerGuidePage() {
                 <div className="border-l-4 border-blue-600 pl-6">
                   <h2 className="text-2xl font-bold text-gray-900 mb-4">How Should You Price a Luxury or Move-Up Home?</h2>
                   <p className="text-gray-600 mb-4">
-                    Use a broker price opinion anchored in recent MLS comps—not online estimates alone—so your list price matches buyer activity.
+                    Use a broker price opinion anchored in recent recent nearby sales—not online estimates alone—so your list price matches buyer activity.
                   </p>
                   <ul className="list-disc list-inside text-gray-600 space-y-2">
                     <li>Get a professional comparative market analysis (CMA)</li>
@@ -83,7 +83,7 @@ export default function SellerGuidePage() {
                 <div className="border-l-4 border-blue-600 pl-6">
                   <h2 className="text-2xl font-bold text-gray-900 mb-4">Why List with Dr. Jan Duffy at BHHS Nevada Properties?</h2>
                   <p className="text-gray-600 mb-4">
-                    A local listing agent should bring MLS marketing, negotiation discipline, and brokerage reach—see{' '}
+                    A local listing agent should bring marketing, negotiation discipline, and brokerage reach—see{' '}
                     <Link href="/why-list-with-us" className="text-blue-700 font-semibold hover:text-blue-800">why sellers choose this team</Link>.
                   </p>
                   <ul className="list-disc list-inside text-gray-600 space-y-2">
@@ -96,12 +96,12 @@ export default function SellerGuidePage() {
 
                 {/* Step 4 */}
                 <div className="border-l-4 border-blue-600 pl-6">
-                  <h2 className="text-2xl font-bold text-gray-900 mb-4">How Is Your Home Marketed in Las Vegas MLS?</h2>
+                  <h2 className="text-2xl font-bold text-gray-900 mb-4">How Is Your Home Marketed in Las Vegas?</h2>
                   <p className="text-gray-600 mb-4">
                     Professional media, syndication, and targeted outreach put your listing in front of qualified buyers while respecting privacy when needed.
                   </p>
                   <ul className="list-disc list-inside text-gray-600 space-y-2">
-                    <li>List on multiple online platforms and MLS</li>
+                    <li>List on multiple online platforms and</li>
                     <li>Use professional photos and virtual tours</li>
                     <li>Host open houses and private showings</li>
                     <li>Leverage social media and digital marketing</li>

@@ -62,7 +62,7 @@ export default function HendersonPage() {
           <div className="max-w-4xl mx-auto">
             <div className="text-center mb-12">
               <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
-                How do you search Henderson MLS listings?
+                How do you search Henderson homes for sale?
               </h2>
               <p className="text-xl text-gray-600">
                 Narrow Henderson and Green Valley homes by price, size, beds, and baths with the search below.
@@ -127,8 +127,8 @@ export default function HendersonPage() {
             What should you know about Henderson pricing today?
           </h2>
           <p className="text-xl text-gray-600">
-            Pricing, days on market, and list-to-sale ratios vary by neighborhood and price tier.
-            Dr. Jan Duffy pulls current MLS comps for your target address—call or text{' '}
+            Pricing, how long homes take to sell, and sale price versus asking price vary by neighborhood and price tier.
+            Dr. Jan Duffy pulls current recent nearby sales for your target address—call or text{' '}
             <a href="tel:702-500-1955" className="font-semibold text-blue-800 underline">
               702-500-1955
             </a>{' '}

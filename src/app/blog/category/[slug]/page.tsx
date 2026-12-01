@@ -148,7 +148,7 @@ const mockPosts = {
     {
       id: '13',
       title: 'California Migration Impact on Las Vegas Home Prices',
-      excerpt: 'How California transplants are affecting Las Vegas real estate prices and inventory.',
+      excerpt: 'How California transplants are affecting Las Vegas real estate prices and homes for sale.',
       image: '/images/sections/luxury-interior.jpg',
       date: '2025-01-06',
       readTime: '7 min read'
@@ -204,7 +204,7 @@ export default function CategoryPage({ params }: CategoryPageProps) {
           <div className="max-w-4xl mx-auto text-gray-700 space-y-4 text-base">
             {category.slug === 'buyer-advice' && (
               <p>
-                Planning to buy in Las Vegas? Explore practical tips, financing guidance, and neighborhood insights tailored to local buyers. When you’re ready, start your search on the <Link href="/listings" className="text-blue-600 hover:text-blue-700 font-semibold">MLS listings</Link>, review our <Link href="/buyer-guide" className="text-blue-600 hover:text-blue-700 font-semibold">Buyer Guide</Link>, or set alerts for <Link href="/areas/summerlin" className="text-blue-600 hover:text-blue-700 font-semibold">Summerlin</Link> and <Link href="/areas/henderson" className="text-blue-600 hover:text-blue-700 font-semibold">Henderson</Link>.
+                Planning to buy in Las Vegas? Explore practical tips, financing guidance, and neighborhood insights tailored to local buyers. When you’re ready, start your search on the <Link href="/listings" className="text-blue-600 hover:text-blue-700 font-semibold">homes for sale</Link>, review our <Link href="/buyer-guide" className="text-blue-600 hover:text-blue-700 font-semibold">Buyer Guide</Link>, or set alerts for <Link href="/areas/summerlin" className="text-blue-600 hover:text-blue-700 font-semibold">Summerlin</Link> and <Link href="/areas/henderson" className="text-blue-600 hover:text-blue-700 font-semibold">Henderson</Link>.
               </p>
             )}
             {category.slug === 'seller-advice' && (
@@ -214,7 +214,7 @@ export default function CategoryPage({ params }: CategoryPageProps) {
             )}
             {category.slug === 'market-updates' && (
               <p>
-                Our monthly reports cover pricing, inventory, and days‑on‑market trends across Las Vegas, Summerlin, and Henderson. For deep dives, visit <Link href="/market-insights/full" className="text-blue-600 hover:text-blue-700 font-semibold">Full Market Insights</Link> or subscribe on the <Link href="/market-insights" className="text-blue-600 hover:text-blue-700 font-semibold">Market Insights</Link> page.
+                Our monthly reports cover pricing, homes for sale, and days‑on‑market trends across Las Vegas, Summerlin, and Henderson. For deep dives, visit <Link href="/market-insights/full" className="text-blue-600 hover:text-blue-700 font-semibold">Full Market Insights</Link> or subscribe on the <Link href="/market-insights" className="text-blue-600 hover:text-blue-700 font-semibold">Market Insights</Link> page.
               </p>
             )}
             {category.slug === 'finance' && (

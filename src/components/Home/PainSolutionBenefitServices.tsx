@@ -31,12 +31,12 @@ export function PainSolutionBenefitServices() {
             <div className='mb-4 pb-4 border-b border-gray-200 flex-grow'>
               <p className='text-sm font-semibold text-amber-600 uppercase tracking-wide mb-2'>Dr. Jan&apos;s Approach</p>
               <p className='text-gray-700 text-sm leading-relaxed mb-3'>
-                With Dr. Jan, you access off-market listings and pocket listings before they hit the MLS. Her network gives you first look at properties in Summerlin, The Ridges, Lake Las Vegas, and exclusive gated communities—no competition, no bidding wars.
+                With Dr. Jan, you access private listings and private home opportunities before they hit public listings. Her network gives you first look at properties in Summerlin, The Ridges, Lake Las Vegas, and exclusive gated communities—no competition, no bidding wars.
               </p>
               <ul className='space-y-2 text-gray-700 text-sm'>
                 <li className='flex items-start'>
                   <IconSymbol symbol='✓' className='text-amber-600 mr-2 h-4 w-4 mt-0.5' ariaLabel='Included' />
-                  <span>Off-market property access</span>
+                  <span>Private home access</span>
                 </li>
                 <li className='flex items-start'>
                   <IconSymbol symbol='✓' className='text-amber-600 mr-2 h-4 w-4 mt-0.5' ariaLabel='Included' />
@@ -51,7 +51,7 @@ export function PainSolutionBenefitServices() {
             
             {/* PROOF */}
             <div className='mb-4 pb-2'>
-              <p className='text-xs text-gray-600 italic mb-1'>&ldquo;Avoided bidding wars on luxury homes. Dr. Jan&apos;s connections gave us access to off-market properties in The Ridges.&rdquo;</p>
+              <p className='text-xs text-gray-600 italic mb-1'>&ldquo;Avoided bidding wars on luxury homes. Dr. Jan&apos;s connections gave us access to private properties in The Ridges.&rdquo;</p>
               <p className='text-xs font-semibold text-gray-800'>— Jennifer & David Thompson, The Ridges</p>
             </div>
             
@@ -226,7 +226,7 @@ export function PainSolutionBenefitServices() {
             <div className='mb-4 pb-4 border-b border-gray-200 flex-grow'>
               <p className='text-sm font-semibold text-amber-600 uppercase tracking-wide mb-2'>Dr. Jan&apos;s Approach</p>
               <p className='text-gray-700 text-sm leading-relaxed mb-3'>
-                Dr. Jan provides investment-grade analysis: ROI projections, cap rate calculations, rental market data, and portfolio strategies. She finds off-market deals, identifies emerging neighborhoods, and builds your portfolio systematically.
+                Dr. Jan provides investment-grade analysis: ROI projections, cap rate calculations, rental market data, and portfolio strategies. She finds private deals, identifies emerging neighborhoods, and builds your portfolio systematically.
               </p>
               <ul className='space-y-2 text-gray-700 text-sm'>
                 <li className='flex items-start'>
@@ -235,7 +235,7 @@ export function PainSolutionBenefitServices() {
                 </li>
                 <li className='flex items-start'>
                   <IconSymbol symbol='✓' className='text-amber-600 mr-2 h-4 w-4 mt-0.5' ariaLabel='Included' />
-                  <span>Off-market investment deals</span>
+                  <span>Private investment opportunities</span>
                 </li>
                 <li className='flex items-start'>
                   <IconSymbol symbol='✓' className='text-amber-600 mr-2 h-4 w-4 mt-0.5' ariaLabel='Included' />

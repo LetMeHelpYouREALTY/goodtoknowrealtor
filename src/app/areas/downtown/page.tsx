@@ -51,7 +51,7 @@ export default function DowntownPage() {
         <div className="container">
           <div className="max-w-4xl mx-auto">
             <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4 text-center">
-              How do you search Downtown Las Vegas MLS listings?
+              How do you search Downtown Las Vegas homes for sale?
             </h2>
             <p className="text-xl text-gray-600 mb-10 text-center">
               Filter high-rise condos, loft conversions, and townhomes by price and square footage.
@@ -72,7 +72,7 @@ export default function DowntownPage() {
                 What urban homes are listed in Downtown Las Vegas?
               </h2>
               <p className="text-lg text-gray-600 mb-6">
-                Inventory spans high-rise condos, adaptive-reuse lofts, and townhomes near Fremont Street and the Arts District. Dr. Jan Duffy reviews HOA budgets, monthly fees, deeded parking, and interior square footage so you can compare buildings—not broad lifestyle generalizations.
+                Homes span high-rise condos, adaptive-reuse lofts, and townhomes near Fremont Street and the Arts District. Dr. Jan Duffy reviews HOA budgets, monthly fees, deeded parking, and interior square footage so you can compare buildings—not broad lifestyle generalizations.
               </p>
               <h3 className="text-lg font-semibold text-gray-900 mb-3">Features buyers evaluate</h3>
               <ul className="space-y-4">
@@ -114,8 +114,8 @@ export default function DowntownPage() {
             What should you know about Downtown Las Vegas pricing today?
           </h2>
           <p className="text-xl text-gray-600">
-            Pricing, days on market, and list-to-sale ratios vary by building and floor plan.
-            Dr. Jan Duffy pulls current MLS comps for your target address—call or text{' '}
+            Pricing, how long homes take to sell, and sale price versus asking price vary by building and floor plan.
+            Dr. Jan Duffy pulls current recent nearby sales for your target address—call or text{' '}
             <a href="tel:702-500-1955" className="font-semibold text-blue-800 underline">
               702-500-1955
             </a>{' '}
@@ -141,7 +141,7 @@ export default function DowntownPage() {
           </p>
           <p className="text-lg mb-8">
             <Link href="/listings" className="underline hover:text-blue-100">
-              Browse all Las Vegas MLS listings
+              Browse all Las Vegas homes for sale
             </Link>
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">

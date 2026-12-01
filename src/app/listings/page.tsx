@@ -18,11 +18,11 @@ declare global {
 }
 
 export const metadata: Metadata = generatePageMetadata({
-  title: 'Luxury Las Vegas MLS Listings | Summerlin & Henderson Homes',
+  title: 'Luxury Las Vegas Listings | Summerlin & Henderson Homes',
   description:
-    'Search live MLS homes with Dr. Jan Duffy, Good To Know REALTOR® at Berkshire Hathaway HomeServices Nevada Properties. Luxury inventory across Summerlin, Henderson, Green Valley, and Las Vegas. Call or text 702-500-1955.',
+    'Search homes for sale with Dr. Jan Duffy, Good To Know REALTOR® at Berkshire Hathaway HomeServices Nevada Properties. Luxury homes for sale across Summerlin, Henderson, Green Valley, and Las Vegas. Call or text 702-500-1955.',
   keywords: [
-    'luxury MLS listings Las Vegas',
+    'luxury homes for sale Las Vegas',
     'homes for sale Summerlin',
     'Henderson listings',
     'Dr. Jan Duffy',
@@ -107,8 +107,8 @@ export default function ListingsPage() {
       <div className='min-h-screen bg-[#f4efe6]'>
       {/* Hero Section */}
       <PageHero
-        title={"Luxury Las Vegas MLS Listings & Search"}
-        subtitle={"Dr. Jan Duffy, Good To Know REALTOR® with Berkshire Hathaway HomeServices Nevada Properties, connects you to live MLS inventory—from Summerlin estates to Henderson golf homes—with local context on every tour. Call or text 702-500-1955."}
+        title={"Luxury Las Vegas Listings & Search"}
+        subtitle={"Dr. Jan Duffy, Good To Know REALTOR® with Berkshire Hathaway HomeServices Nevada Properties, connects you to live homes for sale—from Summerlin estates to Henderson golf homes—with local context on every tour. Call or text 702-500-1955."}
         backgroundImageUrl='/images/sections/summerlin-estate.jpg'
         gradientFromClassName='from-amber-900'
         gradientToClassName='to-amber-800'
@@ -197,10 +197,10 @@ export default function ListingsPage() {
         <div className='container'>
           <div className='text-center mb-16'>
             <h2 className='text-3xl lg:text-4xl font-bold text-gray-900 mb-4'>
-              What Listings Highlight Las Vegas Luxury Inventory?
+              Which Homes Show Las Vegas Luxury for Sale?
             </h2>
             <p className='text-xl text-gray-600 max-w-3xl mx-auto'>
-              Sample featured styles illustrate market range—confirm availability, price, and MLS data on each live listing before you tour.
+              Sample featured styles illustrate market range—confirm availability, price, and data on each live listing before you tour.
             </p>
           </div>
 
@@ -400,7 +400,7 @@ export default function ListingsPage() {
               Where Else Should You Look Beyond This Search?
             </h2>
             <p className='text-xl text-gray-600 max-w-3xl mx-auto'>
-              Jump to exclusive previews, luxury submarkets, or rental inventory when MLS filters alone do not capture your brief.
+              Jump to exclusive previews, luxury submarkets, or rental homes for sale when filters alone do not capture your brief.
             </p>
           </div>
 
@@ -608,7 +608,7 @@ export default function ListingsPage() {
           </h2>
           <p className='text-xl text-amber-100 mb-8 max-w-3xl mx-auto'>
             Let Dr. Jan Duffy help you find the perfect property. I have
-            access to exclusive listings and off-market opportunities.
+            access to exclusive listings and private opportunities.
           </p>
           <div className='flex flex-col sm:flex-row gap-4 justify-center items-center'>
             <Link

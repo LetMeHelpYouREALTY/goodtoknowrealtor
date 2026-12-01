@@ -68,7 +68,7 @@ export default function BuyerGuidePage() {
                 <div className="border-l-4 border-blue-600 pl-6">
                   <h2 className="text-2xl font-bold text-gray-900 mb-4">How Do You Choose a Las Vegas Buyer's Agent?</h2>
                   <p className="text-gray-600 mb-4">
-                    Select a licensed Nevada REALTOR® with valley MLS access, clear communication, and neighborhood expertise—Dr. Jan Duffy serves buyers at every price point.
+                    Select a licensed Nevada REALTOR® with valley access, clear communication, and neighborhood expertise—Dr. Jan Duffy serves buyers at every price point.
                   </p>
                   <ul className="list-disc list-inside text-gray-600 space-y-2">
                     <li>Look for agents with local market expertise</li>
@@ -96,7 +96,7 @@ export default function BuyerGuidePage() {
                 <div className="border-l-4 border-blue-600 pl-6">
                   <h2 className="text-2xl font-bold text-gray-900 mb-4">How Do You Structure a Competitive Nevada Offer?</h2>
                   <p className="text-gray-600 mb-4">
-                    Dr. Jan Duffy reviews recent comps, seller motivation, and contingency needs so your offer is strong yet protectable.
+                    Dr. Jan Duffy reviews recent nearby sales, seller motivation, and contingency needs so your offer is strong yet protectable.
                   </p>
                   <ul className="list-disc list-inside text-gray-600 space-y-2">
                     <li>Research comparable sales in the area</li>

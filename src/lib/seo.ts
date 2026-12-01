@@ -566,7 +566,7 @@ export function generatePropertySchema(properties: Array<{
       },
       ...(property.mlsNumber ? [{
         '@type': 'PropertyValue',
-        name: 'MLS Number',
+        name: 'Listing number',
         value: property.mlsNumber,
       }] : []),
     ],

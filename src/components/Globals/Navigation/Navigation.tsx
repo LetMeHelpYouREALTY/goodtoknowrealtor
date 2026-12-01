@@ -82,9 +82,9 @@ const menuItems: MenuItem[] = [
         description: 'Step-by-step playbook tailored to first-time homebuyers.',
       },
       {
-        label: 'Off-Market Access',
+        label: 'Private Access',
         href: '/exclusive/off-market',
-        description: 'Gain access to private listings before they reach the MLS.',
+        description: 'Gain access to private listings before they reach public listings.',
       },
     ],
   },
@@ -103,12 +103,12 @@ const menuItems: MenuItem[] = [
       {
         label: 'Home Value Estimate',
         href: '/home-value',
-        description: 'Pinpoint pricing with AI insights plus expert review.',
+        description: 'Get a pricing estimate, then a local expert review.',
       },
       {
         label: 'Luxury Marketing',
         href: '/selling/luxury',
-        description: 'Film-quality media, international syndication, and private events.',
+        description: 'Film-quality media, global marketing, and private events.',
       },
       {
         label: 'Why List With Us',

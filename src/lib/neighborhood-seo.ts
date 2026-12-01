@@ -106,7 +106,7 @@ export function generateNeighborhoodMetadata(name: string, slug: string): Metada
     keywords: [
       `${name} homes for sale`,
       `${name} real estate`,
-      `${name} MLS`,
+      `${name}`,
       `${corridor} luxury homes`,
       'Dr. Jan Duffy',
       'Berkshire Hathaway HomeServices Nevada Properties',
@@ -128,10 +128,10 @@ export function getNeighborhoodSections(name: string): NeighborhoodSection[] {
   return [
     {
       heading: `What homes are for sale in ${name}?`,
-      answer: `${name} offers a mix of single-family residences, townhomes, and luxury estates across ${corridor}. Inventory spans varied square-footage ranges, floor plans, and HOA or guard-gated communities—plus golf, pool, and mountain-view amenities depending on the street and subdivision.`,
+      answer: `${name} offers a mix of single-family residences, townhomes, and luxury estates across ${corridor}. Homes span varied square-footage ranges, floor plans, and HOA or guard-gated communities—plus golf, pool, and mountain-view amenities depending on the street and neighborhood.`,
       bullets: [
         `Detached homes, townhomes, and condominiums for sale in ${name}`,
-        `Lot sizes and interior square footage vary by subdivision and build year`,
+        `Lot sizes and interior square footage vary by neighborhood and build year`,
         `Community amenities may include pools, trails, clubhouses, and golf access where applicable`,
         `Commute access to employment centers via I-215, I-515, US-95, and the 215 Beltway`,
       ],
@@ -140,23 +140,23 @@ export function getNeighborhoodSections(name: string): NeighborhoodSection[] {
       heading: `How do you search homes for sale in ${name}?`,
       answer: `Start with the homes for sale below, or search by price, beds, baths, and home type in ${name} and nearby ${corridor} communities.`,
       bullets: [
-        'Homes for sale update from the local listing service',
-        'Filter by price, beds, baths, and property type',
-        `Hyperlocal guidance for offers, inspections, and closing in ${name}`,
+        'Homes for sale update as new homes hit the market',
+        'Filter by price, beds, baths, and home type',
+        `Local help with offers, inspections, and closing in ${name}`,
       ],
     },
     {
       heading: `Who represents buyers and sellers in ${name}?`,
-      answer: `Dr. Jan Duffy, Good To Know REALTOR® (License S.0197614.LLC), with Berkshire Hathaway HomeServices Nevada Properties, guides luxury and resale transactions in ${name} and across Las Vegas and Henderson. Call or text 702-500-1955 for a pricing conversation or showing plan.`,
+      answer: `Dr. Jan Duffy, Good To Know REALTOR® (License S.0197614.LLC), with Berkshire Hathaway HomeServices Nevada Properties, guides luxury and home sales in ${name} and across Las Vegas and Henderson. Call or text 702-500-1955 for a pricing conversation or showing plan.`,
     },
     {
       heading: `What should you know about the ${name} housing market?`,
-      answer: `Pricing, days on market, and list-to-sale ratios change with mortgage rates and seasonal demand in ${corridor}. Dr. Jan Duffy provides a current market read and comparable sales analysis tailored to your ${name} address or target criteria.`,
+      answer: `Pricing, how long homes take to sell, and sale price versus asking price change with mortgage rates and seasonal demand in ${corridor}. Dr. Jan Duffy provides a current market read and recent nearby sales review tailored to your ${name} address or target criteria.`,
     },
   ];
 }
 
 export function neighborhoodHeroSubtitle(name: string): string {
   const corridor = getNeighborhoodCorridor(name);
-  return `MLS homes and luxury properties in ${name}, ${corridor}. Dr. Jan Duffy delivers answer-ready market insight and full-service representation—call or text 702-500-1955.`;
+  return `Homes for sale and luxury properties in ${name}, ${corridor}. Dr. Jan Duffy delivers answer-ready market insight and full-service representation—call or text 702-500-1955.`;
 }

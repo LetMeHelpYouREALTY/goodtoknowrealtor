@@ -94,7 +94,7 @@ export default function LasVegasInvestmentOpportunities2025Page() {
       data: '6.5-7.5% range',
     },
     {
-      factor: 'Inventory Levels',
+      factor: 'Homes Available',
       impact: 'Positive',
       description: 'Balanced market with opportunities for investors',
       data: '2.1 months supply',
@@ -385,7 +385,7 @@ export default function LasVegasInvestmentOpportunities2025Page() {
                       <span className="text-blue-500 mr-3 text-xl">📈</span>
                       <div>
                         <h4 className="font-semibold text-gray-900">Portfolio Diversification</h4>
-                        <p className="text-gray-700">Spread risk across different property types and neighborhoods.</p>
+                        <p className="text-gray-700">Spread risk across different home types and neighborhoods.</p>
                       </div>
                     </div>
                   </div>

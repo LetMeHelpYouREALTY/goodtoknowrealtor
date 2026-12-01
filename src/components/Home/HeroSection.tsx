@@ -24,10 +24,10 @@ const SERVICES = [
     anchor: 'Home value in Las Vegas',
   },
   {
-    name: 'Off-market search',
+    name: 'Private home search',
     work: 'Homes that are not on the public feed yet.',
     href: '/exclusive/off-market',
-    anchor: 'Off-market Las Vegas homes',
+    anchor: 'Private Las Vegas homes',
   },
   {
     name: 'Investment review',

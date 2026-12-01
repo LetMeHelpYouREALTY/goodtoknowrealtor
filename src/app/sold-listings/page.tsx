@@ -86,7 +86,7 @@ export default function SoldListingsPage() {
       image: '/images/sections/las-vegas-valley.jpg',
       neighborhood: 'The Ridges',
       propertyType: 'Luxury Estate',
-      clientTestimonial: 'Found our dream luxury home in The Ridges. Dr. Duffy\'s connections gave us access to off-market properties.',
+      clientTestimonial: 'Found our dream luxury home in The Ridges. Dr. Duffy\'s connections gave us access to private properties.',
       clientName: 'James & Lisa Park',
       specialFeatures: ['Strip Views', 'Custom Design', 'Wine Cellar', 'Home Theater']
     },
@@ -189,7 +189,7 @@ export default function SoldListingsPage() {
                 What Results Do Las Vegas Sellers See?
               </h2>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                Volume, days on market, and list-to-sale ratios vary by neighborhood and season; Dr. Jan Duffy tracks those benchmarks so your listing price and prep match current buyer demand.
+                Volume, how long homes take to sell, and sale price versus asking price vary by neighborhood and season; Dr. Jan Duffy tracks those benchmarks so your listing price and prep match current buyer demand.
               </p>
             </div>
 
@@ -278,7 +278,7 @@ export default function SoldListingsPage() {
                     </div>
                     
                     <div className="flex items-center justify-between mb-4">
-                      <span className="text-sm text-gray-600">Days on Market:</span>
+                      <span className="text-sm text-gray-600">How Long Homes Take to Sell:</span>
                       <span className="text-sm font-semibold text-blue-600">{property.daysOnMarket} days</span>
                     </div>
                     

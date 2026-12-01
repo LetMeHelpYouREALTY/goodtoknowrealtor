@@ -6,12 +6,12 @@ import { RealScoutOfficeWidget } from '@/components/RealScout/RealScoutOfficeWid
 
 export const metadata: Metadata = {
   alternates: { canonical: '/exclusive/off-market' },
-  title: 'Off-Market Properties Las Vegas | Exclusive Listings | Dr. Jan Duffy',
-  description: 'Access exclusive off-market properties in Las Vegas. Private listings, pre-market opportunities, and exclusive real estate deals with Dr. Jan Duffy, Real Estate Agent.',
-  keywords: 'off-market properties Las Vegas, exclusive listings, private real estate, pre-market properties, exclusive deals',
+  title: 'Private Home Opportunities Las Vegas | Exclusive Listings | Dr. Jan Duffy',
+  description: 'Access exclusive private properties in Las Vegas. Private listings, coming-soon opportunities, and exclusive real estate deals with Dr. Jan Duffy, Real Estate Agent.',
+  keywords: 'private properties Las Vegas, exclusive listings, private real estate, coming-soon properties, exclusive deals',
   openGraph: {
-    title: 'Off-Market Properties Las Vegas | Exclusive Listings | Dr. Jan Duffy',
-    description: 'Access exclusive off-market properties in Las Vegas. Private listings, pre-market opportunities, and exclusive real estate deals with Dr. Jan Duffy, Real Estate Agent.',
+    title: 'Private Home Opportunities Las Vegas | Exclusive Listings | Dr. Jan Duffy',
+    description: 'Access exclusive private properties in Las Vegas. Private listings, coming-soon opportunities, and exclusive real estate deals with Dr. Jan Duffy, Real Estate Agent.',
     type: 'website',
   },
 };
@@ -20,19 +20,19 @@ export default function OffMarketPage() {
   return (
     <div className='min-h-screen bg-white'>
       <PageHero
-        title={"Off-Market Properties in Las Vegas"}
-        subtitle={"Access exclusive off-market properties that never hit the public market. Private listings available only to Dr. Jan Duffy's VIP clients."}
+        title={"Private Home Opportunities in Las Vegas"}
+        subtitle={"Access exclusive private properties that never hit the public market. Private listings available only to Dr. Jan Duffy's VIP clients."}
       />
-{/* Off-Market Benefits */}
+{/* Private Benefits */}
       <section className='py-20 bg-white'>
         <div className='container mx-auto px-4'>
           <div className='max-w-6xl mx-auto'>
             <div className='text-center mb-16'>
               <h2 className='text-4xl font-bold text-gray-900 mb-4'>
-                Why Off-Market Properties Offer Superior Value
+                Why Private Home Opportunities Offer Superior Value
               </h2>
               <p className='text-xl text-gray-600 max-w-3xl mx-auto'>
-                Off-market properties provide unique advantages including reduced competition, 
+                Private homes provide unique advantages including reduced competition, 
                 better pricing, and access to properties that may never be publicly listed.
               </p>
             </div>
@@ -75,13 +75,13 @@ export default function OffMarketPage() {
         </div>
       </section>
 
-      {/* Featured Off-Market Properties */}
+      {/* Featured Private Home Opportunities */}
       <section className='py-20 bg-gray-50'>
         <div className='container mx-auto px-4'>
           <div className='max-w-6xl mx-auto'>
             <div className='text-center mb-16'>
               <h2 className='text-4xl font-bold text-gray-900 mb-4'>
-                Featured Off-Market Properties
+                Featured Private Home Opportunities
               </h2>
               <p className='text-xl text-gray-600 max-w-3xl mx-auto'>
                 Discover exclusive properties available only to our VIP clients. 
@@ -93,17 +93,17 @@ export default function OffMarketPage() {
         </div>
       </section>
 
-      {/* Off-Market Process */}
+      {/* Private Process */}
       <section className='py-20 bg-white'>
         <div className='container mx-auto px-4'>
           <div className='max-w-6xl mx-auto'>
             <div className='grid lg:grid-cols-2 gap-12 items-center'>
               <div>
                 <h2 className='text-4xl font-bold text-gray-900 mb-6'>
-                  How Off-Market Access Works
+                  How Private Access Works
                 </h2>
                 <p className='text-lg text-gray-600 mb-6'>
-                  Our exclusive off-market program provides qualified clients 
+                  Our exclusive private program provides qualified clients 
                   with access to properties that are not publicly listed, 
                   ensuring privacy, discretion, and competitive advantage.
                 </p>
@@ -128,7 +128,7 @@ export default function OffMarketPage() {
                     <div>
                       <h3 className='text-lg font-semibold text-gray-900 mb-2'>Property Matching</h3>
                       <p className='text-gray-600'>
-                        We match you with off-market properties that meet your specific criteria.
+                        We match you with private properties that meet your specific criteria.
                       </p>
                     </div>
                   </div>
@@ -162,7 +162,7 @@ export default function OffMarketPage() {
               <div className='relative'>
                 <Image
                   src='/images/sections/henderson-home.jpg'
-                  alt='Exclusive off-market property'
+                  alt='Exclusive private home'
                   width={600}
                   height={400}
                   className='rounded-lg shadow-lg'
@@ -178,16 +178,16 @@ export default function OffMarketPage() {
         </div>
       </section>
 
-      {/* Off-Market Types */}
+      {/* Private Types */}
       <section className='py-20 bg-gray-50'>
         <div className='container mx-auto px-4'>
           <div className='max-w-6xl mx-auto'>
             <div className='text-center mb-16'>
               <h2 className='text-4xl font-bold text-gray-900 mb-4'>
-                Types of Off-Market Properties
+                Types of Private Home Opportunities
               </h2>
               <p className='text-xl text-gray-600 max-w-3xl mx-auto'>
-                Our off-market inventory includes various property types 
+                Our private homes for sale includes various home types 
                 and unique opportunities not available through traditional channels.
               </p>
             </div>
@@ -196,7 +196,7 @@ export default function OffMarketPage() {
               <div className='bg-white rounded-lg shadow-lg overflow-hidden'>
                 <Image
                   src='/images/sections/henderson-home.jpg'
-                  alt='Luxury estate off-market'
+                  alt='Luxury estate private'
                   width={400}
                   height={250}
                   className='w-full h-48 object-cover'
@@ -219,7 +219,7 @@ export default function OffMarketPage() {
               <div className='bg-white rounded-lg shadow-lg overflow-hidden'>
                 <Image
                   src='/images/sections/las-vegas-valley.jpg'
-                  alt='Investment properties off-market'
+                  alt='Investment properties private'
                   width={400}
                   height={250}
                   className='w-full h-48 object-cover'
@@ -242,7 +242,7 @@ export default function OffMarketPage() {
               <div className='bg-white rounded-lg shadow-lg overflow-hidden'>
                 <Image
                   src='/images/sections/las-vegas-valley.jpg'
-                  alt='Distressed properties off-market'
+                  alt='Distressed properties private'
                   width={400}
                   height={250}
                   className='w-full h-48 object-cover'
@@ -271,10 +271,10 @@ export default function OffMarketPage() {
         <div className='container mx-auto px-4'>
           <div className='max-w-4xl mx-auto text-center text-white'>
             <h2 className='text-4xl font-bold mb-6'>
-              Join Our Exclusive Off-Market Network
+              Join Our Exclusive Private Network
             </h2>
             <p className='text-xl mb-8 opacity-90'>
-              Gain access to Las Vegas' most exclusive off-market properties 
+              Gain access to Las Vegas' most exclusive private properties 
               available only to Dr. Jan Duffy's VIP clients.
             </p>
             <div className='flex flex-col sm:flex-row gap-4 justify-center'>

@@ -126,7 +126,7 @@ export function RealScoutOfficeWidget({
           </a>
         ) : null}
         <p className={`text-xs text-[#3f3832] ${compact ? '' : 'mt-4'}`}>
-          Listing information from the MLS. Details are believed accurate but not
+          Home details come from public listings. Details are believed accurate but not
           guaranteed. Equal housing opportunity.
         </p>
       </div>

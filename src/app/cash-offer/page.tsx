@@ -32,7 +32,7 @@ export default function CashOfferPage() {
       <div className='min-h-screen bg-white'>
         <PageHero
           title={"Las Vegas home cash offer options"}
-          subtitle={"When speed or certainty matters more than retail top dollar, Dr. Jan Duffy reviews condition and comps, then explains cash paths versus a traditional MLS listing. Call or text 702-500-1955."}
+          subtitle={"When speed or certainty matters more than retail top dollar, Dr. Jan Duffy reviews condition and recent nearby sales, then explains cash paths versus a traditional home listing. Call or text 702-500-1955."}
           backgroundImageUrl='/images/sections/for-sale-sign.jpg'
         />
 

@@ -30,7 +30,7 @@ const trustBadges: TrustBadge[] = [
     title: '$127M+ Luxury Sales',
     description: 'Proven track record in high-end properties and exclusive listings',
     icon: '💰',
-    verification: 'MLS verified statistics'
+    verification: 'verified statistics'
   },
   {
     id: '4',
@@ -49,7 +49,7 @@ const trustBadges: TrustBadge[] = [
   {
     id: '6',
     title: 'Exclusive Access',
-    description: 'Off-market properties and pre-market listings',
+    description: 'Private homes and coming-soon listings',
     icon: '🔑',
     verification: 'Network verified'
   }

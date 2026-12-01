@@ -6,12 +6,12 @@ import { RealScoutOfficeWidget } from '@/components/RealScout/RealScoutOfficeWid
 
 export const metadata: Metadata = {
   alternates: { canonical: '/exclusive/pre-market' },
-  title: 'Pre-Market Listings Las Vegas | Coming Soon Properties | Dr. Jan Duffy',
-  description: 'Access pre-market listings in Las Vegas. Properties coming to market soon, exclusive previews, and first-look opportunities with Dr. Jan Duffy, Real Estate Agent.',
-  keywords: 'pre-market listings Las Vegas, coming soon properties, first-look real estate, exclusive previews',
+  title: 'Coming-Soon Homes Las Vegas | Coming Soon Properties | Dr. Jan Duffy',
+  description: 'Access coming-soon listings in Las Vegas. Properties coming to market soon, exclusive previews, and first-look opportunities with Dr. Jan Duffy, Real Estate Agent.',
+  keywords: 'coming-soon listings Las Vegas, coming soon properties, first-look real estate, exclusive previews',
   openGraph: {
-    title: 'Pre-Market Listings Las Vegas | Coming Soon Properties | Dr. Jan Duffy',
-    description: 'Access pre-market listings in Las Vegas. Properties coming to market soon, exclusive previews, and first-look opportunities with Dr. Jan Duffy, Real Estate Agent.',
+    title: 'Coming-Soon Homes Las Vegas | Coming Soon Properties | Dr. Jan Duffy',
+    description: 'Access coming-soon listings in Las Vegas. Properties coming to market soon, exclusive previews, and first-look opportunities with Dr. Jan Duffy, Real Estate Agent.',
     type: 'website',
   },
 };
@@ -20,19 +20,19 @@ export default function PreMarketPage() {
   return (
     <div className='min-h-screen bg-white'>
       <PageHero
-        title={"Pre-Market Listings in Las Vegas"}
+        title={"Coming-Soon Homes in Las Vegas"}
         subtitle={"Get first access to properties coming to market. Be the first to see and make offers on Las Vegas' most desirable upcoming listings."}
       />
-{/* Pre-Market Benefits */}
+{/* Coming-Soon Benefits */}
       <section className='py-20 bg-white'>
         <div className='container mx-auto px-4'>
           <div className='max-w-6xl mx-auto'>
             <div className='text-center mb-16'>
               <h2 className='text-4xl font-bold text-gray-900 mb-4'>
-                Why Pre-Market Access Gives You the Edge
+                Why Coming-Soon Access Gives You the Edge
               </h2>
               <p className='text-xl text-gray-600 max-w-3xl mx-auto'>
-                Pre-market listings provide significant advantages including first-look opportunities, 
+                Coming-soon homes provide significant advantages including first-look opportunities, 
                 reduced competition, and the ability to secure properties before they hit the public market.
               </p>
             </div>
@@ -75,7 +75,7 @@ export default function PreMarketPage() {
         </div>
       </section>
 
-      {/* Featured Pre-Market Properties */}
+      {/* Featured Coming-Soon Properties */}
       <section className='py-20 bg-gray-50'>
         <div className='container mx-auto px-4'>
           <div className='max-w-6xl mx-auto'>
@@ -93,17 +93,17 @@ export default function PreMarketPage() {
         </div>
       </section>
 
-      {/* Pre-Market Process */}
+      {/* Coming-Soon Process */}
       <section className='py-20 bg-white'>
         <div className='container mx-auto px-4'>
           <div className='max-w-6xl mx-auto'>
             <div className='grid lg:grid-cols-2 gap-12 items-center'>
               <div>
                 <h2 className='text-4xl font-bold text-gray-900 mb-6'>
-                  How Pre-Market Access Works
+                  How Coming-Soon Access Works
                 </h2>
                 <p className='text-lg text-gray-600 mb-6'>
-                  Our pre-market program provides qualified clients with early 
+                  Our coming-soon program provides qualified clients with early 
                   access to upcoming listings, giving you a significant advantage 
                   in Las Vegas' competitive real estate market.
                 </p>
@@ -162,7 +162,7 @@ export default function PreMarketPage() {
               <div className='relative'>
                 <Image
                   src='/images/sections/henderson-home.jpg'
-                  alt='Pre-market property preview'
+                  alt='Coming-soon home preview'
                   width={600}
                   height={400}
                   className='rounded-lg shadow-lg'
@@ -170,7 +170,7 @@ export default function PreMarketPage() {
                 <div className='absolute inset-0 bg-gradient-to-t from-black/50 to-transparent rounded-lg'></div>
                 <div className='absolute bottom-6 left-6 text-white'>
                   <h4 className='text-xl font-semibold mb-2'>Coming Soon</h4>
-                  <p className='text-sm opacity-90'>Exclusive pre-market preview</p>
+                  <p className='text-sm opacity-90'>Exclusive coming-soon preview</p>
                 </div>
               </div>
             </div>
@@ -186,7 +186,7 @@ export default function PreMarketPage() {
               Get First Access to Coming Listings
             </h2>
             <p className='text-xl mb-8 opacity-90'>
-              Join Dr. Jan Duffy's pre-market notification list and 
+              Join Dr. Jan Duffy's coming-soon notification list and 
               be the first to know about Las Vegas' most desirable upcoming properties.
             </p>
             <div className='flex flex-col sm:flex-row gap-4 justify-center'>
@@ -194,7 +194,7 @@ export default function PreMarketPage() {
                 href='#book-market'
                 className='bg-white text-[#8f3d2c] px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-colors'
               >
-                Join Pre-Market List
+                Join Coming-Soon List
               </Link>
               <Link
                 href='/exclusive'

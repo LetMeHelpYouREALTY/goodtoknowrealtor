@@ -56,7 +56,7 @@ export default function LuxuryInvestmentPage() {
                 </div>
                 <h3 className='text-xl font-semibold text-gray-900 mb-3'>Appreciation Potential</h3>
                 <p className='text-gray-600'>
-                  Limited luxury inventory and growing demand drive consistent 
+                  Limited luxury homes for sale and growing demand drive consistent 
                   property value appreciation in prime Las Vegas locations.
                 </p>
               </div>

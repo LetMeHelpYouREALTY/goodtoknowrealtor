@@ -122,7 +122,7 @@ export default function LuxuryPage() {
         {/* Hero Section */}
         <PageHero
           title={"Luxury Real Estate in Las Vegas, Summerlin & Henderson"}
-          subtitle={"Dr. Jan Duffy, Good To Know REALTOR® with Berkshire Hathaway HomeServices Nevada Properties, guides discreet buyers and sellers through premier golf, guard-gated, and Strip-adjacent inventory. Call or text 702-500-1955."}
+          subtitle={"Dr. Jan Duffy, Good To Know REALTOR® with Berkshire Hathaway HomeServices Nevada Properties, guides discreet buyers and sellers through premier golf, guard-gated, and Strip-adjacent homes for sale. Call or text 702-500-1955."}
           gradientFromClassName='from-amber-900'
           gradientToClassName='to-amber-800'
           backgroundImageUrl='/images/sections/luxury-interior.jpg'
@@ -150,7 +150,7 @@ export default function LuxuryPage() {
                 Why Work With Dr. Jan Duffy on Luxury Closings?
               </h2>
               <p className="text-xl text-gray-600 leading-relaxed">
-                High-net-worth transactions demand discretion, accurate comps, and contract precision—services delivered through BHHS Nevada Properties and decades of valley luxury sales.
+                High-net-worth transactions demand discretion, accurate recent sales, and careful contracts—services delivered through BHHS Nevada Properties and decades of valley luxury sales.
               </p>
             </div>
 
@@ -175,7 +175,7 @@ export default function LuxuryPage() {
               </h2>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto">
                 From The Ridges and MacDonald Highlands to Lake Las Vegas and Anthem Country Club—browse area pages, then tour active{' '}
-                <Link href='/listings' className='text-[#8f3d2c] font-semibold hover:text-amber-800'>MLS luxury listings</Link>.
+                <Link href='/listings' className='text-[#8f3d2c] font-semibold hover:text-amber-800'>luxury listings</Link>.
               </p>
             </div>
 
@@ -225,7 +225,7 @@ export default function LuxuryPage() {
                 What Luxury Property Types Are Common in the Valley?
               </h2>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                Custom estates, tower residences, golf villas, and investment-grade rentals each follow different comp sets—match property type to financing and exit strategy early.
+                Custom estates, tower residences, golf villas, and investment-grade rentals each follow different comp sets—match home type to financing and exit strategy early.
               </p>
             </div>
 
@@ -294,7 +294,7 @@ export default function LuxuryPage() {
           <div className="container">
             <div className="text-center mb-16">
               <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-6">
-                Where Can You Browse Live Luxury MLS Inventory?
+                Where Can You Browse Luxury Homes for Sale?
               </h2>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto">
                 Featured widgets pull current brokerage listings—confirm availability and attribution on each record before scheduling a private showing.

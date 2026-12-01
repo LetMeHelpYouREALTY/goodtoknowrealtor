@@ -28,7 +28,7 @@ export default function FirstTimeBuyerChallengesPage() {
 
       <PageHero
         title={"Las Vegas first-time buyer challenges"}
-        subtitle={"Down payment gaps, income math, and inventory pressure—with practical next steps from Dr. Jan Duffy. At current prices, only about 19.8% of homes fit median-income budgets—there are still workable paths."}
+        subtitle={"Down payment gaps, income math, and homes for sale pressure—with practical next steps from Dr. Jan Duffy. At current prices, only about 19.8% of homes fit median-income budgets—there are still workable paths."}
         backgroundImageUrl='/images/sections/home-tour.jpg'
       />
 
@@ -156,7 +156,7 @@ export default function FirstTimeBuyerChallengesPage() {
               <div className="bg-indigo-50 border-l-4 border-indigo-500 p-6 rounded-lg">
                 <div className="flex items-center mb-4">
                   <IconSymbol symbol='🏠' className='text-amber-600 mr-3 h-5 w-5' ariaLabel='Home icon' />
-                  <h3 className="text-xl font-bold text-gray-900">7. Limited Starter Home Inventory</h3>
+                  <h3 className="text-xl font-bold text-gray-900">7. Fewer Starter Homes for Sale</h3>
                 </div>
                 <div className="space-y-3">
                   <p className="text-gray-700">

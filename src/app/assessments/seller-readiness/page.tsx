@@ -7,7 +7,7 @@ import { generatePageMetadata } from '@/lib/seo';
 export const metadata: Metadata = generatePageMetadata({
   title: 'Vegas Home Seller Readiness | Book a Listing Consultation',
   description:
-    'Skip the quiz—book a listing consultation with Dr. Jan Duffy. Subdivision-level comps for Las Vegas, Summerlin, and Henderson sellers. Call/text 702-500-1955.',
+    'Skip the quiz—book a listing consultation with Dr. Jan Duffy. Street-level recent sales for Las Vegas, Summerlin, and Henderson sellers. Call/text 702-500-1955.',
   keywords: [
     'Las Vegas home seller assessment',
     'listing consultation Las Vegas',
@@ -29,7 +29,7 @@ export default function SellerReadinessPage() {
 
       <PageHero
         title="Ready to sell in Las Vegas?"
-        subtitle="Book a listing consultation with Dr. Jan Duffy. Bring your address—she starts with recent comps, not a generic quiz."
+        subtitle="Book a listing consultation with Dr. Jan Duffy. Bring your address—she starts with recent nearby sales, not a generic quiz."
         backgroundImageUrl="/images/sections/for-sale-sign.jpg"
       />
 
@@ -48,7 +48,7 @@ export default function SellerReadinessPage() {
             <div>
               <h3 className="text-lg font-semibold text-[#1c1612]">Market timing</h3>
               <p className="mt-2 text-sm text-[#3f3832]">
-                Current inventory, recent sales on your street, and pricing pressure in your micro-market.
+                Current homes for sale, recent sales on your street, and pricing pressure in your micro-market.
               </p>
             </div>
             <div>
@@ -60,7 +60,7 @@ export default function SellerReadinessPage() {
             <div>
               <h3 className="text-lg font-semibold text-[#1c1612]">Net proceeds</h3>
               <p className="mt-2 text-sm text-[#3f3832]">
-                Closing costs, equity math, and whether a cash path or MLS listing fits your timeline.
+                Closing costs, equity math, and whether a cash path or home listing fits your timeline.
               </p>
             </div>
           </div>

@@ -26,7 +26,7 @@ const FAQ_ITEMS: { question: string; answer: string }[] = [
   {
     question: 'Can you help with investment properties?',
     answer:
-      'Yes. We work with investors on single-family, multifamily, and luxury investment properties across Las Vegas and Henderson, including ROI analysis and off-market opportunities.',
+      'Yes. We work with investors on single-family, multifamily, and luxury investment properties across Las Vegas and Henderson, including ROI analysis and private opportunities.',
   },
   {
     question: 'What are your fees?',

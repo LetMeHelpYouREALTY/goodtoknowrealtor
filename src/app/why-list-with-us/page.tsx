@@ -69,7 +69,7 @@ export default function WhyListWithUsPage() {
       details: [
         'Professional photography',
         'Virtual tours and staging',
-        'MLS and online marketing',
+        'and online marketing',
         'Social media promotion'
       ],
     },
@@ -251,7 +251,7 @@ export default function WhyListWithUsPage() {
                   How Does Local Market Knowledge Affect Your List Price?
                 </h2>
                 <p className="text-lg text-gray-600 mb-6">
-                  Micro-market trends in Summerlin, Green Valley, and master-planned Henderson communities change weekly—Dr. Jan Duffy reads MLS absorption before recommending go-live timing.
+                  Micro-market trends in Summerlin, Green Valley, and master-planned Henderson communities change weekly—Dr. Jan Duffy reads absorption before recommending go-live timing.
                 </p>
                 <ul className="space-y-4 mb-8">
                   <li className="flex items-center">

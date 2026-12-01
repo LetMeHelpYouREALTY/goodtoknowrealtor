@@ -39,7 +39,7 @@ const personas: PersonaCard[] = [
     persona: 'buyers',
     headline: 'Stop Losing Homes to Higher Offers',
     painPoint: 'I searched 3 homes but lost every offer to higher bids. I kept getting outbid, paying above asking, or watching my dream home go to cash buyers. I was stuck in bidding wars with no advantage.',
-    approach: 'Dr. Jan leverages her agent network to give you access to off-market properties that never hit public listings. She uses insider market knowledge to craft winning offers without overpaying. Her negotiation strategy helps clients secure homes at asking price—not above it.',
+    approach: 'Dr. Jan leverages her agent network to give you access to private properties that never hit public listings. She uses insider market knowledge to craft winning offers without overpaying. Her negotiation strategy helps clients secure homes at asking price—not above it.',
     result: {
       headline: 'First offer accepted, $850K home in Summerlin, 18 days to closing—UNDER asking price.',
       details: '$850K Purchase | 18 Days to Close'
@@ -47,17 +47,17 @@ const personas: PersonaCard[] = [
     client: {
       name: 'Sarah & Mike Johnson',
       location: 'Summerlin',
-      quote: 'Lost 3 homes to higher offers. Dr. Jan found us an off-market property—first offer accepted, UNDER asking price.',
+      quote: 'Lost 3 homes to higher offers. Dr. Jan found us an private home—first offer accepted, UNDER asking price.',
       image: '/images/sections/las-vegas-valley.jpg',
       rating: 5
     },
     stats: [
-      { partiallyHighlighted: '40%', full: 'of buyer clients secure off-market properties' },
+      { partiallyHighlighted: '40%', full: 'of buyer clients secure private properties' },
       { partiallyHighlighted: '$25K-$50K', full: 'average savings vs. competitive bidding' },
       { partiallyHighlighted: '22 days', full: 'average time to close (vs. industry 35-45 days)' }
     ],
     cta: {
-      text: 'See Off-Market Properties',
+      text: 'See Private Home Opportunities',
       link: '/exclusive'
     },
     icon: '🏠'
@@ -70,7 +70,7 @@ const personas: PersonaCard[] = [
     approach: "Dr. Jan's data-driven pricing strategy analyzes 200+ comparable properties, not just automated estimates. She uses professional staging and targeted marketing to attract 8+ qualified offers. Her approach maximizes your sale price while minimizing time on market.",
     result: {
       headline: 'Sold for $125K over asking in just 6 days. Eight competing offers. Closed in 14 days total.',
-      details: '$125K Over Asking | 6 Days on Market'
+      details: '$125K Over Asking | 6 How Long Homes Take to Sell'
     },
     client: {
       name: 'Robert & Diane Chen',

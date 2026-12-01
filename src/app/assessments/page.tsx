@@ -33,7 +33,7 @@ const assessments = [
   {
     title: 'Seller Readiness Assessment',
     description:
-      'See how prepared you are to list your Las Vegas home. Review pricing, staging, and marketing readiness before you go on the MLS.',
+      'See how prepared you are to list your Las Vegas home. Review pricing, staging, and marketing readiness before you go on public listings.',
     href: '/assessments/seller-readiness',
     badge: 'Sellers',
     duration: '3 min',
@@ -77,7 +77,7 @@ export default function AssessmentsPage() {
 
         <PageHero
           title="Free Las Vegas Buyer & Seller Readiness Assessments"
-          subtitle="Dr. Jan Duffy, Good To Know REALTOR® with Berkshire Hathaway HomeServices Nevada Properties, offers quick quizzes that score your readiness and point you to the right guide—buying, selling, or browsing MLS listings. Questions? 702-500-1955."
+          subtitle="Dr. Jan Duffy, Good To Know REALTOR® with Berkshire Hathaway HomeServices Nevada Properties, offers quick quizzes that score your readiness and point you to the right guide—buying, selling, or browsing homes for sale. Questions? 702-500-1955."
           gradientFromClassName="from-emerald-900"
           gradientToClassName="to-green-800"
         />
@@ -99,7 +99,7 @@ export default function AssessmentsPage() {
               </Link>
               , and{' '}
               <Link href="/listings" className="text-blue-600 font-semibold hover:text-blue-700">
-                MLS listings
+                homes for sale
               </Link>{' '}
               across Summerlin, Henderson, Green Valley, and 120+ expert neighborhoods.
             </p>

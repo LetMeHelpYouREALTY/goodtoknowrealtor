@@ -332,7 +332,7 @@ export default function TeamPage() {
                   </li>
                   <li className="flex items-center">
                     <IconSymbol symbol='🎯' className='text-blue-500 mr-3 h-5 w-5' ariaLabel='Results icon' />
-                    <span className="text-gray-700">Dedicated specialists for different property types</span>
+                    <span className="text-gray-700">Dedicated specialists for different home types</span>
                   </li>
                   <li className="flex items-center">
                     <IconSymbol symbol='⚡' className='text-blue-500 mr-3 h-5 w-5' ariaLabel='Fast response icon' />

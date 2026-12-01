@@ -35,7 +35,7 @@ export default function HomeValuePage() {
         {/* Hero Section */}
         <PageHero
           title={"Las Vegas Home Value & Equity Estimate"}
-          subtitle={"Dr. Jan Duffy, Good To Know REALTOR® with Berkshire Hathaway HomeServices Nevada Properties, pairs automated estimates with local MLS context for Summerlin, Henderson, and greater Las Vegas. Call or text 702-500-1955."}
+          subtitle={"Dr. Jan Duffy, Good To Know REALTOR® with Berkshire Hathaway HomeServices Nevada Properties, pairs automated estimates with local context for Summerlin, Henderson, and greater Las Vegas. Call or text 702-500-1955."}
         >
           <div className='flex flex-col sm:flex-row gap-4 justify-center'>
             <div className='bg-white/20 backdrop-blur-sm rounded-lg px-6 py-3'>
@@ -82,7 +82,7 @@ export default function HomeValuePage() {
                   How Can You Track Equity Between Valuations?
                 </h2>
                 <p className='text-gray-600 mb-6 text-center max-w-2xl mx-auto'>
-                  Homebot reports supplement—not replace—MLS pricing insight when you are planning a move or refinance in Nevada.
+                  Homebot reports supplement—not replace—pricing insight when you are planning a move or refinance in Nevada.
                 </p>
                 <div className='max-w-md mx-auto'>
                   <HomebotHomeowner />
@@ -101,7 +101,7 @@ export default function HomeValuePage() {
                   Why Pair Online Estimates with a Local REALTOR®?
                 </h2>
                 <p className='text-xl text-gray-600'>
-                  Algorithms miss pocket upgrades and micro-market shifts—Dr. Jan Duffy validates numbers against active Las Vegas MLS comps.
+                  Online estimates miss upgrades and street-level changes—Dr. Jan Duffy validates numbers against active Las Vegas recent nearby sales.
                 </p>
               </div>
               
