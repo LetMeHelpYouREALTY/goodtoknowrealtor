@@ -31,8 +31,8 @@ export default function BuyerGuidePage() {
 
       {/* Hero Section */}
       <PageHero
-        title='Las Vegas Home Buyer Guide'
-        subtitle='Dr. Jan Duffy, Good To Know REALTOR® with Berkshire Hathaway HomeServices Nevada Properties, explains each buying milestone for luxury and first-time purchasers across Las Vegas, Summerlin, and Henderson.'
+        title={"Las Vegas Home Buyer Guide"}
+        subtitle={"Dr. Jan Duffy, Good To Know REALTOR® with Berkshire Hathaway HomeServices Nevada Properties, explains each buying milestone for luxury and first-time purchasers across Las Vegas, Summerlin, and Henderson."}
         gradientFromClassName='from-blue-900'
         gradientToClassName='to-blue-800'
       />
@@ -66,14 +66,14 @@ export default function BuyerGuidePage() {
 
                 {/* Step 2 */}
                 <div className="border-l-4 border-blue-600 pl-6">
-                  <h2 className="text-2xl font-bold text-gray-900 mb-4">How Do You Choose a Las Vegas Buyer&apos;s Agent?</h2>
+                  <h2 className="text-2xl font-bold text-gray-900 mb-4">How Do You Choose a Las Vegas Buyer's Agent?</h2>
                   <p className="text-gray-600 mb-4">
                     Select a licensed Nevada REALTOR® with valley MLS access, clear communication, and neighborhood expertise—Dr. Jan Duffy serves buyers at every price point.
                   </p>
                   <ul className="list-disc list-inside text-gray-600 space-y-2">
                     <li>Look for agents with local market expertise</li>
                     <li>Check reviews and testimonials from past clients</li>
-                    <li>Ensure they&apos;re licensed and experienced</li>
+                    <li>Ensure they're licensed and experienced</li>
                     <li>Choose someone who communicates well and understands your needs</li>
                   </ul>
                 </div>
@@ -88,7 +88,7 @@ export default function BuyerGuidePage() {
                     <li>Make a list of must-have features vs. nice-to-have features</li>
                     <li>Consider location, schools, commute times, and neighborhood amenities</li>
                     <li>Take notes and photos during home tours</li>
-                    <li>Don&apos;t rush the decision - this is a major investment</li>
+                    <li>Don't rush the decision - this is a major investment</li>
                   </ul>
                 </div>
 
@@ -100,7 +100,7 @@ export default function BuyerGuidePage() {
                   </p>
                   <ul className="list-disc list-inside text-gray-600 space-y-2">
                     <li>Research comparable sales in the area</li>
-                    <li>Consider market conditions (buyer&apos;s vs. seller&apos;s market)</li>
+                    <li>Consider market conditions (buyer's vs. seller's market)</li>
                     <li>Include contingencies for inspection and financing</li>
                     <li>Be prepared for negotiations</li>
                   </ul>
@@ -143,7 +143,7 @@ export default function BuyerGuidePage() {
                   <ul className="list-disc list-inside text-gray-600 space-y-2">
                     <li>Review all closing documents before signing</li>
                     <li>Bring a valid ID and any required documentation</li>
-                    <li>Bring a cashier&apos;s check for closing costs</li>
+                    <li>Bring a cashier's check for closing costs</li>
                     <li>Do a final walkthrough of the property</li>
                   </ul>
                 </div>

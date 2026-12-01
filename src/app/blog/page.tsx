@@ -8,7 +8,7 @@ import { fetchMarketInsights } from '@/lib/rss-fetcher';
 import { PAGE_SEO, generatePageMetadata, generateBreadcrumbSchema } from '@/lib/seo';
 import { getFeaturedCategories, getCategoryColorClass } from '@/lib/blog-categories';
 import { AssessmentCTA } from '@/components/blog/AssessmentCTA';
-import { RealScoutOfficeWidget } from '@/components/RealScout/RealScoutOfficeWidget';
+import { PageHero } from '@/components/ui/PageHero';
 
 import { SEO_CONFIG } from '@/lib/seo';
 
@@ -51,51 +51,11 @@ export default async function BlogPage() {
         }}
       />
     <div className='min-h-screen bg-gray-50'>
-      {/* Hero Section - Dr. Jan Duffy Branding */}
-      <div className='bg-gradient-to-r from-blue-600 via-indigo-600 to-blue-700 text-white py-12 lg:py-16 relative overflow-hidden'>
-        <div className='absolute inset-0 bg-black/10'></div>
-        <div className='container relative'>
-          <div className='text-center max-w-4xl mx-auto'>
-            <div className='mb-4'>
-              <span className='inline-block bg-white/20 backdrop-blur-sm px-3 py-1 rounded-md text-xs font-semibold uppercase tracking-wide'>
-                Dr. Jan Duffy Real Estate
-              </span>
-            </div>
-            <h1 className='text-3xl lg:text-5xl font-bold mb-4 text-white drop-shadow-lg'>
-              Las Vegas Real Estate
-              <span className='block text-blue-100'>Insights & Updates</span>
-            </h1>
-            <p className='text-lg lg:text-xl text-blue-100 leading-relaxed max-w-3xl mx-auto'>
-              Stay ahead of the market with expert insights, neighborhood
-              guides, and valuable tips for buying and selling real estate in
-              Las Vegas
-            </p>
-            <div className='mt-6 flex flex-col sm:flex-row gap-3 justify-center items-center'>
-              <Link
-                href='tel:702-500-1955'
-                className='bg-white text-blue-800 px-6 py-2 rounded-lg font-semibold text-base hover:bg-blue-50 transition-colors duration-200 shadow-lg'
-              >
-                <Image
-                  src='https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=20&h=20&q=80'
-                  alt='Phone'
-                  width={20}
-                  height={20}
-                  className='inline-block w-5 h-5 mr-2'
-                />{' '}
-                (702) 500-1955
-              </Link>
-              <Link
-                href='/contact'
-                className='border-2 border-white text-white px-6 py-2 rounded-lg font-semibold text-base hover:bg-white hover:text-blue-800 transition-colors duration-200'
-              >
-                Book Consultation
-              </Link>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <RealScoutOfficeWidget compact />
+      <PageHero
+        title={"Las Vegas real estate insights & updates"}
+        subtitle={"Neighborhood guides, market notes, and practical tips for buying and selling with Dr. Jan Duffy."}
+        backgroundImageUrl='/images/sections/market-desk.jpg'
+      />
 
       {/* Category Navigation */}
       <section className='py-12 bg-white border-b border-gray-200'>
@@ -126,8 +86,6 @@ export default async function BlogPage() {
           </div>
         </div>
       </section>
-      <RealScoutOfficeWidget compact />
-
 
       {/* Blog Content */}
       <div className='container py-8 lg:py-12'>
@@ -143,7 +101,7 @@ export default async function BlogPage() {
           <div>
             <div className='text-center mb-12'>
               <h2 className='text-3xl lg:text-4xl font-bold text-gray-900 mb-4'>
-                Dr. Jan Duffy&apos;s Good To Know Real Estate Blog
+                Dr. Jan Duffy's Good To Know Real Estate Blog
               </h2>
               <p className='text-xl text-gray-600 max-w-3xl mx-auto'>
                 Expert insights, neighborhood guides, and valuable tips for Las Vegas real estate from your Premier Good To Know REALTOR®
@@ -173,7 +131,7 @@ export default async function BlogPage() {
                 Stay Tuned for Updates!
               </h2>
               <p className='text-gray-600 text-base mb-6'>
-                We&apos;re working on bringing you the latest real estate insights
+                We're working on bringing you the latest real estate insights
                 from across Las Vegas.
               </p>
               <div className='bg-blue-50 border border-blue-200 rounded-lg p-4'>
@@ -226,7 +184,7 @@ export default async function BlogPage() {
                 className='bg-white text-blue-800 px-6 py-3 rounded-lg font-semibold text-base hover:bg-blue-50 transition-colors duration-200 shadow-lg'
               >
                 <Image
-                  src='https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=20&h=20&q=80'
+                  src='/images/dr-jan-duffy-headshot.png'
                   alt='Phone'
                   width={20}
                   height={20}

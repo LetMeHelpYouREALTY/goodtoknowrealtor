@@ -41,11 +41,11 @@ export default function AboutPage() {
           __html: JSON.stringify(profilePage),
         }}
       />
-      <div className='min-h-screen bg-gradient-to-br from-amber-50 to-yellow-50'>
+      <div className='min-h-screen bg-[#f4efe6]'>
       {/* Hero Section */}
       <PageHero
-        title='About Dr. Jan Duffy — Las Vegas luxury REALTOR®'
-        subtitle='Good To Know REALTOR® with Berkshire Hathaway HomeServices Nevada Properties. Twenty years, $127M+ in sales, and neighborhood-level strategy across Summerlin, Henderson, and Las Vegas.'
+        title={"About Dr. Jan Duffy — Las Vegas luxury REALTOR®"}
+        subtitle={"Good To Know REALTOR® with Berkshire Hathaway HomeServices Nevada Properties. Twenty years, $127M+ in sales, and neighborhood-level strategy across Summerlin, Henderson, and Las Vegas."}
       />
 
       {/* About Section */}
@@ -65,16 +65,16 @@ export default function AboutPage() {
               <p className='text-lg leading-relaxed mb-6'>
                 With over 15 years of experience in the Las Vegas real estate
                 market, Dr. Jan Duffy has built a reputation as one of the
-                area&apos;s most trusted and successful real estate professionals.
+                area's most trusted and successful real estate professionals.
                 Her deep understanding of local market trends, neighborhood
                 dynamics, and investment opportunities has helped hundreds of
                 clients achieve their property goals.
               </p>
 
               <p className='text-lg leading-relaxed mb-6'>
-                Dr. Duffy&apos;s approach combines market expertise with personalized
+                Dr. Duffy's approach combines market expertise with personalized
                 service, ensuring each client receives the attention and
-                guidance they deserve. Whether you&apos;re a first-time homebuyer,
+                guidance they deserve. Whether you're a first-time homebuyer,
                 seasoned investor, or looking to sell your current property, she
                 provides the strategic insight and professional support needed
                 to make informed decisions.
@@ -106,8 +106,8 @@ export default function AboutPage() {
 
           <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8'>
             <div className='card p-8'>
-              <div className='w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mb-6'>
-                <IconSymbol symbol='🎓' className='h-8 w-8 text-amber-600' ariaLabel='Education icon' />
+              <div className='w-16 h-16 bg-[#f4efe6] rounded-full flex items-center justify-center mb-6'>
+                <IconSymbol symbol='🎓' className='h-8 w-8 text-[#8f3d2c]' ariaLabel='Education icon' />
               </div>
               <h3 className='text-2xl font-bold text-gray-900 mb-4'>
                 Education & Certifications
@@ -115,15 +115,15 @@ export default function AboutPage() {
               <ul className='space-y-2 text-gray-600'>
                 <li>• Licensed Nevada Real Estate Broker</li>
                 <li>• Certified Residential Specialist (CRS)</li>
-                <li>• Accredited Buyer&apos;s Representative (ABR)</li>
+                <li>• Accredited Buyer's Representative (ABR)</li>
                 <li>• Graduate, Realtor Institute (GRI)</li>
                 <li>• Continuing education in market trends</li>
               </ul>
             </div>
 
             <div className='card p-8'>
-              <div className='w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mb-6'>
-                <IconSymbol symbol='🏆' className='h-8 w-8 text-amber-600' ariaLabel='Awards icon' />
+              <div className='w-16 h-16 bg-[#f4efe6] rounded-full flex items-center justify-center mb-6'>
+                <IconSymbol symbol='🏆' className='h-8 w-8 text-[#8f3d2c]' ariaLabel='Awards icon' />
               </div>
               <h3 className='text-2xl font-bold text-gray-900 mb-4'>
                 Recognition & Awards
@@ -138,8 +138,8 @@ export default function AboutPage() {
             </div>
 
             <div className='card p-8'>
-              <div className='w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mb-6'>
-                <IconSymbol symbol='🎯' className='h-8 w-8 text-amber-600' ariaLabel='Specializations icon' />
+              <div className='w-16 h-16 bg-[#f4efe6] rounded-full flex items-center justify-center mb-6'>
+                <IconSymbol symbol='🎯' className='h-8 w-8 text-[#8f3d2c]' ariaLabel='Specializations icon' />
               </div>
               <h3 className='text-2xl font-bold text-gray-900 mb-4'>
                 Specializations
@@ -200,7 +200,7 @@ export default function AboutPage() {
                   </h3>
                   <p className='text-gray-600 leading-relaxed'>
                     Clear, honest communication is the foundation of every
-                    successful real estate transaction. You&apos;ll always know what
+                    successful real estate transaction. You'll always know what
                     to expect and be informed every step of the way.
                   </p>
                 </div>
@@ -211,14 +211,14 @@ export default function AboutPage() {
                   </h3>
                   <p className='text-gray-600 leading-relaxed'>
                     My goal is to exceed your expectations and deliver
-                    exceptional results. Whether buying or selling, I&apos;m
+                    exceptional results. Whether buying or selling, I'm
                     committed to achieving the best possible outcome for you.
                   </p>
                 </div>
               </div>
             </div>
 
-            <div className='relative flex flex-col items-center justify-center rounded-2xl border border-[#c9a962]/20 bg-gradient-to-br from-amber-50 to-white p-10 shadow-2xl'>
+            <div className='relative flex flex-col items-center justify-center rounded-2xl border border-[#c9a962]/20 bg-[#f4efe6] p-10 shadow-2xl'>
               <AgentPortrait size='xl' showCaption priority={false} />
             </div>
           </div>
@@ -239,7 +239,7 @@ export default function AboutPage() {
 
           <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8'>
             <div className='text-center'>
-              <div className='w-20 h-20 bg-amber-600 text-white rounded-full flex items-center justify-center mx-auto mb-6'>
+              <div className='w-20 h-20 bg-[#1c1612] text-white rounded-full flex items-center justify-center mx-auto mb-6'>
                 <IconSymbol symbol='🏠' className='h-10 w-10 text-white' ariaLabel='Habitat for Humanity' />
               </div>
               <h3 className='text-xl font-bold text-gray-900 mb-4'>
@@ -252,7 +252,7 @@ export default function AboutPage() {
             </div>
 
             <div className='text-center'>
-              <div className='w-20 h-20 bg-amber-600 text-white rounded-full flex items-center justify-center mx-auto mb-6'>
+              <div className='w-20 h-20 bg-[#1c1612] text-white rounded-full flex items-center justify-center mx-auto mb-6'>
                 <IconSymbol symbol='🎓' className='h-10 w-10 text-white' ariaLabel='Education Foundation' />
               </div>
               <h3 className='text-xl font-bold text-gray-900 mb-4'>
@@ -264,7 +264,7 @@ export default function AboutPage() {
             </div>
 
             <div className='text-center'>
-              <div className='w-20 h-20 bg-amber-600 text-white rounded-full flex items-center justify-center mx-auto mb-6'>
+              <div className='w-20 h-20 bg-[#1c1612] text-white rounded-full flex items-center justify-center mx-auto mb-6'>
                 <IconSymbol symbol='🌱' className='h-10 w-10 text-white' ariaLabel='Environmental initiatives' />
               </div>
               <h3 className='text-xl font-bold text-gray-900 mb-4'>
@@ -276,7 +276,7 @@ export default function AboutPage() {
             </div>
 
             <div className='text-center'>
-              <div className='w-20 h-20 bg-amber-600 text-white rounded-full flex items-center justify-center mx-auto mb-6'>
+              <div className='w-20 h-20 bg-[#1c1612] text-white rounded-full flex items-center justify-center mx-auto mb-6'>
                 <IconSymbol symbol='🤝' className='h-10 w-10 text-white' ariaLabel='Local business network' />
               </div>
               <h3 className='text-xl font-bold text-gray-900 mb-4'>
@@ -291,7 +291,7 @@ export default function AboutPage() {
       </section>
 
       {/* Call to Action */}
-      <section className='py-20 bg-gradient-to-r from-amber-600 to-yellow-600 text-white'>
+      <section className='py-20 bg-[#1c1612] text-[#f4efe6]'>
         <div className='container text-center'>
           <h2 className='text-3xl lg:text-4xl font-bold mb-6'>
             Ready to plan your next Las Vegas move?
@@ -305,7 +305,7 @@ export default function AboutPage() {
               className='bg-white text-amber-800 px-8 py-4 rounded-lg font-bold text-lg hover:bg-amber-50 transition-colors duration-200 shadow-lg'
             >
               <Image
-                src='https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=24&h=24&q=80'
+                src='/images/dr-jan-duffy-headshot.png'
                 alt='Phone'
                 width={24}
                 height={24}

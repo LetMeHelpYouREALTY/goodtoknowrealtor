@@ -37,7 +37,7 @@ export default function HendersonPage() {
     <div className="min-h-screen">
       {/* Hero Section */}
       <PageHero
-        title='Henderson Real Estate'
+        title={"Henderson Real Estate"}
         subtitle="Henderson spans master-planned villages, lakefront enclaves, and executive housing south of the Strip—Dr. Jan Duffy aligns MLS search with your commute and amenity priorities. 702-500-1955."
         gradientFromClassName='from-blue-900'
         gradientToClassName='to-blue-800'
@@ -109,7 +109,7 @@ export default function HendersonPage() {
             </div>
             <div className="relative">
               <Image
-                src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400&q=80"
+                src="/images/sections/henderson-home.jpg"
                 alt="Henderson family homes"
                 width={600}
                 height={400}

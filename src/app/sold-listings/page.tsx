@@ -4,7 +4,7 @@ import Image from 'next/image';
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs';
 import { generatePageMetadata, generateBreadcrumbSchema } from '@/lib/seo';
 import { IconSymbol } from '@/components/ui/IconSymbol';
-import { RealScoutOfficeWidget } from '@/components/RealScout/RealScoutOfficeWidget';
+import { PageHero } from '@/components/ui/PageHero';
 
 export const metadata: Metadata = generatePageMetadata({
   title: 'Recent Las Vegas Home Sales | Dr. Jan Duffy Sold Listings',
@@ -32,7 +32,7 @@ export default function SoldListingsPage() {
       bathrooms: 3,
       sqft: '3,200',
       yearBuilt: 2018,
-      image: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400&q=80',
+      image: '/images/sections/henderson-home.jpg',
       neighborhood: 'Summerlin',
       propertyType: 'Single Family',
       clientTestimonial: 'Dr. Duffy\'s marketing strategy attracted multiple offers. We sold for $25K above asking in just 8 days!',
@@ -49,7 +49,7 @@ export default function SoldListingsPage() {
       bathrooms: 2,
       sqft: '2,100',
       yearBuilt: 2015,
-      image: 'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400&q=80',
+      image: '/images/sections/henderson-home.jpg',
       neighborhood: 'Henderson',
       propertyType: 'Single Family',
       clientTestimonial: 'Professional staging and photography made our home stand out. Dr. Duffy\'s expertise was invaluable.',
@@ -66,7 +66,7 @@ export default function SoldListingsPage() {
       bathrooms: 2,
       sqft: '1,800',
       yearBuilt: 2012,
-      image: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400&q=80',
+      image: '/images/sections/luxury-interior.jpg',
       neighborhood: 'North Las Vegas',
       propertyType: 'Single Family',
       clientTestimonial: 'Dr. Duffy\'s market knowledge and pricing strategy exceeded our expectations. Highly recommend!',
@@ -83,7 +83,7 @@ export default function SoldListingsPage() {
       bathrooms: 4,
       sqft: '4,500',
       yearBuilt: 2020,
-      image: 'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400&q=80',
+      image: '/images/sections/las-vegas-valley.jpg',
       neighborhood: 'The Ridges',
       propertyType: 'Luxury Estate',
       clientTestimonial: 'Found our dream luxury home in The Ridges. Dr. Duffy\'s connections gave us access to off-market properties.',
@@ -100,7 +100,7 @@ export default function SoldListingsPage() {
       bathrooms: 3,
       sqft: '2,400',
       yearBuilt: 2016,
-      image: 'https://images.unsplash.com/photo-1600607687644-c7171b42498b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400&q=80',
+      image: '/images/sections/luxury-interior.jpg',
       neighborhood: 'Green Valley',
       propertyType: 'Single Family',
       clientTestimonial: 'Dr. Duffy\'s negotiation skills got us $25K above asking. The entire process was smooth and professional.',
@@ -117,7 +117,7 @@ export default function SoldListingsPage() {
       bathrooms: 3,
       sqft: '3,800',
       yearBuilt: 2019,
-      image: 'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400&q=80',
+      image: '/images/sections/las-vegas-valley.jpg',
       neighborhood: 'Lake Las Vegas',
       propertyType: 'Waterfront Estate',
       clientTestimonial: 'Waterfront luxury with resort-style living. Dr. Duffy\'s expertise in luxury properties is unmatched.',
@@ -167,35 +167,18 @@ export default function SoldListingsPage() {
           </div>
         </div>
 
-        {/* Hero Section */}
-        <section className="relative bg-gradient-to-br from-blue-900 to-indigo-800 text-white py-20">
-          <div className="absolute inset-0 bg-black/20"></div>
-          <div className="container relative">
-            <div className="max-w-4xl mx-auto text-center">
-              <h1 className="text-4xl lg:text-6xl font-bold mb-6">
-                Recent Las Vegas Home Sales by Dr. Jan Duffy
-              </h1>
-              <p className="text-xl lg:text-2xl text-blue-100 leading-relaxed mb-8">
-                These sample closings across Summerlin, Henderson, The Ridges, and Green Valley show how pricing, marketing, and negotiation performed for recent sellers. Ask Dr. Jan Duffy how similar strategies apply to your home—702-500-1955.
-              </p>
-              <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <Link
-                  href="/contact"
-                  className="bg-white text-blue-800 px-8 py-4 rounded-lg font-semibold text-lg hover:bg-blue-50 transition-colors"
-                >
-                  Get Your Home Valued
-                </Link>
-                <Link
-                  href="tel:702-500-1955"
-                  className="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white hover:text-blue-800 transition-colors"
-                >
-                  Call (702) 500-1955
-                </Link>
-              </div>
-            </div>
-          </div>
-        </section>
-      <RealScoutOfficeWidget compact />
+        <PageHero
+          title={"Recent Las Vegas home sales"}
+          subtitle={"Sample closings across Summerlin, Henderson, The Ridges, and Green Valley. Ask how similar pricing and marketing apply to your home—702-500-1955."}
+          backgroundImageUrl='/images/sections/for-sale-sign.jpg'
+        >
+          <Link href='/contact' className='inline-flex bg-[#8f3d2c] px-5 py-3 text-sm font-semibold text-white hover:bg-[#6e2e22]'>
+            Get your home valued
+          </Link>
+          <a href='tel:702-500-1955' className='text-sm font-semibold underline decoration-[#8f3d2c] underline-offset-4'>
+            Call (702) 500-1955
+          </a>
+        </PageHero>
 
 
         {/* Sales Stats */}

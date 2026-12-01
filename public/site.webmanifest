@@ -1,11 +1,11 @@
 {
   "name": "Dr. Jan Duffy — Good To Know REALTOR®",
   "short_name": "Good To Know REALTOR®",
-  "description": "Las Vegas and Henderson luxury real estate with Dr. Jan Duffy, Berkshire Hathaway HomeServices Nevada Properties.",
+  "description": "Las Vegas and Henderson real estate with Dr. Jan Duffy, Berkshire Hathaway HomeServices Nevada Properties.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#0f1419",
-  "theme_color": "#0f1419",
+  "background_color": "#f4efe6",
+  "theme_color": "#8f3d2c",
   "lang": "en-US",
   "icons": [
     {

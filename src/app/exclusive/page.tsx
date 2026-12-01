@@ -1,6 +1,7 @@
 import { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
+import { PageHero } from '@/components/ui/PageHero';
 import { RealScoutSearch } from '@/components/PropertySearch/RealScoutSearch';
 import { HomeValueWidget } from '@/components/Home/HomeValueWidget';
 import { RealScoutOfficeWidget } from '@/components/RealScout/RealScoutOfficeWidget';
@@ -23,37 +24,11 @@ export const metadata: Metadata = {
 export default function ExclusivePage() {
   return (
     <div className='min-h-screen bg-white'>
-      {/* Hero Section */}
-      <section className='bg-gradient-to-br from-gray-900 to-gray-800 text-white py-20'>
-        <div className='container mx-auto px-4'>
-          <div className='max-w-4xl mx-auto text-center'>
-            <h1 className='text-5xl font-bold mb-6'>
-              Off-Market & Pre-Market Homes in Las Vegas, Summerlin & Henderson
-            </h1>
-            <p className='text-xl text-gray-300 mb-8'>
-              Dr. Jan Duffy introduces qualified buyers to pocket listings and homes about to hit the MLS—often before public photos appear—so you can preview luxury properties with less competition. Call or text 702-500-1955 to join the buyer network.
-            </p>
-            <div className='flex flex-col sm:flex-row gap-4 justify-center'>
-              <Link
-                href='/contact'
-                className='bg-amber-600 text-white px-8 py-4 rounded-lg font-semibold hover:bg-amber-700 transition-colors'
-              >
-                Request Exclusive Access
-              </Link>
-              <Link
-                href='/about'
-                className='border border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-gray-900 transition-colors'
-              >
-                Learn About Our Process
-              </Link>
-            </div>
-          </div>
-        </div>
-      </section>
-      <RealScoutOfficeWidget compact />
-
-
-      {/* Exclusive Services Section */}
+      <PageHero
+        title={"Off-Market & Pre-Market Homes in Las Vegas, Summerlin & Henderson"}
+        subtitle={"Dr. Jan Duffy introduces qualified buyers to pocket listings and homes about to hit the MLS—often before public photos appear—so you can preview luxury properties with less competition. Call or text 702-500-1955 to join the buyer network."}
+      />
+{/* Exclusive Services Section */}
       <section className='py-20 bg-white'>
         <div className='container mx-auto px-4'>
           <div className='max-w-6xl mx-auto'>
@@ -68,11 +43,8 @@ export default function ExclusivePage() {
 
             <div className='grid md:grid-cols-3 gap-8 mb-16'>
               <div className='text-center p-6 bg-gray-50 rounded-lg'>
-                <div className='w-16 h-16 bg-amber-600 rounded-full flex items-center justify-center mx-auto mb-4'>
-                  <svg className='w-8 h-8 text-white' fill='none' stroke='currentColor' viewBox='0 0 24 24'>
-                    <path strokeLinecap='round' strokeLinejoin='round' strokeWidth={2} d='M15 12a3 3 0 11-6 0 3 3 0 016 0z' />
-                    <path strokeLinecap='round' strokeLinejoin='round' strokeWidth={2} d='M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z' />
-                  </svg>
+                <div className='mx-auto mb-4 flex h-16 w-16 items-center justify-center'>
+                  <Image src='/images/dr-jan-duffy-brand-seal.png' alt='Dr. Jan Duffy Good To Know REALTOR brand seal' width={64} height={64} className='h-16 w-16 rounded-full object-cover' />
                 </div>
                 <h3 className='text-xl font-semibold text-gray-900 mb-3'>Off-Market Properties</h3>
                 <p className='text-gray-600'>
@@ -82,10 +54,8 @@ export default function ExclusivePage() {
               </div>
 
               <div className='text-center p-6 bg-gray-50 rounded-lg'>
-                <div className='w-16 h-16 bg-amber-600 rounded-full flex items-center justify-center mx-auto mb-4'>
-                  <svg className='w-8 h-8 text-white' fill='none' stroke='currentColor' viewBox='0 0 24 24'>
-                    <path strokeLinecap='round' strokeLinejoin='round' strokeWidth={2} d='M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z' />
-                  </svg>
+                <div className='mx-auto mb-4 flex h-16 w-16 items-center justify-center'>
+                  <Image src='/images/dr-jan-duffy-brand-seal.png' alt='Dr. Jan Duffy Good To Know REALTOR brand seal' width={64} height={64} className='h-16 w-16 rounded-full object-cover' />
                 </div>
                 <h3 className='text-xl font-semibold text-gray-900 mb-3'>Pre-Market Listings</h3>
                 <p className='text-gray-600'>
@@ -95,10 +65,8 @@ export default function ExclusivePage() {
               </div>
 
               <div className='text-center p-6 bg-gray-50 rounded-lg'>
-                <div className='w-16 h-16 bg-amber-600 rounded-full flex items-center justify-center mx-auto mb-4'>
-                  <svg className='w-8 h-8 text-white' fill='none' stroke='currentColor' viewBox='0 0 24 24'>
-                    <path strokeLinecap='round' strokeLinejoin='round' strokeWidth={2} d='M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z' />
-                  </svg>
+                <div className='mx-auto mb-4 flex h-16 w-16 items-center justify-center'>
+                  <Image src='/images/dr-jan-duffy-brand-seal.png' alt='Dr. Jan Duffy Good To Know REALTOR brand seal' width={64} height={64} className='h-16 w-16 rounded-full object-cover' />
                 </div>
                 <h3 className='text-xl font-semibold text-gray-900 mb-3'>VIP Client Services</h3>
                 <p className='text-gray-600'>
@@ -142,14 +110,14 @@ export default function ExclusivePage() {
                   The Advantage of Exclusive Access
                 </h2>
                 <p className='text-lg text-gray-600 mb-6'>
-                  In Las Vegas&apos; competitive real estate market, having exclusive access 
+                  In Las Vegas' competitive real estate market, having exclusive access 
                   to off-market and pre-market properties can make the difference between 
-                  finding your dream home and settling for what&apos;s available.
+                  finding your dream home and settling for what's available.
                 </p>
                 
                 <div className='space-y-4'>
                   <div className='flex items-start'>
-                    <div className='w-6 h-6 bg-amber-600 rounded-full flex items-center justify-center mr-4 mt-1'>
+                    <div className='w-6 h-6 bg-[#1c1612] rounded-full flex items-center justify-center mr-4 mt-1'>
                       <svg className='w-3 h-3 text-white' fill='currentColor' viewBox='0 0 20 20'>
                         <path fillRule='evenodd' d='M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z' clipRule='evenodd' />
                       </svg>
@@ -163,7 +131,7 @@ export default function ExclusivePage() {
                   </div>
 
                   <div className='flex items-start'>
-                    <div className='w-6 h-6 bg-amber-600 rounded-full flex items-center justify-center mr-4 mt-1'>
+                    <div className='w-6 h-6 bg-[#1c1612] rounded-full flex items-center justify-center mr-4 mt-1'>
                       <svg className='w-3 h-3 text-white' fill='currentColor' viewBox='0 0 20 20'>
                         <path fillRule='evenodd' d='M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z' clipRule='evenodd' />
                       </svg>
@@ -177,7 +145,7 @@ export default function ExclusivePage() {
                   </div>
 
                   <div className='flex items-start'>
-                    <div className='w-6 h-6 bg-amber-600 rounded-full flex items-center justify-center mr-4 mt-1'>
+                    <div className='w-6 h-6 bg-[#1c1612] rounded-full flex items-center justify-center mr-4 mt-1'>
                       <svg className='w-3 h-3 text-white' fill='currentColor' viewBox='0 0 20 20'>
                         <path fillRule='evenodd' d='M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z' clipRule='evenodd' />
                       </svg>
@@ -194,7 +162,7 @@ export default function ExclusivePage() {
 
               <div className='relative'>
                 <Image
-                  src='https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80'
+                  src='/images/sections/henderson-home.jpg'
                   alt='Exclusive luxury home in Las Vegas'
                   width={600}
                   height={400}
@@ -216,10 +184,10 @@ export default function ExclusivePage() {
         <div className='container mx-auto px-4'>
           <div className='max-w-4xl mx-auto text-center'>
             <h2 className='text-4xl font-bold text-gray-900 mb-4'>
-              Get Your Home&apos;s Current Market Value
+              Get Your Home's Current Market Value
             </h2>
             <p className='text-xl text-gray-600 mb-8'>
-              Whether you&apos;re considering selling or just curious about your home&apos;s worth, 
+              Whether you're considering selling or just curious about your home's worth, 
               get an instant valuation from our advanced market analysis tool.
             </p>
             <HomeValueWidget />
@@ -228,26 +196,26 @@ export default function ExclusivePage() {
       </section>
 
       {/* CTA Section */}
-      <section className='py-20 bg-amber-600'>
+      <section className='py-20 bg-[#1c1612]'>
         <div className='container mx-auto px-4'>
           <div className='max-w-4xl mx-auto text-center text-white'>
             <h2 className='text-4xl font-bold mb-6'>
               Ready for Exclusive Access?
             </h2>
             <p className='text-xl mb-8 opacity-90'>
-              Join our exclusive client list and gain access to Las Vegas&apos; 
+              Join our exclusive client list and gain access to Las Vegas' 
               most coveted properties before they hit the market.
             </p>
             <div className='flex flex-col sm:flex-row gap-4 justify-center'>
               <Link
-                href='/contact'
-                className='bg-white text-amber-600 px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-colors'
+                href='#book-market'
+                className='bg-white text-[#8f3d2c] px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-colors'
               >
                 Request Exclusive Access
               </Link>
               <Link
                 href='/about'
-                className='border border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-amber-600 transition-colors'
+                className='border border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-[#8f3d2c] transition-colors'
               >
                 Learn More About Dr. Duffy
               </Link>

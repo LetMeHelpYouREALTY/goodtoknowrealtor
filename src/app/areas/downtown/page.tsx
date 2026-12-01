@@ -28,7 +28,7 @@ export default function DowntownPage() {
     <div className="min-h-screen">
       {/* Hero Section */}
       <PageHero
-        title='Downtown Las Vegas Real Estate'
+        title={"Downtown Las Vegas Real Estate"}
         subtitle="Downtown Las Vegas condos and lofts put Fremont Street, the Arts District, and employment centers within a short commute—Dr. Jan Duffy compares HOA reserves, square footage, and parking with every tour. 702-500-1955."
         gradientFromClassName='from-blue-900'
         gradientToClassName='to-blue-800'
@@ -96,7 +96,7 @@ export default function DowntownPage() {
             </div>
             <div className="relative">
               <Image
-                src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400&q=80"
+                src="/images/sections/henderson-home.jpg"
                 alt="Downtown Las Vegas luxury condos"
                 width={600}
                 height={400}

@@ -77,7 +77,7 @@ export default async function MarketInsightsPage() {
                 Why Do Las Vegas Market Insights Matter for Your Move?
               </h2>
               <p className='text-xl text-gray-600 max-w-3xl mx-auto'>
-                Current inventory, days on market, and price movement tell you whether to press ahead or adjust strategy—before you list or write an offer. Dr. Jan Duffy pairs public data with on-the-ground showing feedback so your plan matches today&apos;s conditions, not last year&apos;s headlines.
+                Current inventory, days on market, and price movement tell you whether to press ahead or adjust strategy—before you list or write an offer. Dr. Jan Duffy pairs public data with on-the-ground showing feedback so your plan matches today's conditions, not last year's headlines.
               </p>
             </div>
 

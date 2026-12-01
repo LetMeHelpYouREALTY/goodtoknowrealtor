@@ -29,7 +29,7 @@ export default function GreenValleyPage() {
     <div className="min-h-screen">
       {/* Hero Section */}
       <PageHero
-        title='Green Valley Real Estate'
+        title={"Green Valley Real Estate"}
         subtitle="Green Valley pairs golf-front estates with District at Green Valley Ranch retail—Dr. Jan Duffy aligns MLS tours with your square-footage and commute targets along the 215 Beltway. 702-500-1955."
         gradientFromClassName='from-blue-900'
         gradientToClassName='to-blue-800'
@@ -108,7 +108,7 @@ export default function GreenValleyPage() {
             </div>
             <div className="relative">
               <Image
-                src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400&q=80"
+                src="/images/sections/henderson-home.jpg"
                 alt="Green Valley luxury homes"
                 width={600}
                 height={400}

@@ -138,8 +138,8 @@ export default function WhyListWithUsPage() {
         </div>
 
         <PageHero
-          title='Why List With Dr. Jan Duffy in Las Vegas?'
-          subtitle='Good To Know REALTOR® with Berkshire Hathaway HomeServices Nevada Properties—discreet luxury marketing, data-led pricing, and negotiation for sellers across Summerlin, Henderson, and the valley. Call or text 702-500-1955.'
+          title={"Why List With Dr. Jan Duffy in Las Vegas?"}
+          subtitle={"Good To Know REALTOR® with Berkshire Hathaway HomeServices Nevada Properties—discreet luxury marketing, data-led pricing, and negotiation for sellers across Summerlin, Henderson, and the valley. Call or text 702-500-1955."}
           gradientFromClassName='from-blue-900'
           gradientToClassName='to-indigo-800'
         >
@@ -280,7 +280,7 @@ export default function WhyListWithUsPage() {
               </div>
               <div className="relative">
                 <Image
-                  src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400&q=80"
+                  src="/images/sections/henderson-home.jpg"
                   alt="Las Vegas real estate market expertise"
                   width={600}
                   height={400}

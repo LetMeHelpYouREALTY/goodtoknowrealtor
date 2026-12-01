@@ -1,57 +1,40 @@
 'use client';
 
-import { useState } from 'react';
 import Link from 'next/link';
-import { ConsultationModal } from './ConsultationModal';
+import { BookConsultationLink } from '@/components/ui/BookConsultationLink';
 
-interface ConsultationCTAProps {
+type ConsultationCTAProps = {
   variant?: 'primary' | 'outline' | 'white';
   source?: string;
   className?: string;
   showPhone?: boolean;
-}
+};
 
-export function ConsultationCTA({ 
-  variant = 'primary', 
-  source = 'inline',
+export function ConsultationCTA({
+  variant = 'primary',
   className = '',
-  showPhone = true 
+  showPhone = true,
 }: ConsultationCTAProps) {
-  const [isModalOpen, setIsModalOpen] = useState(false);
+  const bookClass =
+    variant === 'white'
+      ? 'inline-flex bg-white px-5 py-3 text-sm font-semibold text-[#1c1612] hover:bg-[#f4efe6]'
+      : variant === 'outline'
+        ? 'inline-flex border border-[#1c1612] px-5 py-3 text-sm font-semibold text-[#1c1612] hover:bg-[#1c1612] hover:text-[#f4efe6]'
+        : 'inline-flex bg-[#8f3d2c] px-5 py-3 text-sm font-semibold text-white hover:bg-[#6e2e22]';
 
-  const buttonClasses = {
-    primary: 'btn btn-primary',
-    outline: 'btn btn-outline',
-    white: 'bg-white text-blue-800 hover:bg-blue-50',
-  };
+  const phoneClass =
+    variant === 'white'
+      ? 'inline-flex border border-white px-5 py-3 text-sm font-semibold text-white hover:bg-white hover:text-[#1c1612]'
+      : 'inline-flex border border-[#1c1612] px-5 py-3 text-sm font-semibold text-[#1c1612] hover:bg-[#1c1612] hover:text-[#f4efe6]';
 
   return (
-    <>
-      <div className={`flex flex-col sm:flex-row gap-4 justify-center items-center ${className}`}>
-        <button
-          onClick={() => setIsModalOpen(true)}
-          className={`${buttonClasses[variant]} px-8 py-4 rounded-lg font-bold text-lg transition-colors duration-200 shadow-lg`}
-        >
-          Book Consultation
-        </button>
-        {showPhone && (
-          <Link
-            href='tel:702-500-1955'
-            className={variant === 'white' 
-              ? 'border-2 border-white text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-white hover:text-blue-800 transition-colors duration-200'
-              : 'btn btn-outline px-8 py-4 rounded-lg font-bold text-lg'
-            }
-          >
-            Call (702) 500-1955
-          </Link>
-        )}
-      </div>
-      <ConsultationModal
-        isOpen={isModalOpen}
-        onClose={() => setIsModalOpen(false)}
-        source={source}
-      />
-    </>
+    <div className={`flex flex-col items-center justify-center gap-3 sm:flex-row ${className}`}>
+      <BookConsultationLink className={bookClass}>Book Consultation</BookConsultationLink>
+      {showPhone ? (
+        <Link href="tel:702-500-1955" className={phoneClass}>
+          Call (702) 500-1955
+        </Link>
+      ) : null}
+    </div>
   );
 }
-

@@ -75,7 +75,7 @@ export function BlogGrid({ posts }: BlogGridProps) {
                   className='text-blue-600 font-semibold hover:text-blue-700 transition-colors duration-200 text-sm'
                 >
                   <Image
-                    src='https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=20&h=20&q=80'
+                    src='/images/dr-jan-duffy-headshot.png'
                     alt='Phone'
                     width={20}
                     height={20}

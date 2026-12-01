@@ -1,12 +1,13 @@
 import Image from 'next/image';
 
 export const AGENT_HEADSHOT_SRC = '/images/dr-jan-duffy-headshot.png';
+export const AGENT_BRAND_SEAL_SRC = '/images/dr-jan-duffy-brand-seal.png';
 export const AGENT_HEADSHOT_ALT =
-  'Dr. Jan Duffy, Las Vegas luxury REALTOR®, Berkshire Hathaway HomeServices Nevada Properties';
+  'Dr. Jan Duffy, Las Vegas REALTOR®, Berkshire Hathaway HomeServices Nevada Properties';
 
 type AgentPortraitProps = {
   size?: 'sm' | 'md' | 'lg' | 'xl';
-  /** round: circular seal. plate: editorial crop for the homepage desk. */
+  /** round: circular brand seal. plate: bordered seal for homepage desk. */
   variant?: 'round' | 'plate';
   className?: string;
   priority?: boolean;
@@ -21,8 +22,7 @@ const SIZE_PX = {
 } as const;
 
 /**
- * Canonical Dr. Jan Duffy headshot for trust/authority placements.
- * Prefer section intros and CTA bands—not every subsection.
+ * Canonical Dr. Jan Duffy brand seal / portrait for trust placements.
  */
 export function AgentPortrait({
   size = 'md',
@@ -37,25 +37,25 @@ export function AgentPortrait({
   return (
     <figure className={`inline-flex flex-col ${isPlate ? 'items-start' : 'items-center'} ${className}`}>
       {isPlate ? (
-        <div className="relative aspect-[4/5] w-full max-w-[280px] overflow-hidden border border-[#1c1612] bg-[#e7e3d4]">
+        <div className="relative aspect-square w-full max-w-[240px] overflow-hidden border border-[#1c1612] bg-[#1c1612]">
           <Image
-            src={AGENT_HEADSHOT_SRC}
+            src={AGENT_BRAND_SEAL_SRC}
             alt={AGENT_HEADSHOT_ALT}
             fill
             priority={priority}
-            sizes="280px"
-            className="scale-[1.7] object-cover object-[center_46%]"
+            sizes="240px"
+            className="object-cover"
           />
         </div>
       ) : (
-      <Image
-        src={AGENT_HEADSHOT_SRC}
-        alt={AGENT_HEADSHOT_ALT}
-        width={px}
-        height={px}
-        priority={priority}
-        className="rounded-full object-cover ring-1 ring-[#1c1612]/25"
-      />
+        <Image
+          src={AGENT_BRAND_SEAL_SRC}
+          alt={AGENT_HEADSHOT_ALT}
+          width={px}
+          height={px}
+          priority={priority}
+          className="rounded-full object-cover"
+        />
       )}
       {showCaption ? (
         <figcaption className={`mt-3 ${isPlate ? 'text-left' : 'text-center'}`}>

@@ -3,7 +3,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs';
 import { generatePageMetadata, generateBreadcrumbSchema } from '@/lib/seo';
-import { RealScoutOfficeWidget } from '@/components/RealScout/RealScoutOfficeWidget';
+import { PageHero } from '@/components/ui/PageHero';
 
 export const metadata: Metadata = generatePageMetadata({
   title: 'Las Vegas Real Estate Market Trends 2025 | Dr. Jan Duffy Expert Analysis',
@@ -97,25 +97,11 @@ export default function LasVegasMarketTrends2025Page() {
           </div>
         </div>
 
-        {/* Hero Section */}
-        <section className="relative bg-gradient-to-br from-blue-900 to-indigo-800 text-white py-20">
-          <div className="absolute inset-0 bg-black/20"></div>
-          <div className="container relative">
-            <div className="max-w-4xl mx-auto text-center">
-              <div className="text-sm font-semibold text-blue-200 mb-4">MARKET ANALYSIS • JANUARY 2025</div>
-              <h1 className="text-4xl lg:text-6xl font-bold mb-6">
-                Las Vegas Real Estate Market Trends 2025
-              </h1>
-              <p className="text-xl lg:text-2xl text-blue-100 leading-relaxed mb-8">
-                Expert analysis of Las Vegas housing market trends, price movements, and investment opportunities from Dr. Jan Duffy
-              </p>
-              <div className="flex items-center justify-center text-blue-200">
-                <span className="text-sm">By Dr. Jan Duffy • Las Vegas Agent</span>
-              </div>
-            </div>
-          </div>
-        </section>
-      <RealScoutOfficeWidget compact />
+        <PageHero
+          title={"Las Vegas real estate market trends"}
+          subtitle={"Data-backed notes on pricing, inventory, and buyer demand from Dr. Jan Duffy."}
+          backgroundImageUrl='/images/sections/market-desk.jpg'
+        />
 
 
         {/* Article Content */}

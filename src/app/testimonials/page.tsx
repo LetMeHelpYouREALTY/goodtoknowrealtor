@@ -31,7 +31,7 @@ export default function TestimonialsPage() {
       author: "Sarah & Mike Johnson",
       location: "First-Time Homebuyers",
       community: "Summerlin, Las Vegas",
-      image: "https://images.unsplash.com/photo-1556157382-97eda2d62296?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&h=150&q=80",
+      image: "/images/sections/las-vegas-valley.jpg",
       rating: 5,
       service: "Home Buying"
     },
@@ -41,7 +41,7 @@ export default function TestimonialsPage() {
       author: "Jennifer & Luis Rodriguez",
       location: "Home Sellers",
       community: "Henderson, Nevada",
-      image: "https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&h=150&q=80",
+      image: "/images/sections/las-vegas-valley.jpg",
       rating: 5,
       service: "Home Selling"
     },
@@ -51,7 +51,7 @@ export default function TestimonialsPage() {
       author: "David Thompson",
       location: "Investment Buyer",
       community: "North Las Vegas, Nevada",
-      image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&h=150&q=80",
+      image: "/images/sections/las-vegas-valley.jpg",
       rating: 5,
       service: "Investment Properties"
     },
@@ -61,7 +61,7 @@ export default function TestimonialsPage() {
       author: "Maria & Carlos Garcia",
       location: "Relocating Family",
       community: "Green Valley, Henderson",
-      image: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&h=150&q=80",
+      image: "/images/sections/las-vegas-valley.jpg",
       rating: 5,
       service: "Relocation Services"
     },
@@ -71,7 +71,7 @@ export default function TestimonialsPage() {
       author: "Robert & Linda Chen",
       location: "Retirees",
       community: "Las Vegas, Nevada",
-      image: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&h=150&q=80",
+      image: "/images/sections/las-vegas-valley.jpg",
       rating: 5,
       service: "Home Selling"
     },
@@ -81,7 +81,7 @@ export default function TestimonialsPage() {
       author: "Amanda & James Wilson",
       location: "Luxury Buyers",
       community: "Summerlin, Las Vegas",
-      image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&h=150&q=80",
+      image: "/images/sections/las-vegas-valley.jpg",
       rating: 5,
       service: "Luxury Properties"
     }
@@ -106,8 +106,8 @@ export default function TestimonialsPage() {
       <div className='min-h-screen bg-white'>
         {/* Hero Section */}
         <PageHero
-          title='Las Vegas Client Reviews for Dr. Jan Duffy'
-          subtitle='Buyers and sellers across Summerlin, Henderson, Green Valley, and Las Vegas share how Dr. Jan Duffy guided their transactions. Call or text 702-500-1955 to discuss your goals.'
+          title={"Las Vegas Client Reviews for Dr. Jan Duffy"}
+          subtitle={"Buyers and sellers across Summerlin, Henderson, Green Valley, and Las Vegas share how Dr. Jan Duffy guided their transactions. Call or text 702-500-1955 to discuss your goals."}
         />
 
         {/* Stats Section */}

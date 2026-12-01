@@ -9,7 +9,7 @@ export function ServicesSection() {
         'Expert guidance through the entire buying process, from pre-approval to closing. Dr. Jan Duffy helps first-time buyers navigate the Las Vegas market with confidence.',
       category: 'Buying',
       image:
-        'https://images.unsplash.com/photo-1559027615-cd4628902d4a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80',
+        '/images/sections/las-vegas-valley.jpg',
       link: '/buying',
     },
     {
@@ -18,7 +18,7 @@ export function ServicesSection() {
         'Specialized marketing strategies for high-end properties in Las Vegas. Premium photography, staging, and targeted marketing to reach qualified luxury buyers.',
       category: 'Selling',
       image:
-        'https://images.unsplash.com/photo-1560472354-b33ff0c44a43?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80',
+        '/images/sections/las-vegas-valley.jpg',
       link: '/selling',
     },
     {
@@ -27,7 +27,7 @@ export function ServicesSection() {
         'Strategic real estate investment guidance for building wealth in the Las Vegas market. Market analysis, ROI projections, and portfolio development.',
       category: 'Investing',
       image:
-        'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80',
+        '/images/sections/las-vegas-valley.jpg',
       link: '/investing',
     },
   ];
@@ -39,7 +39,7 @@ export function ServicesSection() {
         'Discover exclusive luxury homes in Summerlin, Henderson, and the Las Vegas Strip area. From modern estates to resort-style living.',
       category: 'Luxury',
       image:
-        'https://images.unsplash.com/photo-1613977257363-707ba9348227?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80',
+        '/images/sections/las-vegas-valley.jpg',
       link: '/luxury',
     },
     {
@@ -48,7 +48,7 @@ export function ServicesSection() {
         "Stay informed about the Las Vegas real estate market with Dr. Jan Duffy's expert analysis, market trends, and investment opportunities.",
       category: 'Insights',
       image:
-        'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80',
+        '/images/sections/summerlin-estate.jpg',
       link: '/blog',
     },
     {
@@ -57,7 +57,7 @@ export function ServicesSection() {
         'Explore featured luxury properties and exclusive listings in the Las Vegas area with detailed virtual tours and professional photography.',
       category: 'Showcase',
       image:
-        'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80',
+        '/images/sections/luxury-interior.jpg',
       link: '/listings',
     },
   ];

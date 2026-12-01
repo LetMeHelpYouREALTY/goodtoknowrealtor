@@ -135,7 +135,7 @@ export default async function NeighborhoodPage({ params }: PageProps) {
             </div>
             <div className="relative">
               <Image
-                src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400&q=80"
+                src="/images/sections/henderson-home.jpg"
                 alt={`Residences for sale in ${name}, ${corridor}`}
                 width={600}
                 height={400}

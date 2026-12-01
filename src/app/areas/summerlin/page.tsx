@@ -38,7 +38,7 @@ export default function SummerlinPage() {
     <div className="min-h-screen">
       {/* Hero Section */}
       <PageHero
-        title='Summerlin Real Estate'
+        title={"Summerlin Real Estate"}
         subtitle="Summerlin master-planned communities span 22,000+ acres of luxury estates, golf, and Red Rock views—Dr. Jan Duffy delivers MLS-backed search and negotiation across every village. Call/text 702-500-1955."
         gradientFromClassName='from-blue-900'
         gradientToClassName='to-blue-800'
@@ -110,7 +110,7 @@ export default function SummerlinPage() {
             </div>
             <div className="relative">
               <Image
-                src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400&q=80"
+                src="/images/sections/henderson-home.jpg"
                 alt="Summerlin luxury homes"
                 width={600}
                 height={400}

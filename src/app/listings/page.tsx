@@ -43,7 +43,7 @@ export default function ListingsPage() {
     {
       name: 'Luxury Home in Summerlin',
       description: 'Stunning 4-bedroom luxury home in prestigious Summerlin with mountain views, gourmet kitchen, and resort-style backyard.',
-      image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+      image: '/images/sections/summerlin-estate.jpg',
       price: '850000',
       address: '123 Summerlin Drive, Summerlin, NV',
       bedrooms: 4,
@@ -58,7 +58,7 @@ export default function ListingsPage() {
     {
       name: 'Modern Condo in Henderson',
       description: 'Contemporary 2-bedroom condo in Henderson with city views, updated kitchen, and access to community amenities.',
-      image: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+      image: '/images/sections/summerlin-estate.jpg',
       price: '425000',
       address: '456 Henderson Blvd, Henderson, NV',
       bedrooms: 2,
@@ -72,7 +72,7 @@ export default function ListingsPage() {
     {
       name: 'Investment Property in North Las Vegas',
       description: 'Great investment opportunity! 3-bedroom home in North Las Vegas with rental potential and strong cash flow.',
-      image: 'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+      image: '/images/sections/henderson-home.jpg',
       price: '285000',
       address: '789 North Vegas Way, North Las Vegas, NV',
       bedrooms: 3,
@@ -104,12 +104,12 @@ export default function ListingsPage() {
           }}
         />
       ))}
-      <div className='min-h-screen bg-gradient-to-br from-amber-50 to-yellow-50'>
+      <div className='min-h-screen bg-[#f4efe6]'>
       {/* Hero Section */}
       <PageHero
-        title='Luxury Las Vegas MLS Listings & Search'
-        subtitle='Dr. Jan Duffy, Good To Know REALTOR® with Berkshire Hathaway HomeServices Nevada Properties, connects you to live MLS inventory—from Summerlin estates to Henderson golf homes—with local context on every tour. Call or text 702-500-1955.'
-        backgroundImageUrl='https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1973&q=80'
+        title={"Luxury Las Vegas MLS Listings & Search"}
+        subtitle={"Dr. Jan Duffy, Good To Know REALTOR® with Berkshire Hathaway HomeServices Nevada Properties, connects you to live MLS inventory—from Summerlin estates to Henderson golf homes—with local context on every tour. Call or text 702-500-1955."}
+        backgroundImageUrl='/images/sections/summerlin-estate.jpg'
         gradientFromClassName='from-amber-900'
         gradientToClassName='to-amber-800'
       >
@@ -124,12 +124,12 @@ export default function ListingsPage() {
       <TrustBadges />
 
       {/* RealScout Advanced Search Section */}
-      <section id='advanced-search' className='py-20 bg-gradient-to-br from-amber-50 to-yellow-50'>
+      <section id='advanced-search' className='py-20 bg-[#f4efe6]'>
         <div className='container'>
           <div className='max-w-5xl mx-auto'>
             <div className='text-center mb-12'>
-              <div className='inline-flex items-center bg-amber-100 text-amber-900 px-4 py-2 rounded-full text-sm font-semibold mb-6'>
-                <IconSymbol symbol='🔍' className='mr-2 h-4 w-4 text-amber-700' ariaLabel='Search icon' />
+              <div className='inline-flex items-center bg-[#f4efe6] text-amber-900 px-4 py-2 rounded-full text-sm font-semibold mb-6'>
+                <IconSymbol symbol='🔍' className='mr-2 h-4 w-4 text-[#8f3d2c]' ariaLabel='Search icon' />
                 Advanced Property Search
               </div>
               <h2 className='text-3xl lg:text-5xl font-bold text-gray-900 mb-4'>
@@ -137,8 +137,8 @@ export default function ListingsPage() {
               </h2>
               <p className='text-xl text-gray-600 max-w-3xl mx-auto'>
                 Filter RealScout MLS by price, beds, and area—then pair results with{' '}
-                <Link href='/luxury' className='text-amber-700 font-semibold hover:text-amber-800'>luxury collections</Link> or{' '}
-                <Link href='/communities' className='text-amber-700 font-semibold hover:text-amber-800'>community guides</Link> for neighborhood fit.
+                <Link href='/luxury' className='text-[#8f3d2c] font-semibold hover:text-amber-800'>luxury collections</Link> or{' '}
+                <Link href='/communities' className='text-[#8f3d2c] font-semibold hover:text-amber-800'>community guides</Link> for neighborhood fit.
               </p>
             </div>
             
@@ -157,7 +157,7 @@ export default function ListingsPage() {
                     href='/areas/summerlin'
                     className='card p-4 text-center'
                   >
-                    <IconSymbol symbol='🏔️' className='mx-auto mb-2 h-8 w-8 text-amber-700' ariaLabel='Mountain icon' />
+                    <IconSymbol symbol='🏔️' className='mx-auto mb-2 h-8 w-8 text-[#8f3d2c]' ariaLabel='Mountain icon' />
                     <div className='font-semibold text-gray-900'>Summerlin</div>
                     <div className='text-sm text-gray-600'>Luxury Homes</div>
                   </Link>
@@ -165,7 +165,7 @@ export default function ListingsPage() {
                     href='/areas/henderson'
                     className='card p-4 text-center'
                   >
-                    <IconSymbol symbol='🏘️' className='mx-auto mb-2 h-8 w-8 text-amber-700' ariaLabel='Community icon' />
+                    <IconSymbol symbol='🏘️' className='mx-auto mb-2 h-8 w-8 text-[#8f3d2c]' ariaLabel='Community icon' />
                     <div className='font-semibold text-gray-900'>Henderson</div>
                     <div className='text-sm text-gray-600'>Resale & New Build</div>
                   </Link>
@@ -173,7 +173,7 @@ export default function ListingsPage() {
                     href='/areas/north-las-vegas'
                     className='card p-4 text-center'
                   >
-                    <IconSymbol symbol='🏠' className='mx-auto mb-2 h-8 w-8 text-amber-700' ariaLabel='Home icon' />
+                    <IconSymbol symbol='🏠' className='mx-auto mb-2 h-8 w-8 text-[#8f3d2c]' ariaLabel='Home icon' />
                     <div className='font-semibold text-gray-900'>North Las Vegas</div>
                     <div className='text-sm text-gray-600'>New Construction</div>
                   </Link>
@@ -181,7 +181,7 @@ export default function ListingsPage() {
                     href='/areas/downtown'
                     className='card p-4 text-center'
                   >
-                    <IconSymbol symbol='🏙️' className='mx-auto mb-2 h-8 w-8 text-amber-700' ariaLabel='City skyline icon' />
+                    <IconSymbol symbol='🏙️' className='mx-auto mb-2 h-8 w-8 text-[#8f3d2c]' ariaLabel='City skyline icon' />
                     <div className='font-semibold text-gray-900'>Downtown</div>
                     <div className='text-sm text-gray-600'>Urban Living</div>
                   </Link>
@@ -209,12 +209,12 @@ export default function ListingsPage() {
             <div className='card overflow-hidden'>
               <div className='relative h-64'>
                 <Image
-                  src='https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2073&q=80'
+                  src='/images/sections/summerlin-estate.jpg'
                   alt='Luxury home in Summerlin'
                   fill
                   style={{ objectFit: 'cover' }}
                 />
-                <div className='absolute top-4 left-4 bg-amber-600 text-white px-3 py-1 rounded-full text-sm font-semibold'>
+                <div className='absolute top-4 left-4 bg-[#1c1612] text-white px-3 py-1 rounded-full text-sm font-semibold'>
                   Featured
                 </div>
                 <div className='absolute top-4 right-4 bg-white text-gray-900 px-3 py-1 rounded-full text-sm font-semibold'>
@@ -263,7 +263,7 @@ export default function ListingsPage() {
             <div className='card overflow-hidden'>
               <div className='relative h-64'>
                 <Image
-                  src='https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2053&q=80'
+                  src='/images/sections/luxury-interior.jpg'
                   alt='Modern home in Henderson'
                   fill
                   style={{ objectFit: 'cover' }}
@@ -317,7 +317,7 @@ export default function ListingsPage() {
             <div className='card overflow-hidden'>
               <div className='relative h-64'>
                 <Image
-                  src='https://images.unsplash.com/photo-1600607687644-c7171b42498b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80'
+                  src='/images/sections/luxury-interior.jpg'
                   alt='Investment property in North Las Vegas'
                   fill
                   style={{ objectFit: 'cover' }}
@@ -408,8 +408,8 @@ export default function ListingsPage() {
             {/* Search */}
             <Link href='/listings' className='group'>
               <div className='bg-gray-50 rounded-2xl p-8 hover:shadow-lg transition-all duration-300 group-hover:bg-amber-50'>
-                <div className='w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mb-6 group-hover:bg-amber-200 transition-colors'>
-                  <IconSymbol symbol='🔍' className='h-8 w-8 text-amber-700' ariaLabel='Search icon' />
+                <div className='w-16 h-16 bg-[#f4efe6] rounded-full flex items-center justify-center mb-6 group-hover:bg-amber-200 transition-colors'>
+                  <IconSymbol symbol='🔍' className='h-8 w-8 text-[#8f3d2c]' ariaLabel='Search icon' />
                 </div>
                 <h3 className='text-2xl font-bold text-gray-900 mb-4'>
                   Search Properties
@@ -418,7 +418,7 @@ export default function ListingsPage() {
                   Advanced search with filters for price, location, bedrooms,
                   and more to find your perfect home.
                 </p>
-                <div className='flex items-center text-amber-600 font-semibold group-hover:text-amber-700 transition-colors'>
+                <div className='flex items-center text-[#8f3d2c] font-semibold group-hover:text-[#8f3d2c] transition-colors'>
                   Start Searching
                   <svg
                     className='w-4 h-4 ml-2'
@@ -440,8 +440,8 @@ export default function ListingsPage() {
             {/* Featured Properties */}
             <Link href='/exclusive' className='group'>
               <div className='bg-gray-50 rounded-2xl p-8 hover:shadow-lg transition-all duration-300 group-hover:bg-amber-50'>
-                <div className='w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mb-6 group-hover:bg-amber-200 transition-colors'>
-                  <IconSymbol symbol='⭐' className='h-8 w-8 text-amber-700' ariaLabel='Featured star icon' />
+                <div className='w-16 h-16 bg-[#f4efe6] rounded-full flex items-center justify-center mb-6 group-hover:bg-amber-200 transition-colors'>
+                  <IconSymbol symbol='⭐' className='h-8 w-8 text-[#8f3d2c]' ariaLabel='Featured star icon' />
                 </div>
                 <h3 className='text-2xl font-bold text-gray-900 mb-4'>
                   Featured Properties
@@ -450,7 +450,7 @@ export default function ListingsPage() {
                   Handpicked properties showcasing the best of Las Vegas real
                   estate with exceptional value and features.
                 </p>
-                <div className='flex items-center text-amber-600 font-semibold group-hover:text-amber-700 transition-colors'>
+                <div className='flex items-center text-[#8f3d2c] font-semibold group-hover:text-[#8f3d2c] transition-colors'>
                   View Featured
                   <svg
                     className='w-4 h-4 ml-2'
@@ -472,17 +472,17 @@ export default function ListingsPage() {
             {/* Luxury Collection */}
             <Link href='/luxury' className='group'>
               <div className='bg-gray-50 rounded-2xl p-8 hover:shadow-lg transition-all duration-300 group-hover:bg-amber-50'>
-                <div className='w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mb-6 group-hover:bg-amber-200 transition-colors'>
-                  <IconSymbol symbol='👑' className='h-8 w-8 text-amber-700' ariaLabel='Crown icon' />
+                <div className='w-16 h-16 bg-[#f4efe6] rounded-full flex items-center justify-center mb-6 group-hover:bg-amber-200 transition-colors'>
+                  <IconSymbol symbol='👑' className='h-8 w-8 text-[#8f3d2c]' ariaLabel='Crown icon' />
                 </div>
                 <h3 className='text-2xl font-bold text-gray-900 mb-4'>
                   Luxury Collection
                 </h3>
                 <p className='text-gray-600 mb-6'>
-                  Exclusive luxury properties in Las Vegas&apos;s most prestigious
+                  Exclusive luxury properties in Las Vegas's most prestigious
                   neighborhoods and communities.
                 </p>
-                <div className='flex items-center text-amber-600 font-semibold group-hover:text-amber-700 transition-colors'>
+                <div className='flex items-center text-[#8f3d2c] font-semibold group-hover:text-[#8f3d2c] transition-colors'>
                   View Luxury Homes
                   <svg
                     className='w-4 h-4 ml-2'
@@ -504,8 +504,8 @@ export default function ListingsPage() {
             {/* Open Houses */}
             <Link href='/exclusive/showings' className='group'>
               <div className='bg-gray-50 rounded-2xl p-8 hover:shadow-lg transition-all duration-300 group-hover:bg-amber-50'>
-                <div className='w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mb-6 group-hover:bg-amber-200 transition-colors'>
-                  <IconSymbol symbol='🏠' className='h-8 w-8 text-amber-700' ariaLabel='Home icon' />
+                <div className='w-16 h-16 bg-[#f4efe6] rounded-full flex items-center justify-center mb-6 group-hover:bg-amber-200 transition-colors'>
+                  <IconSymbol symbol='🏠' className='h-8 w-8 text-[#8f3d2c]' ariaLabel='Home icon' />
                 </div>
                 <h3 className='text-2xl font-bold text-gray-900 mb-4'>
                   Open Houses
@@ -514,7 +514,7 @@ export default function ListingsPage() {
                   Schedule a visit to upcoming open houses and get a firsthand
                   look at available properties.
                 </p>
-                <div className='flex items-center text-amber-600 font-semibold group-hover:text-amber-700 transition-colors'>
+                <div className='flex items-center text-[#8f3d2c] font-semibold group-hover:text-[#8f3d2c] transition-colors'>
                   View Open Houses
                   <svg
                     className='w-4 h-4 ml-2'
@@ -536,8 +536,8 @@ export default function ListingsPage() {
             {/* For Lease */}
             <Link href='/luxury/rentals' className='group'>
               <div className='bg-gray-50 rounded-2xl p-8 hover:shadow-lg transition-all duration-300 group-hover:bg-amber-50'>
-                <div className='w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mb-6 group-hover:bg-amber-200 transition-colors'>
-                  <IconSymbol symbol='🔑' className='h-8 w-8 text-amber-700' ariaLabel='Key icon' />
+                <div className='w-16 h-16 bg-[#f4efe6] rounded-full flex items-center justify-center mb-6 group-hover:bg-amber-200 transition-colors'>
+                  <IconSymbol symbol='🔑' className='h-8 w-8 text-[#8f3d2c]' ariaLabel='Key icon' />
                 </div>
                 <h3 className='text-2xl font-bold text-gray-900 mb-4'>
                   For Lease
@@ -546,7 +546,7 @@ export default function ListingsPage() {
                   Quality rental properties available for lease in Las Vegas
                   with flexible terms and amenities.
                 </p>
-                <div className='flex items-center text-amber-600 font-semibold group-hover:text-amber-700 transition-colors'>
+                <div className='flex items-center text-[#8f3d2c] font-semibold group-hover:text-[#8f3d2c] transition-colors'>
                   View Rentals
                   <svg
                     className='w-4 h-4 ml-2'
@@ -568,17 +568,17 @@ export default function ListingsPage() {
             {/* Our Communities */}
             <Link href='/communities' className='group'>
               <div className='bg-gray-50 rounded-2xl p-8 hover:shadow-lg transition-all duration-300 group-hover:bg-amber-50'>
-                <div className='w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mb-6 group-hover:bg-amber-200 transition-colors'>
-                  <IconSymbol symbol='🏘️' className='h-8 w-8 text-amber-700' ariaLabel='Community icon' />
+                <div className='w-16 h-16 bg-[#f4efe6] rounded-full flex items-center justify-center mb-6 group-hover:bg-amber-200 transition-colors'>
+                  <IconSymbol symbol='🏘️' className='h-8 w-8 text-[#8f3d2c]' ariaLabel='Community icon' />
                 </div>
                 <h3 className='text-2xl font-bold text-gray-900 mb-4'>
                   Our Communities
                 </h3>
                 <p className='text-gray-600 mb-6'>
-                  Explore Las Vegas&apos;s diverse neighborhoods and master-planned
+                  Explore Las Vegas's diverse neighborhoods and master-planned
                   communities to find your perfect location.
                 </p>
-                <div className='flex items-center text-amber-600 font-semibold group-hover:text-amber-700 transition-colors'>
+                <div className='flex items-center text-[#8f3d2c] font-semibold group-hover:text-[#8f3d2c] transition-colors'>
                   Explore Communities
                   <svg
                     className='w-4 h-4 ml-2'
@@ -601,10 +601,10 @@ export default function ListingsPage() {
       </section>
 
       {/* CTA Section */}
-      <section className='py-20 bg-gradient-to-r from-amber-600 to-yellow-600 text-white'>
+      <section className='py-20 bg-[#1c1612] text-[#f4efe6]'>
         <div className='container text-center'>
           <h2 className='text-3xl lg:text-4xl font-bold mb-6'>
-            Can&apos;t Find What You&apos;re Looking For?
+            Can't Find What You're Looking For?
           </h2>
           <p className='text-xl text-amber-100 mb-8 max-w-3xl mx-auto'>
             Let Dr. Jan Duffy help you find the perfect property. I have
@@ -616,7 +616,7 @@ export default function ListingsPage() {
               className='bg-white text-amber-800 px-8 py-4 rounded-lg font-bold text-lg hover:bg-amber-50 transition-colors duration-200 shadow-lg'
             >
               <Image
-                src='https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=24&h=24&q=80'
+                src='/images/dr-jan-duffy-headshot.png'
                 alt='Phone'
                 width={24}
                 height={24}

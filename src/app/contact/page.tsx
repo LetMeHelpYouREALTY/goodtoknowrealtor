@@ -5,6 +5,8 @@ import { PAGE_SEO, generatePageMetadata, generateBreadcrumbSchema } from '@/lib/
 import { PageHero } from '@/components/ui/PageHero';
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs';
 import { IconSymbol } from '@/components/ui/IconSymbol';
+import { LeadCaptureForm } from '@/components/ui/LeadCaptureForm';
+import { AgentPortrait } from '@/components/ui/AgentPortrait';
 
 export const metadata: Metadata = generatePageMetadata({
   title: PAGE_SEO.contact.title,
@@ -29,11 +31,11 @@ export default function ContactPage() {
           __html: JSON.stringify(breadcrumbs),
         }}
       />
-      <div className='min-h-screen bg-gradient-to-br from-amber-50 to-yellow-50'>
+      <div className='min-h-screen bg-[#f4efe6]'>
       {/* Hero Section */}
       <PageHero
-        title='Contact Dr. Jan Duffy — Las Vegas luxury REALTOR®'
-        subtitle='Call or text 702-500-1955 for Berkshire Hathaway HomeServices Nevada Properties representation across Summerlin, Henderson, and Las Vegas. License S.0197614.LLC.'
+        title={"Contact Dr. Jan Duffy — Las Vegas luxury REALTOR®"}
+        subtitle={"Call or text 702-500-1955 for Berkshire Hathaway HomeServices Nevada Properties representation across Summerlin, Henderson, and Las Vegas. License S.0197614.LLC."}
       />
 
       {/* Contact Methods */}
@@ -51,9 +53,9 @@ export default function ContactPage() {
           <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16'>
             {/* Phone */}
             <div className='card p-8 text-center'>
-              <div className='w-20 h-20 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-6'>
+              <div className='w-20 h-20 bg-[#f4efe6] rounded-full flex items-center justify-center mx-auto mb-6'>
                 <Image
-                  src='https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=48&h=48&q=80'
+                  src='/images/dr-jan-duffy-brand-seal.png'
                   alt='Phone icon for direct contact with Dr. Jan Duffy'
                   width={48}
                   height={48}
@@ -76,7 +78,7 @@ export default function ContactPage() {
 
             {/* Email */}
             <div className='card p-8 text-center'>
-              <div className='w-20 h-20 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-6'>
+              <div className='w-20 h-20 bg-[#f4efe6] rounded-full flex items-center justify-center mx-auto mb-6'>
                 <IconSymbol symbol='📧' className='text-3xl text-blue-600' ariaLabel='Email icon' />
               </div>
               <h3 className='text-2xl font-bold text-gray-900 mb-4'>
@@ -95,7 +97,7 @@ export default function ContactPage() {
 
             {/* Text Message */}
             <div className='card p-8 text-center'>
-              <div className='w-20 h-20 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-6'>
+              <div className='w-20 h-20 bg-[#f4efe6] rounded-full flex items-center justify-center mx-auto mb-6'>
                 <IconSymbol symbol='💬' className='text-3xl text-blue-600' ariaLabel='Chat icon' />
               </div>
               <h3 className='text-2xl font-bold text-gray-900 mb-4'>
@@ -121,172 +123,18 @@ export default function ContactPage() {
           <div className='max-w-4xl mx-auto'>
             <div className='text-center mb-16'>
               <h2 className='text-3xl lg:text-4xl font-bold text-gray-900 mb-4'>
-                Prefer a written message?
+                Prefer to book a time?
               </h2>
               <p className='text-xl text-gray-600'>
-                Submit the form below and Dr. Jan Duffy responds within 24 hours with next steps for your Las Vegas real estate goals.
+                Book the matching Calendly consultation. Phone and text still go to (702) 500-1955.
               </p>
             </div>
 
-            <div className='card p-8'>
-              <form className='space-y-6' role='form' aria-label='Contact form'>
-                <div className='grid grid-cols-1 md:grid-cols-2 gap-6'>
-                  <div>
-                    <label
-                      htmlFor='firstName'
-                      className='block text-base font-semibold text-gray-900 mb-2'
-                    >
-                      First Name *
-                    </label>
-                    <input
-                      type='text'
-                      id='firstName'
-                      name='firstName'
-                      required
-                      aria-required='true'
-                      aria-describedby='firstName-error'
-                      className='w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500 min-h-[44px] text-base'
-                    />
-                    <div id='firstName-error' className='sr-only' role='alert'></div>
-                  </div>
-                  <div>
-                    <label
-                      htmlFor='lastName'
-                      className='block text-base font-semibold text-gray-900 mb-2'
-                    >
-                      Last Name *
-                    </label>
-                    <input
-                      type='text'
-                      id='lastName'
-                      name='lastName'
-                      required
-                      aria-required='true'
-                      aria-describedby='lastName-error'
-                      className='w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500 min-h-[44px] text-base'
-                    />
-                    <div id='lastName-error' className='sr-only' role='alert'></div>
-                  </div>
-                </div>
-
-                <div className='grid grid-cols-1 md:grid-cols-2 gap-6'>
-                  <div>
-                    <label
-                      htmlFor='email'
-                      className='block text-base font-semibold text-gray-900 mb-2'
-                    >
-                      Email Address *
-                    </label>
-                    <input
-                      type='email'
-                      id='email'
-                      name='email'
-                      required
-                      aria-required='true'
-                      aria-describedby='email-error'
-                      className='w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500 min-h-[44px] text-base'
-                    />
-                    <div id='email-error' className='sr-only' role='alert'></div>
-                  </div>
-                  <div>
-                    <label
-                      htmlFor='phone'
-                      className='block text-base font-semibold text-gray-900 mb-2'
-                    >
-                      Phone Number
-                    </label>
-                    <input
-                      type='tel'
-                      id='phone'
-                      name='phone'
-                      aria-describedby='phone-help'
-                      className='w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500 min-h-[44px] text-base'
-                    />
-                    <div id='phone-help' className='text-sm text-gray-600 mt-1'>Optional - Include for faster response</div>
-                  </div>
-                </div>
-
-                <div>
-                  <label
-                    htmlFor='service'
-                    className='block text-sm font-medium text-gray-700 mb-2'
-                  >
-                    Service Needed *
-                  </label>
-                  <select
-                    id='service'
-                    name='service'
-                    required
-                    aria-required='true'
-                    aria-describedby='service-error'
-                    className='w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500'
-                  >
-                    <option value=''>Select a service</option>
-                    <option value='buying'>Buying a Home</option>
-                    <option value='selling'>Selling a Home</option>
-                    <option value='investment'>Investment Properties</option>
-                    <option value='valuation'>Home Valuation</option>
-                    <option value='consultation'>General Consultation</option>
-                    <option value='other'>Other</option>
-                  </select>
-                  <div id='service-error' className='sr-only' role='alert'></div>
-                </div>
-
-                <div>
-                  <label
-                    htmlFor='budget'
-                    className='block text-sm font-medium text-gray-700 mb-2'
-                  >
-                    Budget Range
-                  </label>
-                  <select
-                    id='budget'
-                    name='budget'
-                    aria-describedby='budget-help'
-                    className='w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500'
-                  >
-                    <option value=''>Select budget range</option>
-                    <option value='under-300k'>Under $300,000</option>
-                    <option value='300k-500k'>$300,000 - $500,000</option>
-                    <option value='500k-750k'>$500,000 - $750,000</option>
-                    <option value='750k-1m'>$750,000 - $1,000,000</option>
-                    <option value='over-1m'>Over $1,000,000</option>
-                  </select>
-                </div>
-
-                <div>
-                  <label
-                    htmlFor='message'
-                    className='block text-sm font-medium text-gray-700 mb-2'
-                  >
-                    Message *
-                  </label>
-                  <textarea
-                    id='message'
-                    name='message'
-                    rows={6}
-                    required
-                    aria-required='true'
-                    aria-describedby='message-error message-help'
-                    placeholder='Tell me about your real estate goals and how I can help...'
-                    className='w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-500 focus:border-amber-500'
-                  ></textarea>
-                  <div id='message-error' className='sr-only' role='alert'></div>
-                  <div id='message-help' className='text-sm text-gray-500 mt-1'>Please provide details about your real estate needs</div>
-                </div>
-
-                <div className='text-center'>
-                  <button
-                    type='submit'
-                    className='bg-amber-600 text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-amber-700 transition-colors duration-200 shadow-lg focus:outline-none focus:ring-2 focus:ring-amber-500 focus:ring-offset-2 min-h-[44px] w-full sm:w-auto'
-                    aria-describedby='submit-help'
-                  >
-                    Send Message
-                  </button>
-                  <div id='submit-help' className='text-sm text-gray-500 mt-2'>Form will be submitted securely</div>
-                </div>
-              </form>
-            </div>
+            <LeadCaptureForm
+              title={"Book a consultation"}
+              subtitle={"Choose a time with Dr. Jan Duffy. Call or text (702) 500-1955 anytime."}
+              intent='market'
+            />
           </div>
         </div>
       </section>
@@ -311,7 +159,7 @@ export default function ContactPage() {
                 </h3>
                 <div className='space-y-4'>
                   <div className='flex items-start'>
-                    <IconSymbol symbol='📍' className='text-amber-600 mr-4 mt-1 h-5 w-5' ariaLabel='Location icon' />
+                    <IconSymbol symbol='📍' className='text-[#8f3d2c] mr-4 mt-1 h-5 w-5' ariaLabel='Location icon' />
                     <div>
                       <p className='font-semibold text-gray-900'>
                         Dr. Jan Duffy Real Estate
@@ -324,7 +172,7 @@ export default function ContactPage() {
                   </div>
 
                   <div className='flex items-start'>
-                    <IconSymbol symbol='⏱️' className='text-amber-600 mr-4 mt-1 h-5 w-5' ariaLabel='Clock icon' />
+                    <IconSymbol symbol='⏱️' className='text-[#8f3d2c] mr-4 mt-1 h-5 w-5' ariaLabel='Clock icon' />
                     <div>
                       <p className='font-semibold text-gray-900'>
                         Office Hours
@@ -341,7 +189,7 @@ export default function ContactPage() {
 
                   <div className='flex items-start'>
                   <Image
-                    src='https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=24&h=24&q=80'
+                    src='/images/dr-jan-duffy-brand-seal.png'
                     alt='Phone icon for office contact information'
                     width={24}
                     height={24}
@@ -384,7 +232,7 @@ export default function ContactPage() {
             <div className='relative'>
               <div className='relative w-full h-96 rounded-2xl overflow-hidden shadow-2xl'>
                 <Image
-                  src='https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1973&q=80'
+                  src='/images/sections/henderson-home.jpg'
                   alt='Modern Las Vegas office building where Dr. Jan Duffy provides real estate services'
                   fill
                   style={{ objectFit: 'cover' }}
@@ -409,7 +257,7 @@ export default function ContactPage() {
 
           <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8'>
             <div className='text-center'>
-              <div className='w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-4'>
+              <div className='w-16 h-16 bg-[#f4efe6] rounded-full flex items-center justify-center mx-auto mb-4'>
                 <IconSymbol symbol='🏘️' className='text-2xl text-blue-600' ariaLabel='Neighborhood icon' />
               </div>
               <h3 className='text-xl font-bold text-gray-900 mb-2'>
@@ -419,9 +267,9 @@ export default function ContactPage() {
             </div>
 
             <div className='text-center'>
-              <div className='w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-4'>
+              <div className='w-16 h-16 bg-[#f4efe6] rounded-full flex items-center justify-center mx-auto mb-4'>
                 <Image
-                  src='https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=32&h=32&q=80'
+                  src='/images/sections/henderson-home.jpg'
                   alt='Residence in Henderson, Nevada'
                   width={32}
                   height={32}
@@ -435,7 +283,7 @@ export default function ContactPage() {
             </div>
 
             <div className='text-center'>
-              <div className='w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-4'>
+              <div className='w-16 h-16 bg-[#f4efe6] rounded-full flex items-center justify-center mx-auto mb-4'>
                 <IconSymbol symbol='🏢' className='text-2xl text-blue-600' ariaLabel='Commercial icon' />
               </div>
               <h3 className='text-xl font-bold text-gray-900 mb-2'>
@@ -445,7 +293,7 @@ export default function ContactPage() {
             </div>
 
             <div className='text-center'>
-              <div className='w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-4'>
+              <div className='w-16 h-16 bg-[#f4efe6] rounded-full flex items-center justify-center mx-auto mb-4'>
                 <IconSymbol symbol='🏙️' className='text-2xl text-blue-600' ariaLabel='Downtown icon' />
               </div>
               <h3 className='text-xl font-bold text-gray-900 mb-2'>
@@ -455,7 +303,7 @@ export default function ContactPage() {
             </div>
 
             <div className='text-center'>
-              <div className='w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-4'>
+              <div className='w-16 h-16 bg-[#f4efe6] rounded-full flex items-center justify-center mx-auto mb-4'>
                 <IconSymbol symbol='🏡' className='text-2xl text-blue-600' ariaLabel='Suburban icon' />
               </div>
               <h3 className='text-xl font-bold text-gray-900 mb-2'>
@@ -465,7 +313,7 @@ export default function ContactPage() {
             </div>
 
             <div className='text-center'>
-              <div className='w-16 h-16 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-4'>
+              <div className='w-16 h-16 bg-[#f4efe6] rounded-full flex items-center justify-center mx-auto mb-4'>
                 <IconSymbol symbol='🌱' className='text-2xl text-blue-600' ariaLabel='Desert icon' />
               </div>
               <h3 className='text-xl font-bold text-gray-900 mb-2'>
@@ -478,7 +326,7 @@ export default function ContactPage() {
       </section>
 
       {/* Emergency Contact */}
-      <section className='py-20 bg-gradient-to-r from-amber-600 to-yellow-600 text-white'>
+      <section className='py-20 bg-[#1c1612] text-[#f4efe6]'>
         <div className='container text-center'>
           <h2 className='text-3xl lg:text-4xl font-bold mb-6'>
             Need a same-day response?
@@ -500,7 +348,7 @@ export default function ContactPage() {
               className='bg-white text-amber-800 px-8 py-4 rounded-lg font-bold text-lg hover:bg-amber-50 transition-colors duration-200 shadow-lg'
             >
               <Image
-                src='https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=24&h=24&q=80'
+                src='/images/dr-jan-duffy-brand-seal.png'
                 alt='Phone icon for emergency real estate assistance'
                 width={24}
                 height={24}

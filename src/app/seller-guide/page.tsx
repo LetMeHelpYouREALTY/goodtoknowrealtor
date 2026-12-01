@@ -31,8 +31,8 @@ export default function SellerGuidePage() {
 
       {/* Hero Section */}
       <PageHero
-        title='Las Vegas Home Seller Guide'
-        subtitle='Dr. Jan Duffy, Good To Know REALTOR® with Berkshire Hathaway HomeServices Nevada Properties, walks luxury and move-up sellers through pricing, marketing, and Nevada closing steps.'
+        title={"Las Vegas Home Seller Guide"}
+        subtitle={"Dr. Jan Duffy, Good To Know REALTOR® with Berkshire Hathaway HomeServices Nevada Properties, walks luxury and move-up sellers through pricing, marketing, and Nevada closing steps."}
         gradientFromClassName='from-blue-900'
         gradientToClassName='to-blue-800'
       />
@@ -116,9 +116,9 @@ export default function SellerGuidePage() {
                   </p>
                   <ul className="list-disc list-inside text-gray-600 space-y-2">
                     <li>Consider offer price, contingencies, and closing timeline</li>
-                    <li>Evaluate buyer&apos;s financial qualifications</li>
+                    <li>Evaluate buyer's financial qualifications</li>
                     <li>Negotiate terms that work for both parties</li>
-                    <li>Don&apos;t just focus on price - consider all terms</li>
+                    <li>Don't just focus on price - consider all terms</li>
                   </ul>
                 </div>
 

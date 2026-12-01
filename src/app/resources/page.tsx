@@ -153,28 +153,28 @@ export default function ResourcesPage() {
       title: 'Complete Buyer Guide',
       description: 'Everything you need to know about buying a home in Las Vegas',
       href: '/buyer-guide',
-      image: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300&q=80',
+      image: '/images/sections/henderson-home.jpg',
       readTime: '15 min read',
     },
     {
       title: 'Complete Seller Guide',
       description: 'Expert guidance for selling your Las Vegas home',
       href: '/seller-guide',
-      image: 'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300&q=80',
+      image: '/images/sections/henderson-home.jpg',
       readTime: '12 min read',
     },
     {
       title: 'Investment Properties Guide',
       description: 'Build wealth through Las Vegas real estate investment',
       href: '/investing',
-      image: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300&q=80',
+      image: '/images/sections/luxury-interior.jpg',
       readTime: '18 min read',
     },
     {
       title: 'Luxury Properties Guide',
       description: 'Premium real estate services for luxury homes',
       href: '/luxury',
-      image: 'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=300&q=80',
+      image: '/images/sections/las-vegas-valley.jpg',
       readTime: '20 min read',
     },
   ];
@@ -199,8 +199,8 @@ export default function ResourcesPage() {
 
         {/* Hero Section */}
         <PageHero
-          title='Las Vegas Real Estate Resources'
-          subtitle='Comprehensive guides, tools, and insights to help you navigate the Las Vegas real estate market with confidence'
+          title={"Las Vegas Real Estate Resources"}
+          subtitle={"Comprehensive guides, tools, and insights to help you navigate the Las Vegas real estate market with confidence"}
           gradientFromClassName='from-blue-900'
           gradientToClassName='to-indigo-800'
         >
@@ -371,7 +371,7 @@ export default function ResourcesPage() {
               </div>
               <div className="relative">
                 <Image
-                  src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400&q=80"
+                  src="/images/sections/market-desk.jpg"
                   alt="Las Vegas real estate market insights"
                   width={600}
                   height={400}

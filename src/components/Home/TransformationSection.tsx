@@ -48,7 +48,7 @@ const personas: PersonaCard[] = [
       name: 'Sarah & Mike Johnson',
       location: 'Summerlin',
       quote: 'Lost 3 homes to higher offers. Dr. Jan found us an off-market property—first offer accepted, UNDER asking price.',
-      image: 'https://images.unsplash.com/photo-1556157382-97eda2d62296?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&h=150&q=80',
+      image: '/images/sections/las-vegas-valley.jpg',
       rating: 5
     },
     stats: [
@@ -76,7 +76,7 @@ const personas: PersonaCard[] = [
       name: 'Robert & Diane Chen',
       location: 'Henderson',
       quote: "Worried we'd sit on market for months. Dr. Jan's staging and pricing strategy: 8 offers in 6 days, $125K over asking.",
-      image: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&h=150&q=80',
+      image: '/images/sections/las-vegas-valley.jpg',
       rating: 5
     },
     stats: [
@@ -104,7 +104,7 @@ const personas: PersonaCard[] = [
       name: 'Alex Martinez',
       location: 'Las Vegas',
       quote: "Built a $2.3M rental portfolio with Dr. Jan's guidance. Cash flow increased 340% since 2022.",
-      image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&h=150&q=80',
+      image: '/images/sections/las-vegas-valley.jpg',
       rating: 5
     },
     stats: [
@@ -233,7 +233,7 @@ export function TransformationSection() {
         </div>
 
         {/* Master CTA */}
-        <div className='text-center bg-gradient-to-r from-amber-50 to-yellow-50 rounded-2xl p-12'>
+        <div className='text-center bg-[#f4efe6] rounded-2xl p-12'>
           <h3 className='text-2xl md:text-3xl font-bold text-gray-900 mb-4'>
             Ready to Transform Your Real Estate Experience?
           </h3>
