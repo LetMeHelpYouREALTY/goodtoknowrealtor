@@ -67,7 +67,7 @@ export async function GET(request: Request) {
               textTransform: 'uppercase',
             }}
           >
-            Berkshire Hathaway HomeServices Nevada Properties
+            Good To Know REALTOR®
           </div>
         </div>
 

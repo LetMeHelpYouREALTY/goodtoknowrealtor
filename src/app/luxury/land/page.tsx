@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/luxury/land' },
   title: 'Luxury Land & Custom Lots Summerlin & Las Vegas | Dr. Jan Duffy',
   description:
-    'Premium custom-home lots and land investments in Summerlin, Henderson, and Las Vegas with Dr. Jan Duffy, Good To Know REALTOR® at Berkshire Hathaway HomeServices Nevada Properties. 702-500-1955.',
+    'Premium custom-home lots and land investments in Summerlin, Henderson, and Las Vegas with Dr. Jan Duffy, Good To Know REALTOR®. 702-500-1955.',
   keywords: 'luxury land Las Vegas, land for sale, premium lots, custom home sites, investment land, Las Vegas land',
   openGraph: {
     title: 'Luxury Land & Custom Lots Las Vegas | Dr. Jan Duffy',

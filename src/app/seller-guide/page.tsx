@@ -7,13 +7,13 @@ import { generatePageMetadata } from '@/lib/seo';
 export const metadata: Metadata = generatePageMetadata({
   title: 'Las Vegas Home Seller Guide | Luxury Listings | Dr. Jan Duffy',
   description:
-    'Seller guide for Las Vegas, Summerlin, and Henderson from Dr. Jan Duffy, Good To Know REALTOR® at Berkshire Hathaway HomeServices Nevada Properties—pricing, marketing, and closing. 702-500-1955.',
+    'Seller guide for Las Vegas, Summerlin, and Henderson from Dr. Jan Duffy, Good To Know REALTOR®—pricing, marketing, and closing. 702-500-1955.',
   keywords: [
     'Las Vegas seller guide',
     'sell home Summerlin',
     'luxury listing Henderson',
     'Dr. Jan Duffy',
-    'Berkshire Hathaway Nevada Properties',
+    'Las Vegas realtor',
   ],
   url: '/seller-guide',
   image: '/images/seller-guide-og.jpg',
@@ -32,7 +32,7 @@ export default function SellerGuidePage() {
       {/* Hero Section */}
       <PageHero
         title={"Las Vegas Home Seller Guide"}
-        subtitle={"Dr. Jan Duffy, Good To Know REALTOR® with Berkshire Hathaway HomeServices Nevada Properties, walks luxury and move-up sellers through pricing, marketing, and Nevada closing steps."}
+        subtitle={"Dr. Jan Duffy, Good To Know REALTOR®, walks luxury and move-up sellers through pricing, marketing, and Nevada closing steps."}
         gradientFromClassName='from-blue-900'
         gradientToClassName='to-blue-800'
       />
@@ -81,7 +81,7 @@ export default function SellerGuidePage() {
 
                 {/* Step 3 */}
                 <div className="border-l-4 border-blue-600 pl-6">
-                  <h2 className="text-2xl font-bold text-gray-900 mb-4">Why List with Dr. Jan Duffy at BHHS Nevada Properties?</h2>
+                  <h2 className="text-2xl font-bold text-gray-900 mb-4">Why List with Dr. Jan Duffy at?</h2>
                   <p className="text-gray-600 mb-4">
                     A local listing agent should bring marketing, negotiation discipline, and brokerage reach—see{' '}
                     <Link href="/why-list-with-us" className="text-blue-700 font-semibold hover:text-blue-800">why sellers choose this team</Link>.

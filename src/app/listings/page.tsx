@@ -20,13 +20,13 @@ declare global {
 export const metadata: Metadata = generatePageMetadata({
   title: 'Luxury Las Vegas Listings | Summerlin & Henderson Homes',
   description:
-    'Search homes for sale with Dr. Jan Duffy, Good To Know REALTOR® at Berkshire Hathaway HomeServices Nevada Properties. Luxury homes for sale across Summerlin, Henderson, Green Valley, and Las Vegas. Call or text 702-500-1955.',
+    'Search homes for sale with Dr. Jan Duffy, Good To Know REALTOR®. Luxury homes for sale across Summerlin, Henderson, Green Valley, and Las Vegas. Call or text 702-500-1955.',
   keywords: [
     'luxury homes for sale Las Vegas',
     'homes for sale Summerlin',
     'Henderson listings',
     'Dr. Jan Duffy',
-    'Berkshire Hathaway Nevada Properties',
+    'Las Vegas realtor',
   ],
   url: '/listings',
   image: '/images/las-vegas-listings-og.jpg',
@@ -108,7 +108,7 @@ export default function ListingsPage() {
       {/* Hero Section */}
       <PageHero
         title={"Luxury Las Vegas Listings & Search"}
-        subtitle={"Dr. Jan Duffy, Good To Know REALTOR® with Berkshire Hathaway HomeServices Nevada Properties, connects you to live homes for sale—from Summerlin estates to Henderson golf homes—with local context on every tour. Call or text 702-500-1955."}
+        subtitle={"Dr. Jan Duffy, Good To Know REALTOR®, connects you to live homes for sale—from Summerlin estates to Henderson golf homes—with local context on every tour. Call or text 702-500-1955."}
         backgroundImageUrl='/images/sections/summerlin-estate.jpg'
         gradientFromClassName='from-amber-900'
         gradientToClassName='to-amber-800'

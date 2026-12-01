@@ -21,7 +21,7 @@ const FAQ_ITEMS: { question: string; answer: string }[] = [
   {
     question: 'What makes you different from other real estate agents?',
     answer:
-      'The work is priced and negotiated by street, not by a lifestyle slogan. Dr. Jan Duffy has 20+ years and $127M+ in closed volume with Berkshire Hathaway HomeServices Nevada Properties.',
+      'The work is priced and negotiated by street, not by a lifestyle slogan. Dr. Jan Duffy has 20+ years and $127M+ in closed volume across Las Vegas, Summerlin, and Henderson.',
   },
   {
     question: 'Can you help with investment properties?',

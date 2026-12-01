@@ -7,12 +7,12 @@ import { PageHero } from '@/components/ui/PageHero';
 export const metadata: Metadata = generatePageMetadata({
   title: 'Client Reviews & Testimonials | Dr. Jan Duffy Las Vegas',
   description:
-    'Buyer and seller stories from Summerlin, Henderson, and Las Vegas with Dr. Jan Duffy, Good To Know REALTOR® at Berkshire Hathaway HomeServices Nevada Properties. 702-500-1955.',
+    'Buyer and seller stories from Summerlin, Henderson, and Las Vegas with Dr. Jan Duffy, Good To Know REALTOR®. 702-500-1955.',
   keywords: [
     'Dr. Jan Duffy reviews',
     'Las Vegas realtor testimonials',
     'Summerlin Henderson agent reviews',
-    'Berkshire Hathaway Nevada Properties',
+    'Las Vegas realtor',
   ],
   url: '/testimonials',
   image: '/images/testimonials-og.jpg',

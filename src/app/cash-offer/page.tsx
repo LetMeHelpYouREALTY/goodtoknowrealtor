@@ -8,7 +8,7 @@ import { PageHero } from '@/components/ui/PageHero';
 export const metadata: Metadata = generatePageMetadata({
   title: 'Las Vegas Home Cash Offer Program | Dr. Jan Duffy',
   description:
-    'Fast cash-offer guidance for Las Vegas, Summerlin, and Henderson sellers from Dr. Jan Duffy, Good To Know REALTOR® at Berkshire Hathaway HomeServices Nevada Properties. No obligation consult. 702-500-1955.',
+    'Fast cash-offer guidance for Las Vegas, Summerlin, and Henderson sellers from Dr. Jan Duffy, Good To Know REALTOR®. No obligation consult. 702-500-1955.',
   keywords: ['cash offer', 'sell home fast', 'Las Vegas real estate', 'Dr. Jan Duffy', 'quick home sale'],
   url: '/cash-offer',
   image: '/images/cash-offer-og.jpg',

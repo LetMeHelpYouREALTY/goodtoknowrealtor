@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/luxury/investment' },
   title: 'Luxury Investment Homes Las Vegas | Dr. Jan Duffy',
   description:
-    'High-end rentals, short-term, and appreciation plays in Las Vegas with Dr. Jan Duffy, Good To Know REALTOR® at Berkshire Hathaway HomeServices Nevada Properties. 702-500-1955.',
+    'High-end rentals, short-term, and appreciation plays in Las Vegas with Dr. Jan Duffy, Good To Know REALTOR®. 702-500-1955.',
   keywords: 'luxury investment properties Las Vegas, rental properties, vacation homes, real estate investment, high-yield properties',
   openGraph: {
     title: 'Luxury Investment Homes Las Vegas | Dr. Jan Duffy',

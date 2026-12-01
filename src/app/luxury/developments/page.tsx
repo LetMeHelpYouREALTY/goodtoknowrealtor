@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/luxury/developments' },
   title: 'Luxury New Construction Las Vegas & Henderson | Dr. Jan Duffy',
   description:
-    'New luxury builds and builder homes for sale in Summerlin, Henderson, and Las Vegas with Dr. Jan Duffy, Good To Know REALTOR® at Berkshire Hathaway HomeServices Nevada Properties. 702-500-1955.',
+    'New luxury builds and builder homes for sale in Summerlin, Henderson, and Las Vegas with Dr. Jan Duffy, Good To Know REALTOR®. 702-500-1955.',
   keywords: 'luxury developments Las Vegas, new construction, master-planned communities, custom homes, luxury developments',
   openGraph: {
     title: 'Luxury New Construction Las Vegas & Henderson | Dr. Jan Duffy',

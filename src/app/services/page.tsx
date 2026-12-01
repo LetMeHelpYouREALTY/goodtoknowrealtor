@@ -75,7 +75,7 @@ export default function ServicesPage() {
         {/* Hero Section */}
         <PageHero
           title={"Las Vegas Real Estate Services for Buyers, Sellers & Investors"}
-          subtitle={"Dr. Jan Duffy, Good To Know REALTOR® with Berkshire Hathaway HomeServices Nevada Properties, coordinates buying, selling, luxury marketing, and investment strategy across Summerlin, Henderson, and the Las Vegas Valley. Call or text 702-500-1955."}
+          subtitle={"Dr. Jan Duffy, Good To Know REALTOR®, coordinates buying, selling, luxury marketing, and investment strategy across Summerlin, Henderson, and the Las Vegas Valley. Call or text 702-500-1955."}
         />
 
         {/* Services Overview */}

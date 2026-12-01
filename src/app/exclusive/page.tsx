@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/exclusive' },
   title: 'Private & Coming-Soon Homes Las Vegas | Dr. Jan Duffy',
   description:
-    'Private and coming-soon home access in Summerlin, Henderson, and Las Vegas luxury corridors with Dr. Jan Duffy, Good To Know REALTOR® at Berkshire Hathaway HomeServices Nevada Properties. 702-500-1955.',
+    'Private and coming-soon home access in Summerlin, Henderson, and Las Vegas luxury corridors with Dr. Jan Duffy, Good To Know REALTOR®. 702-500-1955.',
   keywords:
     'private homes Las Vegas, coming-soon listings Summerlin, luxury private showings, Dr. Jan Duffy, Berkshire Hathaway Nevada Properties',
   openGraph: {

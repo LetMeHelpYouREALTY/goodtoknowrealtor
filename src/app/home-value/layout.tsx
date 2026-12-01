@@ -4,7 +4,7 @@ import { generatePageMetadata } from '@/lib/seo';
 export const metadata: Metadata = generatePageMetadata({
   title: 'Las Vegas Luxury Home Value Estimate | Summerlin & Henderson',
   description:
-    'Instant Las Vegas home value estimate plus broker insight from Dr. Jan Duffy, Good To Know REALTOR® at Berkshire Hathaway HomeServices Nevada Properties. Summerlin, Henderson, and valley-wide. 702-500-1955.',
+    'Instant Las Vegas home value estimate plus pricing insight from Dr. Jan Duffy, Good To Know REALTOR®. Summerlin, Henderson, and valley-wide. 702-500-1955.',
   keywords: [
     'Las Vegas home value',
     'luxury home valuation Summerlin',

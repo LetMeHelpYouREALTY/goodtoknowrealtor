@@ -7,13 +7,13 @@ import { generatePageMetadata } from '@/lib/seo';
 export const metadata: Metadata = generatePageMetadata({
   title: 'Las Vegas Home Buyer Guide | Luxury & First Purchase | Dr. Jan Duffy',
   description:
-    'Answer-first buyer guide for Las Vegas, Summerlin, and Henderson from Dr. Jan Duffy, Good To Know REALTOR® at Berkshire Hathaway HomeServices Nevada Properties. Financing, offers, and closing steps. 702-500-1955.',
+    'Answer-first buyer guide for Las Vegas, Summerlin, and Henderson from Dr. Jan Duffy, Good To Know REALTOR®. Financing, offers, and closing steps. 702-500-1955.',
   keywords: [
     'Las Vegas buyer guide',
     'first-time buyer Henderson',
     'luxury buyer Summerlin',
     'Dr. Jan Duffy',
-    'Berkshire Hathaway Nevada Properties',
+    'Las Vegas realtor',
   ],
   url: '/buyer-guide',
   image: '/images/buyer-guide-og.jpg',
@@ -32,7 +32,7 @@ export default function BuyerGuidePage() {
       {/* Hero Section */}
       <PageHero
         title={"Las Vegas Home Buyer Guide"}
-        subtitle={"Dr. Jan Duffy, Good To Know REALTOR® with Berkshire Hathaway HomeServices Nevada Properties, explains each buying milestone for luxury and first-time purchasers across Las Vegas, Summerlin, and Henderson."}
+        subtitle={"Dr. Jan Duffy, Good To Know REALTOR®, explains each buying milestone for luxury and first-time purchasers across Las Vegas, Summerlin, and Henderson."}
         gradientFromClassName='from-blue-900'
         gradientToClassName='to-blue-800'
       />
@@ -160,7 +160,7 @@ export default function BuyerGuidePage() {
             How Do You Talk with Dr. Jan Duffy About Buying?
           </h2>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
-            Call or text 702-500-1955 or request a consultation—Berkshire Hathaway HomeServices Nevada Properties supports your search from pre-approval through keys.
+            Call or text 702-500-1955 or request a consultation—Dr. Jan Duffy supports your search from pre-approval through keys.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a 

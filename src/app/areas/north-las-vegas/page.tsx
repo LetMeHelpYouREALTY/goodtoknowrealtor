@@ -169,7 +169,7 @@ export default function NorthLasVegasPage() {
               Who helps you buy or sell in North Las Vegas?
             </h2>
             <p className="text-xl mb-8 max-w-3xl mx-auto">
-              Dr. Jan Duffy, Good To Know REALTOR®, negotiates North Las Vegas resale and new-build contracts with Berkshire Hathaway HomeServices Nevada Properties.
+              Dr. Jan Duffy, Good To Know REALTOR®, negotiates North Las Vegas resale and new-build contracts.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a

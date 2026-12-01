@@ -10,13 +10,13 @@ import { IconSymbol, type IconSymbolKey } from '@/components/ui/IconSymbol';
 export const metadata: Metadata = generatePageMetadata({
   title: 'Las Vegas Real Estate Investment Properties | Dr. Jan Duffy',
   description:
-    'Rental, fix-and-flip, and commercial investment guidance from Dr. Jan Duffy, Good To Know REALTOR® at Berkshire Hathaway HomeServices Nevada Properties. ROI analysis across Summerlin, Henderson, and the valley. 702-500-1955.',
+    'Rental, fix-and-flip, and commercial investment guidance from Dr. Jan Duffy, Good To Know REALTOR®. ROI analysis across Summerlin, Henderson, and the valley. 702-500-1955.',
   keywords: [
     'Las Vegas real estate investment',
     'rental properties Las Vegas',
     'investment agent Summerlin',
     'Dr. Jan Duffy',
-    'Berkshire Hathaway Nevada Properties',
+    'Las Vegas realtor',
   ],
   url: '/investing',
   image: '/images/investment-properties-og.jpg',

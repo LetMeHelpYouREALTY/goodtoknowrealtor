@@ -59,9 +59,7 @@ export function LuxuryAuthorityBand({
                   className="font-medium text-[#8f3d2c] underline-offset-2 hover:underline"
                 >
                   (702) 500-1955
-                </a>{' '}
-                · Berkshire Hathaway HomeServices Nevada Properties · License
-                S.0197614.LLC
+                </a>
               </p>
               <div className="mt-6 flex flex-col items-center gap-3 sm:flex-row md:justify-start">
                 <a href="tel:702-500-1955" className="inline-flex bg-[#8f3d2c] px-5 py-3 text-sm font-semibold text-white hover:bg-[#6e2e22]">

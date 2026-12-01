@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/luxury/condos' },
   title: 'Luxury Condos & High-Rises Las Vegas Strip & Valley | Dr. Jan Duffy',
   description:
-    'Las Vegas luxury condos and high-rise residences with Dr. Jan Duffy, Good To Know REALTOR® at Berkshire Hathaway HomeServices Nevada Properties. Strip and valley towers. 702-500-1955.',
+    'Las Vegas luxury condos and high-rise residences with Dr. Jan Duffy, Good To Know REALTOR®. Strip and valley towers. 702-500-1955.',
   keywords: 'luxury condos Las Vegas, high-rise condos, luxury condominiums, Las Vegas condos, premium condos, luxury high-rise',
   openGraph: {
     title: 'Luxury Condos & High-Rises Las Vegas | Dr. Jan Duffy',

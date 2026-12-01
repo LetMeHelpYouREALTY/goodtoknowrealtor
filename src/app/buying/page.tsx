@@ -12,14 +12,14 @@ import { IconSymbol } from '@/components/ui/IconSymbol';
 export const metadata: Metadata = generatePageMetadata({
   title: 'Buy Luxury Homes in Las Vegas, Summerlin & Henderson | Dr. Jan Duffy',
   description:
-    'Dr. Jan Duffy, Good To Know REALTOR® at Berkshire Hathaway HomeServices Nevada Properties, helps buyers secure luxury and move-up homes across Las Vegas. Private home access, negotiation, and local expertise. Call or text 702-500-1955.',
+    'Dr. Jan Duffy, Good To Know REALTOR®, helps buyers secure luxury and move-up homes across Las Vegas. Private home access, negotiation, and local expertise. Call or text 702-500-1955.',
   keywords: [
     'luxury home buyer Las Vegas',
     'buy homes Summerlin',
     'Henderson buyer agent',
     'private Las Vegas',
     'Dr. Jan Duffy',
-    'Berkshire Hathaway Nevada Properties',
+    'Las Vegas realtor',
   ],
   url: '/buying',
   image: '/images/buying-las-vegas-homes-og.jpg',
@@ -38,7 +38,7 @@ export default function BuyingPage() {
       {/* Hero Section */}
       <PageHero
         title={"Luxury Home Buying in Las Vegas, Summerlin & Henderson"}
-        subtitle={"Dr. Jan Duffy, Good To Know REALTOR® with Berkshire Hathaway HomeServices Nevada Properties, guides buyers from search through closing—with home search tools, private-home insight, and calm negotiation. Call or text 702-500-1955."}
+        subtitle={"Dr. Jan Duffy, Good To Know REALTOR®, guides buyers from search through closing—with home search tools, private-home insight, and calm negotiation. Call or text 702-500-1955."}
         gradientFromClassName='from-amber-600'
         gradientToClassName='to-yellow-600'
       >
@@ -486,7 +486,7 @@ export default function BuyingPage() {
                   Can You Tour Homes Before They Hit public home listings?
                 </h2>
                 <p className='text-lg text-gray-700'>
-                  Strong Las Vegas listings often receive interest early. Through Berkshire Hathaway HomeServices Nevada Properties and Dr. Jan Duffy's network, qualified buyers may preview private and coming-soon homes when sellers allow.
+                  Strong Las Vegas listings often receive interest early. Through and Dr. Jan Duffy's network, qualified buyers may preview private and coming-soon homes when sellers allow.
                 </p>
               </div>
               <div className='grid grid-cols-1 md:grid-cols-2 gap-6 mb-8'>

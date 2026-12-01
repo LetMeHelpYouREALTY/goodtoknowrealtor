@@ -45,7 +45,7 @@ export default function AboutPage() {
       {/* Hero Section */}
       <PageHero
         title={"About Dr. Jan Duffy — Las Vegas luxury REALTOR®"}
-        subtitle={"Good To Know REALTOR® with Berkshire Hathaway HomeServices Nevada Properties. Twenty years, $127M+ in sales, and neighborhood-level strategy across Summerlin, Henderson, and Las Vegas."}
+        subtitle={"Good To Know REALTOR®. Twenty years, $127M+ in sales, and neighborhood-level strategy across Summerlin, Henderson, and Las Vegas."}
       />
 
       {/* About Section */}
@@ -57,7 +57,7 @@ export default function AboutPage() {
                 Who is Dr. Jan Duffy?
               </h2>
               <p className='text-xl text-gray-600 leading-relaxed'>
-                She is a Las Vegas luxury REALTOR® (License S.0197614.LLC) who pairs doctoral-level market research with white-glove negotiation for buyers, sellers, and investors across the valley.
+                She is a Las Vegas luxury REALTOR® who pairs doctoral-level market research with white-glove negotiation for buyers, sellers, and investors across the valley.
               </p>
             </div>
 
@@ -100,7 +100,7 @@ export default function AboutPage() {
               What experience does Dr. Jan Duffy bring?
             </h2>
             <p className='text-xl text-gray-600 max-w-3xl mx-auto'>
-              Twenty-plus years in Las Vegas, CRS and luxury credentials, and $127M+ in closed volume backed by Berkshire Hathaway HomeServices Nevada Properties.
+              Twenty-plus years in Las Vegas, CRS and luxury credentials, and $127M+ in closed volume backed by.
             </p>
           </div>
 

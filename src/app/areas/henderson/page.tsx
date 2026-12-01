@@ -150,7 +150,7 @@ export default function HendersonPage() {
             Who represents buyers and sellers in Henderson?
           </h2>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
-            Dr. Jan Duffy, Good To Know REALTOR®, negotiates across Henderson villages with Berkshire Hathaway HomeServices Nevada Properties representation.
+            Dr. Jan Duffy, Good To Know REALTOR®, negotiates across Henderson villages representation.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a 

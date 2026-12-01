@@ -98,7 +98,7 @@ export function generateNeighborhoodMetadata(name: string, slug: string): Metada
   const corridor = getNeighborhoodCorridor(name);
   // Pass a short title — generatePageMetadata appends SEO_CONFIG.siteName once.
   const title = `${name} Real Estate`;
-  const description = `Homes and luxury listings for sale in ${name}, ${corridor}. Dr. Jan Duffy, Berkshire Hathaway HomeServices Nevada Properties, helps you search homes, understand pricing, and buy or sell with clear next steps. Call/text 702-500-1955.`;
+  const description = `Homes and luxury listings for sale in ${name}, ${corridor}. Dr. Jan Duffy helps you search homes, understand pricing, and buy or sell with clear next steps. Call/text 702-500-1955.`;
 
   return generatePageMetadata({
     title,
@@ -109,7 +109,7 @@ export function generateNeighborhoodMetadata(name: string, slug: string): Metada
       `${name}`,
       `${corridor} luxury homes`,
       'Dr. Jan Duffy',
-      'Berkshire Hathaway HomeServices Nevada Properties',
+      'Las Vegas realtor',
     ],
     url: `/areas/${slug}`,
   });
@@ -147,7 +147,7 @@ export function getNeighborhoodSections(name: string): NeighborhoodSection[] {
     },
     {
       heading: `Who represents buyers and sellers in ${name}?`,
-      answer: `Dr. Jan Duffy, Good To Know REALTOR® (License S.0197614.LLC), with Berkshire Hathaway HomeServices Nevada Properties, guides luxury and home sales in ${name} and across Las Vegas and Henderson. Call or text 702-500-1955 for a pricing conversation or showing plan.`,
+      answer: `Dr. Jan Duffy, Good To Know REALTOR®, guides luxury and home sales in ${name} and across Las Vegas and Henderson. Call or text 702-500-1955 for a pricing conversation or showing plan.`,
     },
     {
       heading: `What should you know about the ${name} housing market?`,

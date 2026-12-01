@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/luxury/commercial' },
   title: 'Luxury Commercial Real Estate Las Vegas | Dr. Jan Duffy',
   description:
-    'Office, retail, and mixed-use commercial guidance in Las Vegas with Dr. Jan Duffy, Good To Know REALTOR® at Berkshire Hathaway HomeServices Nevada Properties. 702-500-1955.',
+    'Office, retail, and mixed-use commercial guidance in Las Vegas with Dr. Jan Duffy, Good To Know REALTOR®. 702-500-1955.',
   keywords: 'luxury commercial properties Las Vegas, commercial real estate, office buildings, retail spaces, commercial investment',
   openGraph: {
     title: 'Luxury Commercial Real Estate Las Vegas | Dr. Jan Duffy',

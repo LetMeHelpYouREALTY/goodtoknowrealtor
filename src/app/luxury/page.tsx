@@ -12,14 +12,14 @@ import { IconSymbol } from '@/components/ui/IconSymbol';
 export const metadata: Metadata = generatePageMetadata({
   title: 'Luxury Homes Las Vegas, Summerlin & Henderson | Dr. Jan Duffy',
   description:
-    'Luxury estates, golf homes, and high-rise residences with Dr. Jan Duffy, Good To Know REALTOR® at Berkshire Hathaway HomeServices Nevada Properties. Summerlin, Henderson, Lake Las Vegas. 702-500-1955.',
+    'Luxury estates, golf homes, and high-rise residences with Dr. Jan Duffy, Good To Know REALTOR®. Summerlin, Henderson, Lake Las Vegas. 702-500-1955.',
   keywords: [
     'luxury homes Las Vegas',
     'Summerlin luxury real estate',
     'Henderson estates',
     'Lake Las Vegas homes',
     'Dr. Jan Duffy',
-    'Berkshire Hathaway Nevada Properties',
+    'Las Vegas realtor',
   ],
   url: '/luxury',
   image: '/images/luxury-real-estate-og.jpg',
@@ -122,7 +122,7 @@ export default function LuxuryPage() {
         {/* Hero Section */}
         <PageHero
           title={"Luxury Real Estate in Las Vegas, Summerlin & Henderson"}
-          subtitle={"Dr. Jan Duffy, Good To Know REALTOR® with Berkshire Hathaway HomeServices Nevada Properties, guides discreet buyers and sellers through premier golf, guard-gated, and Strip-adjacent homes for sale. Call or text 702-500-1955."}
+          subtitle={"Dr. Jan Duffy, Good To Know REALTOR®, guides discreet buyers and sellers through premier golf, guard-gated, and Strip-adjacent homes for sale. Call or text 702-500-1955."}
           gradientFromClassName='from-amber-900'
           gradientToClassName='to-amber-800'
           backgroundImageUrl='/images/sections/luxury-interior.jpg'
@@ -150,7 +150,7 @@ export default function LuxuryPage() {
                 Why Work With Dr. Jan Duffy on Luxury Closings?
               </h2>
               <p className="text-xl text-gray-600 leading-relaxed">
-                High-net-worth transactions demand discretion, accurate recent sales, and careful contracts—services delivered through BHHS Nevada Properties and decades of valley luxury sales.
+                High-net-worth transactions demand discretion, accurate recent sales, and careful contracts—services delivered through and decades of valley luxury sales.
               </p>
             </div>
 

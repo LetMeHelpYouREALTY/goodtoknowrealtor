@@ -18,8 +18,9 @@ export type PageHeroProps = {
 };
 
 /**
- * Sitewide page masthead: one H1, NAP-friendly subtitle, agent seal,
- * then RealScout office listings under the hero.
+ * Sitewide page masthead: one H1, consumer subtitle, agent seal,
+ * then homes-for-sale listings under the hero.
+ * Brokerage + license + address stay in the footer only.
  */
 export function PageHero({
   title,
@@ -53,7 +54,7 @@ export function PageHero({
                 {title}
               </h1>
               {subtitle ? (
-                <p className="mt-5 max-w-2xl text-lg leading-relaxed text-[#3f3832]">
+                <p className="mt-5 max-w-2xl text-lg leading-relaxed text-[#3f3832]" data-speakable>
                   {subtitle}
                 </p>
               ) : null}
@@ -62,8 +63,6 @@ export function PageHero({
                 <a href="tel:702-500-1955" className="font-semibold text-[#8f3d2c] underline-offset-2 hover:underline">
                   (702) 500-1955
                 </a>
-                {' '}
-                · Berkshire Hathaway HomeServices Nevada Properties · License S.0197614.LLC
               </p>
               {children ? (
                 <div className="mt-8 flex flex-col items-start gap-3 sm:flex-row sm:items-center">

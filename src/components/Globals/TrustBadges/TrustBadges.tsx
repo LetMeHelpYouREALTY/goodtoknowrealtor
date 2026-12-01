@@ -41,10 +41,10 @@ const trustBadges: TrustBadge[] = [
   },
   {
     id: '5',
-    title: 'Berkshire Hathaway',
-    description: 'Berkshire Hathaway HomeServices Nevada Properties',
+    title: 'Local market depth',
+    description: 'Street-level pricing across Las Vegas, Summerlin, and Henderson',
     icon: '🏢',
-    verification: 'Official franchise member'
+    verification: '117+ neighborhoods covered'
   },
   {
     id: '6',

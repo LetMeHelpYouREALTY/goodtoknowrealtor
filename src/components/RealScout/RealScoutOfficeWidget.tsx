@@ -67,9 +67,9 @@ export function RealScoutOfficeWidget({
           <h2 className="font-display text-3xl font-semibold text-[#1c1612] lg:text-4xl">
             Homes for sale in Las Vegas
           </h2>
-          <p className="mx-auto mt-3 max-w-3xl text-lg text-[#3f3832]">
-            Browse current homes with Dr. Jan Duffy and Berkshire Hathaway
-            HomeServices Nevada Properties in Summerlin, Henderson, and Las Vegas.
+          <p className="mx-auto mt-3 max-w-3xl text-lg text-[#3f3832]" data-speakable>
+            Browse current homes with Dr. Jan Duffy in Summerlin, Henderson, and Las Vegas.
+            Call or text (702) 500-1955 to tour.
           </p>
         </div>
       ) : (

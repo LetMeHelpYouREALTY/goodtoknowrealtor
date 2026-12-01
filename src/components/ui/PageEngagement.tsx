@@ -2,6 +2,8 @@
 
 import { usePathname } from 'next/navigation';
 import { LuxuryAuthorityBand } from '@/components/ui/LuxuryAuthorityBand';
+import { BuyerSellerFaqBand } from '@/components/seo/BuyerSellerFaqBand';
+import { PageSeoSchemas } from '@/components/seo/PageSeoSchemas';
 import { calendlyIntentForPath } from '@/lib/calendly';
 
 const SKIP_PREFIXES = [
@@ -12,16 +14,21 @@ const SKIP_PREFIXES = [
 ];
 
 /**
- * Sitewide mid-funnel engagement: agent portrait + one Calendly event by route intent.
- * Skips legal / noindex utility pages. Renders once before the footer.
+ * Sitewide mid-funnel engagement: Calendly by intent + AEO FAQ band + WebPage schema.
+ * Brokerage NAP stays in the footer only.
  */
 export function PageEngagement() {
   const pathname = usePathname() || '/';
   if (SKIP_PREFIXES.some((p) => pathname === p || pathname.startsWith(`${p}/`))) {
-    return null;
+    return <PageSeoSchemas />;
   }
 
   const event = calendlyIntentForPath(pathname);
-  // Key by event so the band remounts when intent changes across client navigations.
-  return <LuxuryAuthorityBand key={event} calendlyEvent={event} />;
+  return (
+    <>
+      <PageSeoSchemas />
+      <LuxuryAuthorityBand key={event} calendlyEvent={event} />
+      <BuyerSellerFaqBand intent={event} />
+    </>
+  );
 }

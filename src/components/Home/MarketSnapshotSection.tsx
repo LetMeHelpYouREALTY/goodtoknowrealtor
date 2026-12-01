@@ -20,7 +20,7 @@ export function MarketSnapshotSection() {
             Las Vegas Real Estate Market
           </h2>
           <p className="text-gray-600">
-            Current market data from Berkshire Hathaway HomeServices Nevada Properties
+            Current Las Vegas market snapshot for buyers and sellers
           </p>
         </div>
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 max-w-4xl mx-auto">

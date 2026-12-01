@@ -140,11 +140,8 @@ export function HeroSection() {
                 Book a 15-minute market call
               </Link>
             </div>
-            <p className="mt-6 text-sm text-[#3f3832]">
-              20+ years in the valley. $127M+ closed. License S.0197614.LLC.
-            </p>
-            <p className="mt-1 text-sm text-[#3f3832]">
-              Berkshire Hathaway HomeServices Nevada Properties · Las Vegas, Nevada
+            <p className="mt-6 text-sm text-[#3f3832]" data-speakable>
+              20+ years in the valley. $127M+ closed. Call or text (702) 500-1955.
             </p>
           </div>
 

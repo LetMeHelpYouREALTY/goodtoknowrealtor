@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/luxury/rentals' },
   title: 'Luxury Rentals Las Vegas | Executive & Furnished | Dr. Jan Duffy',
   description:
-    'Executive, furnished, and luxury long-term rentals in Las Vegas with Dr. Jan Duffy, Good To Know REALTOR® at Berkshire Hathaway HomeServices Nevada Properties. Equal opportunity housing. 702-500-1955.',
+    'Executive, furnished, and luxury long-term rentals in Las Vegas with Dr. Jan Duffy, Good To Know REALTOR®. Equal opportunity housing. 702-500-1955.',
   keywords: 'luxury rental properties Las Vegas, vacation rentals, executive housing, premium rentals, luxury rentals',
   openGraph: {
     title: 'Luxury Rentals Las Vegas | Dr. Jan Duffy',

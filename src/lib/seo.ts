@@ -456,6 +456,96 @@ export function generateFAQSchema(faqs: Array<{ question: string; answer: string
   };
 }
 
+/** WebPage + speakable for AEO/GEO (answer engines and AI overviews). */
+export function generateSpeakableWebPageSchema(opts: {
+  title: string;
+  description: string;
+  url: string;
+  speakableCssSelectors?: string[];
+}) {
+  const path = opts.url.startsWith('http') ? opts.url : `${SEO_CONFIG.siteUrl}${opts.url}`;
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: opts.title,
+    description: opts.description,
+    url: path,
+    isPartOf: {
+      '@type': 'WebSite',
+      name: SEO_CONFIG.siteName,
+      url: SEO_CONFIG.siteUrl,
+    },
+    about: {
+      '@type': 'RealEstateAgent',
+      name: 'Dr. Jan Duffy',
+      telephone: SEO_CONFIG.phone,
+    },
+    speakable: {
+      '@type': 'SpeakableSpecification',
+      cssSelector: opts.speakableCssSelectors ?? ['h1', 'h2', '[data-speakable]'],
+    },
+    primaryImageOfPage: {
+      '@type': 'ImageObject',
+      url: `${SEO_CONFIG.siteUrl}${SEO_CONFIG.images.agent}`,
+    },
+  };
+}
+
+/** Default buyer/seller FAQs for sitewide AEO engagement. */
+export const BUYER_SELLER_FAQS = {
+  buyer: [
+    {
+      question: 'How do I start buying a home in Las Vegas?',
+      answer:
+        'Call or text Dr. Jan Duffy at (702) 500-1955, share your budget and must-haves, then search homes for sale in Summerlin, Henderson, or Green Valley and book a short buyer consult to plan showings.',
+    },
+    {
+      question: 'What neighborhoods does Dr. Jan Duffy help buyers with?',
+      answer:
+        'Summerlin, Henderson, Green Valley, North Las Vegas, Downtown Las Vegas, and 100+ valley neighborhoods—matched to commute, home size, and price.',
+    },
+    {
+      question: 'Can I see homes before they are listed publicly?',
+      answer:
+        'Yes. Ask about private and coming-soon homes during a buyer consult. Call or text (702) 500-1955 to join the early-showing list.',
+    },
+  ],
+  seller: [
+    {
+      question: 'How do I know what my Las Vegas home is worth?',
+      answer:
+        'Start with a quick estimate, then book a listing consult with Dr. Jan Duffy for recent nearby sales on your street. Call or text (702) 500-1955.',
+    },
+    {
+      question: 'How long do homes take to sell in Las Vegas?',
+      answer:
+        'It varies by neighborhood and price. Dr. Jan Duffy reviews how long similar homes took to sell and what they closed for before you set a list price.',
+    },
+    {
+      question: 'What happens after I list my home?',
+      answer:
+        'Expect professional photos, targeted marketing, showings, offer review, and negotiation through closing—with one clear contact: Dr. Jan Duffy at (702) 500-1955.',
+    },
+  ],
+  market: [
+    {
+      question: 'Who is Dr. Jan Duffy?',
+      answer:
+        'Dr. Jan Duffy is a Las Vegas Good To Know REALTOR® who helps buyers and sellers in Summerlin, Henderson, and across the valley. Call or text (702) 500-1955.',
+    },
+    {
+      question: 'How can I get a quick market read?',
+      answer:
+        'Book a free 15-minute market strategy call or call (702) 500-1955 with your zip or neighborhood so the first minute is useful.',
+    },
+    {
+      question: 'Where should I look for homes for sale?',
+      answer:
+        'Browse homes for sale on this site, then filter by price, beds, and area—or ask Dr. Jan Duffy for a shortlist that matches your timeline.',
+    },
+  ],
+} as const;
+
 // Generate Review schema for testimonials
 export function generateReviewSchema(reviews: Array<{
   author: string;

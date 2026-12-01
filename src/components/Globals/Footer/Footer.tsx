@@ -20,13 +20,25 @@ export function Footer() {
                 height={48}
                 className='mb-2'
               />
-              <p className='text-sm text-[#3f3832]'>
-                Dr. Jan Duffy, Good To Know REALTOR®
-                <br />
-                Berkshire Hathaway HomeServices Nevada Properties
-                <br />
-                Las Vegas, Nevada · License S.0197614.LLC
-              </p>
+              <div className='text-sm text-[#3f3832]' itemScope itemType='https://schema.org/RealEstateAgent'>
+                <p className='font-semibold text-[#1c1612]' itemProp='name'>
+                  Dr. Jan Duffy, Good To Know REALTOR®
+                </p>
+                <p itemProp='worksFor' itemScope itemType='https://schema.org/Organization'>
+                  <span itemProp='name'>Berkshire Hathaway HomeServices Nevada Properties</span>
+                </p>
+                <p itemProp='address' itemScope itemType='https://schema.org/PostalAddress' className='mt-1'>
+                  <span itemProp='streetAddress'>Las Vegas, Nevada</span>
+                  <span className='sr-only'>, </span>{' '}
+                  <span itemProp='addressLocality'>Las Vegas</span>,{' '}
+                  <span itemProp='addressRegion'>NV</span>{' '}
+                  <span itemProp='postalCode'>89101</span>
+                  <meta itemProp='addressCountry' content='US' />
+                </p>
+                <p className='mt-1'>License S.0197614.LLC</p>
+                <meta itemProp='telephone' content='+17025001955' />
+                <meta itemProp='url' content='https://www.goodtoknowrealtor.com' />
+              </div>
               <div className='mt-4'>
                 <p className='text-sm font-semibold text-[#1c1612] mb-2 uppercase tracking-wider'>Contact</p>
                 <div className='flex flex-col space-y-2'>
@@ -42,6 +54,14 @@ export function Footer() {
                   >
                     Send Text
                   </Link>
+                  <a
+                    href='https://maps.google.com/?q=Las+Vegas,+Nevada+89101'
+                    className='text-sm text-[#1c1612] hover:text-[#8f3d2c] transition-colors min-h-[44px] flex items-center'
+                    target='_blank'
+                    rel='noopener noreferrer'
+                  >
+                    Directions
+                  </a>
                 </div>
               </div>
             </div>

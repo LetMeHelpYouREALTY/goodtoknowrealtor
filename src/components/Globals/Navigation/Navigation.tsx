@@ -156,7 +156,7 @@ const menuItems: MenuItem[] = [
       {
         label: 'Our Story',
         href: '/about',
-        description: 'Expert leadership backed by Berkshire Hathaway HomeServices.',
+        description: 'Meet Dr. Jan Duffy and how she helps Las Vegas buyers and sellers.',
       },
       {
         label: 'Testimonials',

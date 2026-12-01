@@ -137,7 +137,7 @@ export default function DowntownPage() {
             Who guides Downtown Las Vegas buyers and sellers?
           </h2>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
-            Dr. Jan Duffy negotiates urban listings with Berkshire Hathaway HomeServices Nevada Properties and coordinates inspections in historic and high-rise buildings.
+            Dr. Jan Duffy negotiates urban listings and coordinates inspections in historic and high-rise buildings.
           </p>
           <p className="text-lg mb-8">
             <Link href="/listings" className="underline hover:text-blue-100">

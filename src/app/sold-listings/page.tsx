@@ -9,7 +9,7 @@ import { PageHero } from '@/components/ui/PageHero';
 export const metadata: Metadata = generatePageMetadata({
   title: 'Recent Las Vegas Home Sales | Dr. Jan Duffy Sold Listings',
   description:
-    'Representative sold homes in Summerlin, Henderson, Green Valley, and Las Vegas from Dr. Jan Duffy, Good To Know REALTOR® at Berkshire Hathaway HomeServices Nevada Properties. 702-500-1955.',
+    'Representative sold homes in Summerlin, Henderson, Green Valley, and Las Vegas from Dr. Jan Duffy, Good To Know REALTOR®. 702-500-1955.',
   keywords: ['sold listings Las Vegas', 'recent sales', 'Dr. Jan Duffy sales', 'Las Vegas real estate sales', 'success stories'],
   url: '/sold-listings',
   image: '/images/sold-listings-og.jpg',

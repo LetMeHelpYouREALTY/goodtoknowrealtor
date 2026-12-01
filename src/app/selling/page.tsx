@@ -12,13 +12,13 @@ import { IconSymbol } from '@/components/ui/IconSymbol';
 export const metadata: Metadata = generatePageMetadata({
   title: 'Sell Luxury Homes in Las Vegas, Summerlin & Henderson | Dr. Jan Duffy',
   description:
-    'List with Dr. Jan Duffy, Good To Know REALTOR® at Berkshire Hathaway HomeServices Nevada Properties. Discreet luxury marketing, pricing strategy, and negotiation across Las Vegas. Call or text 702-500-1955.',
+    'List with Dr. Jan Duffy, Good To Know REALTOR®. Discreet luxury marketing, pricing strategy, and negotiation across Las Vegas. Call or text 702-500-1955.',
   keywords: [
     'sell luxury home Las Vegas',
     'Summerlin listing agent',
     'Henderson home seller',
     'Dr. Jan Duffy',
-    'Berkshire Hathaway Nevada Properties',
+    'Las Vegas realtor',
   ],
   url: '/selling',
   image: '/images/selling-las-vegas-homes-og.jpg',
@@ -37,7 +37,7 @@ export default function SellingPage() {
       {/* Hero Section */}
       <PageHero
         title={"Sell Luxury Homes in Las Vegas, Summerlin & Henderson"}
-        subtitle={"Dr. Jan Duffy, Good To Know REALTOR® with Berkshire Hathaway HomeServices Nevada Properties, delivers discreet marketing, pricing discipline, and negotiation for luxury and move-up sellers. Call or text 702-500-1955."}
+        subtitle={"Dr. Jan Duffy, Good To Know REALTOR®, delivers discreet marketing, pricing discipline, and negotiation for luxury and move-up sellers. Call or text 702-500-1955."}
         gradientFromClassName='from-amber-600'
         gradientToClassName='to-yellow-600'
       >
@@ -473,7 +473,7 @@ export default function SellingPage() {
                 Why Use Discreet Luxury Marketing in Las Vegas?
               </h2>
               <p className='text-xl text-gray-700 font-medium'>
-                High-value homes often benefit from controlled exposure, professional staging, and qualified buyer outreach—core tools Dr. Jan Duffy uses through Berkshire Hathaway HomeServices Nevada Properties.
+                High-value homes often benefit from controlled exposure, professional staging, and qualified buyer outreach—core tools Dr. Jan Duffy uses.
               </p>
             </div>
             <div className='grid grid-cols-1 md:grid-cols-2 gap-8 mb-12'>
@@ -521,7 +521,7 @@ export default function SellingPage() {
           </h2>
           <p className='text-xl text-white/95 mb-8 max-w-3xl mx-auto font-medium'>
             Book a listing consultation or call <a href='tel:702-500-1955' className='underline font-semibold'>702-500-1955</a> to review pricing, timing, and{' '}
-            <Link href='/why-list-with-us' className='underline font-semibold text-white'>why sellers choose BHHS Nevada Properties</Link>.
+            <Link href='/why-list-with-us' className='underline font-semibold text-white'>why sellers choose</Link>.
           </p>
           <ConsultationCTA variant='white' source='selling-page-cta' />
         </div>

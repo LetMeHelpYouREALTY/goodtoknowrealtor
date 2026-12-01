@@ -52,9 +52,9 @@ export function ServicesSection() {
       link: '/blog',
     },
     {
-      title: 'BHHS Nevada Properties Showcase',
+      title: 'Featured Homes Showcase',
       description:
-        'Explore featured luxury properties and exclusive listings in the Las Vegas area with detailed virtual tours and professional photography.',
+        'Explore featured luxury homes and exclusive listings in the Las Vegas area with detailed virtual tours and professional photography.',
       category: 'Showcase',
       image:
         '/images/sections/luxury-interior.jpg',

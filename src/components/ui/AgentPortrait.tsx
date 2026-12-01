@@ -3,7 +3,7 @@ import Image from 'next/image';
 export const AGENT_HEADSHOT_SRC = '/images/dr-jan-duffy-headshot.png';
 export const AGENT_BRAND_SEAL_SRC = '/images/dr-jan-duffy-brand-seal.png';
 export const AGENT_HEADSHOT_ALT =
-  'Dr. Jan Duffy, Las Vegas REALTOR®, Berkshire Hathaway HomeServices Nevada Properties';
+  'Dr. Jan Duffy, Las Vegas Good To Know REALTOR®';
 
 type AgentPortraitProps = {
   size?: 'sm' | 'md' | 'lg' | 'xl';
@@ -63,9 +63,8 @@ export function AgentPortrait({
             Dr. Jan Duffy
           </p>
           <p className="text-sm text-[#3f3832]">
-            Good To Know REALTOR® · BHHS Nevada Properties
+            Good To Know REALTOR® · Las Vegas · Summerlin · Henderson
           </p>
-          <p className="text-xs text-[#3f3832]">License S.0197614.LLC</p>
         </figcaption>
       ) : null}
     </figure>

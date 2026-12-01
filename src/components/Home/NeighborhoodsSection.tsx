@@ -81,7 +81,7 @@ export function NeighborhoodsSection() {
             Las Vegas Neighborhoods We Serve
           </h2>
           <p className='text-lg text-gray-600 max-w-2xl mx-auto'>
-            Berkshire Hathaway HomeServices Nevada Properties covers all of Southern Nevada
+            Dr. Jan Duffy covers homes across Las Vegas, Summerlin, Henderson, and Southern Nevada
           </p>
         </div>
 

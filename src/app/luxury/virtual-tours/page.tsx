@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/luxury/virtual-tours' },
   title: 'Luxury Home Virtual Tours Las Vegas | Dr. Jan Duffy',
   description:
-    '3D and video walkthroughs for Las Vegas luxury listings with Dr. Jan Duffy, Good To Know REALTOR® at Berkshire Hathaway HomeServices Nevada Properties. 702-500-1955.',
+    '3D and video walkthroughs for Las Vegas luxury listings with Dr. Jan Duffy, Good To Know REALTOR®. 702-500-1955.',
   keywords: 'luxury virtual tours Las Vegas, 360 property tours, virtual walkthroughs, interactive property tours, luxury home tours',
   openGraph: {
     title: 'Luxury Home Virtual Tours Las Vegas | Dr. Jan Duffy',

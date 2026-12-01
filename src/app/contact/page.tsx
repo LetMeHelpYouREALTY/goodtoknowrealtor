@@ -35,7 +35,7 @@ export default function ContactPage() {
       {/* Hero Section */}
       <PageHero
         title={"Contact Dr. Jan Duffy — Las Vegas luxury REALTOR®"}
-        subtitle={"Call or text 702-500-1955 for Berkshire Hathaway HomeServices Nevada Properties representation across Summerlin, Henderson, and Las Vegas. License S.0197614.LLC."}
+        subtitle={"Call or text 702-500-1955 for representation across Summerlin, Henderson, and Las Vegas.."}
       />
 
       {/* Contact Methods */}
@@ -147,7 +147,7 @@ export default function ContactPage() {
               Where is Dr. Jan Duffy based?
             </h2>
             <p className='text-xl text-gray-600 max-w-3xl mx-auto'>
-              Las Vegas, Nevada—serving the full valley with Berkshire Hathaway HomeServices Nevada Properties and in-person meetings by appointment.
+              Las Vegas, Nevada—serving the full valley and in-person meetings by appointment.
             </p>
           </div>
 

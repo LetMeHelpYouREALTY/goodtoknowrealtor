@@ -9,12 +9,12 @@ import { IconSymbol } from '@/components/ui/IconSymbol';
 export const metadata: Metadata = generatePageMetadata({
   title: 'Las Vegas Real Estate Market Insights & Trends | Dr. Jan Duffy',
   description:
-    'Las Vegas, Summerlin, and Henderson market trends, homes for sale, and pricing context from Dr. Jan Duffy, Good To Know REALTOR® at Berkshire Hathaway HomeServices Nevada Properties. 702-500-1955.',
+    'Las Vegas, Summerlin, and Henderson market trends, homes for sale, and pricing context from Dr. Jan Duffy, Good To Know REALTOR®. 702-500-1955.',
   keywords: [
     'Las Vegas real estate market trends',
     'Summerlin Henderson market data',
     'Dr. Jan Duffy market report',
-    'Berkshire Hathaway Nevada Properties',
+    'Las Vegas realtor',
   ],
   url: '/market-insights',
   image: '/images/las-vegas-market-insights-og.jpg',
