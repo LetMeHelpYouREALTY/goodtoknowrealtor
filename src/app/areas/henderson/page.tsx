@@ -38,7 +38,7 @@ export default function HendersonPage() {
       {/* Hero Section */}
       <PageHero
         title={"Henderson Real Estate"}
-        subtitle="Henderson spans master-planned villages, lakefront enclaves, and executive housing south of the Strip—Dr. Jan Duffy aligns MLS search with your commute and amenity priorities. 702-500-1955."
+        subtitle="Henderson spans master-planned villages, lakefront enclaves, and executive housing south of the Strip—Dr. Jan Duffy helps you match homes to your commute and must-haves. 702-500-1955."
         gradientFromClassName='from-blue-900'
         gradientToClassName='to-blue-800'
       >
@@ -65,7 +65,7 @@ export default function HendersonPage() {
                 How do you search Henderson MLS listings?
               </h2>
               <p className="text-xl text-gray-600">
-                Narrow Henderson and Green Valley inventory by price, square footage, beds, and baths with the MLS search below.
+                Narrow Henderson and Green Valley homes by price, size, beds, and baths with the search below.
               </p>
             </div>
             

@@ -30,7 +30,7 @@ Dr. Jan Duffy (never "Janet") is a Nevada-licensed REALTOR®. Primary CTA: Call 
 
 ## Services & listings
 
-- [Listings](${baseUrl}/listings): Full MLS search for Las Vegas Valley homes
+- [Listings](${baseUrl}/listings): Search homes for sale across the Las Vegas Valley
 - [Luxury](${baseUrl}/luxury): Luxury and concierge real estate services
 - [Services](${baseUrl}/services): Buying, selling, valuation, and consulting
 - [Home value](${baseUrl}/home-value): Instant valuation and equity tools

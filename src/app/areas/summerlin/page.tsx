@@ -39,7 +39,7 @@ export default function SummerlinPage() {
       {/* Hero Section */}
       <PageHero
         title={"Summerlin Real Estate"}
-        subtitle="Summerlin master-planned communities span 22,000+ acres of luxury estates, golf, and Red Rock views—Dr. Jan Duffy delivers MLS-backed search and negotiation across every village. Call/text 702-500-1955."
+        subtitle="Summerlin master-planned communities span 22,000+ acres of luxury estates, golf, and Red Rock views—Dr. Jan Duffy helps you search homes and negotiate across every village. Call/text 702-500-1955."
         gradientFromClassName='from-blue-900'
         gradientToClassName='to-blue-800'
       >

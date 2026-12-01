@@ -60,7 +60,7 @@ export function RealScoutOfficeWidget({
     <section
       ref={sectionRef}
       className={`realscout-office-band border-y border-[#1c1612]/15 bg-[#f4efe6] ${className}`}
-      aria-label="Office property listings"
+      aria-label="Homes for sale in Las Vegas"
     >
       {!compact ? (
         <div className="container mx-auto px-4 py-10 text-left sm:px-6 sm:text-center">
@@ -68,11 +68,20 @@ export function RealScoutOfficeWidget({
             Homes for sale in Las Vegas
           </h2>
           <p className="mx-auto mt-3 max-w-3xl text-lg text-[#3f3832]">
-            Active MLS listings from Dr. Jan Duffy and Berkshire Hathaway
+            Browse current homes with Dr. Jan Duffy and Berkshire Hathaway
             HomeServices Nevada Properties in Summerlin, Henderson, and Las Vegas.
           </p>
         </div>
-      ) : null}
+      ) : (
+        <div className="container mx-auto px-4 pb-2 pt-8 sm:px-6">
+          <h2 className="font-display text-2xl font-semibold text-[#1c1612] sm:text-3xl">
+            Homes for sale right now
+          </h2>
+          <p className="mt-2 max-w-2xl text-sm text-[#3f3832]">
+            Tap a home for photos, price, and details—or call/text (702) 500-1955 to tour.
+          </p>
+        </div>
+      )}
 
       <div className="realscout-office-widget-shell w-full px-0">
         <style
@@ -105,22 +114,22 @@ export function RealScoutOfficeWidget({
             className="flex min-h-[160px] items-center justify-center text-sm text-[#3f3832]"
             aria-hidden="true"
           >
-            Loading office listings…
+            Loading homes for sale…
           </div>
         )}
       </div>
 
-      {!compact ? (
-        <div className="container pb-12 pt-8 text-center">
+      <div className={`container text-center ${compact ? 'pb-10 pt-6' : 'pb-12 pt-8'}`}>
+        {!compact ? (
           <a href="/listings" className="inline-flex bg-[#8f3d2c] px-5 py-3 text-sm font-semibold text-white hover:bg-[#6e2e22]">
-            Browse Las Vegas listings
+            Browse more Las Vegas homes
           </a>
-          <p className="mt-4 text-xs text-[#3f3832]">
-            MLS data courtesy of RealScout. Information deemed reliable but not
-            guaranteed.
-          </p>
-        </div>
-      ) : null}
+        ) : null}
+        <p className={`text-xs text-[#3f3832] ${compact ? '' : 'mt-4'}`}>
+          Listing information from the MLS. Details are believed accurate but not
+          guaranteed. Equal housing opportunity.
+        </p>
+      </div>
     </section>
   );
 }

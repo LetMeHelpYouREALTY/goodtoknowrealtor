@@ -88,7 +88,7 @@ export default function ExclusivePage() {
                 Search Exclusive Las Vegas Properties
               </h2>
               <p className='text-xl text-gray-600 max-w-3xl mx-auto'>
-                Use our advanced search tool to find properties that match your 
+                Search homes by price, beds, and area to find matches for your 
                 exclusive criteria and preferences.
               </p>
             </div>

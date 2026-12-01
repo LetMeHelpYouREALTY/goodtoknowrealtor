@@ -45,7 +45,7 @@ export default function BuyerGuidePage() {
               <h2 className="text-3xl font-bold text-gray-900 mb-4">What Steps Should Las Vegas Buyers Follow?</h2>
               <p className="text-lg text-gray-600 mb-8">
                 Work through these milestones in order—pair this guide with live{' '}
-                <Link href="/listings" className="text-blue-700 font-semibold hover:text-blue-800">MLS search</Link> and{' '}
+                <Link href="/listings" className="text-blue-700 font-semibold hover:text-blue-800">homes for sale</Link> and{' '}
                 <Link href="/buying" className="text-blue-700 font-semibold hover:text-blue-800">buyer representation</Link> from Dr. Jan Duffy.
               </p>
               

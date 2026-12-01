@@ -9,7 +9,7 @@ import { EXPERT_NEIGHBORHOODS, nameToSlug } from '@/data/neighborhoods';
 export const metadata: Metadata = generatePageMetadata({
   title: 'Las Vegas & Henderson Communities | Dr. Jan Duffy',
   description:
-    'Browse 117+ Las Vegas Valley neighborhoods with Dr. Jan Duffy, Good To Know REALTOR®. Luxury and resale homes in Summerlin, Henderson, Green Valley, Downtown, and North Las Vegas. MLS search. 702-500-1955.',
+    'Browse 117+ Las Vegas Valley neighborhoods with Dr. Jan Duffy, Good To Know REALTOR®. Luxury and resale homes in Summerlin, Henderson, Green Valley, Downtown, and North Las Vegas. Search homes for sale. 702-500-1955.',
   keywords: [
     'Las Vegas communities',
     'Las Vegas neighborhoods',
@@ -191,7 +191,7 @@ export default function CommunitiesPage() {
                 Where can you browse all 117 expert neighborhoods?
               </h2>
               <p className='text-center text-gray-600 mb-10 max-w-2xl mx-auto'>
-                Each link opens a hyperlocal guide with question-led market copy, MLS search, and RealScout office listings for that exact community name.
+                Each link opens a hyperlocal guide with question-led market copy, live homes for sale for that exact community name.
               </p>
               <div className='flex flex-wrap justify-center gap-x-4 gap-y-2'>
                 {EXPERT_NEIGHBORHOODS.map((name) => (

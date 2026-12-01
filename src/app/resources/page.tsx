@@ -113,7 +113,7 @@ export default function ResourcesPage() {
         },
         {
           title: 'Property Search',
-          description: 'Advanced search tools for Las Vegas properties',
+          description: 'Home search tools for Las Vegas buyers',
           href: '/listings',
           type: 'Tool',
         },
@@ -142,7 +142,7 @@ export default function ResourcesPage() {
     },
     {
       title: 'Property Search',
-      description: 'Advanced search tools for Las Vegas properties',
+      description: 'Home search tools for Las Vegas buyers',
       href: '/listings',
       icon: '🔍',
     },

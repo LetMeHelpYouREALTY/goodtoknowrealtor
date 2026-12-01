@@ -22,7 +22,7 @@ export const SEO_CONFIG = {
     'Berkshire Hathaway HomeServices',
     'Las Vegas property values',
     'Las Vegas market trends',
-    'Las Vegas MLS search',
+    'Las Vegas homes for sale',
     'home value calculator',
     'property search tool',
     'Las Vegas market insights',

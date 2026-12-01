@@ -159,7 +159,7 @@ export default function InteractiveFeaturesPage() {
           <div className="text-center mb-8">
             <h2 className="text-3xl font-bold text-gray-900 mb-4">Advanced Property Search Engine</h2>
             <p className="text-gray-600 max-w-3xl mx-auto leading-relaxed">
-              Find your perfect property with our comprehensive search filters and real-time filtering capabilities. Our advanced search engine analyzes thousands of Las Vegas properties to match your exact criteria.
+              Find your perfect property with our comprehensive search filters and real-time filtering capabilities. Search thousands of Las Vegas homes and filter until the shortlist fits.
             </p>
           </div>
           <div className="bg-white rounded-xl shadow-lg p-8">
@@ -283,8 +283,8 @@ export default function InteractiveFeaturesPage() {
           
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             <div className="text-center">
-              <IconSymbol symbol='🔍' className='mx-auto mb-4 h-8 w-8 text-blue-600' ariaLabel='Advanced search icon' />
-              <h3 className="text-lg font-semibold text-gray-900 mb-2">Advanced Search</h3>
+              <IconSymbol symbol='🔍' className='mx-auto mb-4 h-8 w-8 text-blue-600' ariaLabel='Home search icon' />
+              <h3 className="text-lg font-semibold text-gray-900 mb-2">Home Search</h3>
               <p className="text-gray-600 text-sm">
                 Real-time filtering with comprehensive criteria and instant results
               </p>

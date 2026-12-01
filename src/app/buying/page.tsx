@@ -60,7 +60,7 @@ export default function BuyingPage() {
                 Where Can You Search Las Vegas Luxury Listings?
               </h2>
               <p className='text-xl text-gray-600'>
-                Use live MLS search below for Summerlin, Henderson, Green Valley, and greater Las Vegas—or ask Dr. Jan Duffy for personalized matches and off-market introductions.
+                Search homes below in Summerlin, Henderson, Green Valley, and greater Las Vegas—or ask Dr. Jan Duffy for personalized matches and off-market introductions.
               </p>
             </div>
             <div className='card p-8'>
@@ -284,11 +284,11 @@ export default function BuyingPage() {
                 Property Search
               </h3>
               <p className='text-gray-600 mb-6'>
-                Access the latest Las Vegas listings with advanced search
+                Browse the latest Las Vegas homes for sale
                 filters and market insights.
               </p>
               <ul className='space-y-2 text-gray-600 mb-6'>
-                <li>• Advanced search filters</li>
+                <li>• Filter by price, beds, and area</li>
                 <li>• Price alerts and notifications</li>
                 <li>• Virtual tours and photos</li>
                 <li>• Market value estimates</li>

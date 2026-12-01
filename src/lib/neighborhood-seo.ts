@@ -98,7 +98,7 @@ export function generateNeighborhoodMetadata(name: string, slug: string): Metada
   const corridor = getNeighborhoodCorridor(name);
   // Pass a short title — generatePageMetadata appends SEO_CONFIG.siteName once.
   const title = `${name} Real Estate`;
-  const description = `Homes and luxury listings for sale in ${name}, ${corridor}. Dr. Jan Duffy, Berkshire Hathaway HomeServices Nevada Properties, offers MLS search, pricing insight, and buyer/seller guidance. Call/text 702-500-1955.`;
+  const description = `Homes and luxury listings for sale in ${name}, ${corridor}. Dr. Jan Duffy, Berkshire Hathaway HomeServices Nevada Properties, helps you search homes, understand pricing, and buy or sell with clear next steps. Call/text 702-500-1955.`;
 
   return generatePageMetadata({
     title,
@@ -130,17 +130,17 @@ export function getNeighborhoodSections(name: string): NeighborhoodSection[] {
       heading: `What homes are for sale in ${name}?`,
       answer: `${name} offers a mix of single-family residences, townhomes, and luxury estates across ${corridor}. Inventory spans varied square-footage ranges, floor plans, and HOA or guard-gated communities—plus golf, pool, and mountain-view amenities depending on the street and subdivision.`,
       bullets: [
-        `Detached homes, townhomes, and condominiums on the MLS in ${name}`,
+        `Detached homes, townhomes, and condominiums for sale in ${name}`,
         `Lot sizes and interior square footage vary by subdivision and build year`,
         `Community amenities may include pools, trails, clubhouses, and golf access where applicable`,
         `Commute access to employment centers via I-215, I-515, US-95, and the 215 Beltway`,
       ],
     },
     {
-      heading: `How do you search ${name} MLS listings?`,
-      answer: `Start with live MLS-backed search below Dr. Jan Duffy's office listings on this page, or open the advanced search to filter by price, beds, baths, and property type in ${name} and nearby ${corridor} communities.`,
+      heading: `How do you search homes for sale in ${name}?`,
+      answer: `Start with the homes for sale below, or search by price, beds, baths, and home type in ${name} and nearby ${corridor} communities.`,
       bullets: [
-        'RealScout office listings refresh from the MLS',
+        'Homes for sale update from the local listing service',
         'Filter by price, beds, baths, and property type',
         `Hyperlocal guidance for offers, inspections, and closing in ${name}`,
       ],

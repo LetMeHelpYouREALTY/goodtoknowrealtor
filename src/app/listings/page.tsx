@@ -123,7 +123,7 @@ export default function ListingsPage() {
       </PageHero>
       <TrustBadges />
 
-      {/* RealScout Advanced Search Section */}
+      {/* RealScout Home Search Section */}
       <section id='advanced-search' className='py-20 bg-[#f4efe6]'>
         <div className='container'>
           <div className='max-w-5xl mx-auto'>
@@ -136,7 +136,7 @@ export default function ListingsPage() {
                 How Do You Search Las Vegas Homes for Sale?
               </h2>
               <p className='text-xl text-gray-600 max-w-3xl mx-auto'>
-                Filter RealScout MLS by price, beds, and area—then pair results with{' '}
+                Filter homes by price, beds, and area—then pair results with{' '}
                 <Link href='/luxury' className='text-[#8f3d2c] font-semibold hover:text-amber-800'>luxury collections</Link> or{' '}
                 <Link href='/communities' className='text-[#8f3d2c] font-semibold hover:text-amber-800'>community guides</Link> for neighborhood fit.
               </p>
@@ -397,7 +397,7 @@ export default function ListingsPage() {
         <div className='container'>
           <div className='text-center mb-16'>
             <h2 className='text-3xl lg:text-4xl font-bold text-gray-900 mb-4'>
-              Where Should You Browse Beyond MLS Search?
+              Where Else Should You Look Beyond This Search?
             </h2>
             <p className='text-xl text-gray-600 max-w-3xl mx-auto'>
               Jump to exclusive previews, luxury submarkets, or rental inventory when MLS filters alone do not capture your brief.
@@ -415,7 +415,7 @@ export default function ListingsPage() {
                   Search Properties
                 </h3>
                 <p className='text-gray-600 mb-6'>
-                  Advanced search with filters for price, location, bedrooms,
+                  Search with filters for price, location, bedrooms,
                   and more to find your perfect home.
                 </p>
                 <div className='flex items-center text-[#8f3d2c] font-semibold group-hover:text-[#8f3d2c] transition-colors'>
