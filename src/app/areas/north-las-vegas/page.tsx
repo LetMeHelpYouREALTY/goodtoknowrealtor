@@ -9,6 +9,7 @@ import {
   generatePrimaryAreaSchemas,
   PRIMARY_AREA_DESCRIPTIONS,
 } from '@/lib/primary-areas';
+import { CorridorInsightSections } from '@/components/areas/CorridorInsightSections';
 
 const AREA_NAME = 'North Las Vegas';
 const SLUG = 'north-las-vegas' as const;
@@ -60,7 +61,7 @@ export default function NorthLasVegasPage() {
             View North Las Vegas Listings
           </Link>
           <Link
-            href="/contact"
+            href="#book-buyer"
             className="border-2 border-white text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-white hover:text-blue-800 transition-colors duration-200"
           >
             Get Free Consultation
@@ -138,38 +139,28 @@ export default function NorthLasVegasPage() {
           </div>
         </section>
 
-        {/* Market Stats */}
+        {/* Market guidance — no unverified medians (request live comps) */}
         <section className="py-20 bg-gray-50">
-          <div className="container">
-            <div className="text-center mb-16">
-              <h2 className="text-4xl font-bold text-gray-900 mb-4">
-                How is North Las Vegas pricing trending?
-              </h2>
-              <p className="text-xl text-gray-600">
-                Use the snapshot metrics below and request builder-incentive or resale comps from Dr. Jan Duffy.
-              </p>
-            </div>
-
-            <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
-              <div className="text-center">
-                <div className="text-3xl font-bold text-blue-600 mb-2">$420K</div>
-                <div className="text-gray-600">Median Home Price</div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold text-blue-600 mb-2">32</div>
-                <div className="text-gray-600">Days on Market</div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold text-blue-600 mb-2">195</div>
-                <div className="text-gray-600">Active Listings</div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold text-blue-600 mb-2">97%</div>
-                <div className="text-gray-600">List to Sale Price</div>
-              </div>
-            </div>
+          <div className="container max-w-3xl text-center">
+            <h2 className="text-4xl font-bold text-gray-900 mb-4">
+              What should you know about North Las Vegas pricing today?
+            </h2>
+            <p className="text-xl text-gray-600">
+              Pricing, days on market, and list-to-sale ratios vary by community and whether the home is new construction or resale.
+              Dr. Jan Duffy pulls current MLS comps for your target address—call or text{' '}
+              <a href="tel:702-500-1955" className="font-semibold text-blue-800 underline">
+                702-500-1955
+              </a>{' '}
+              or{' '}
+              <a href="#book-buyer" className="font-semibold text-blue-800 underline">
+                book a buyer consultation
+              </a>
+              .
+            </p>
           </div>
         </section>
+
+        <CorridorInsightSections slug="north-las-vegas" areaName="North Las Vegas" />
 
         {/* CTA Section */}
         <section className="py-20 bg-blue-600 text-white">
@@ -188,7 +179,7 @@ export default function NorthLasVegasPage() {
                 Call (702) 500-1955
               </a>
               <Link
-                href="/contact"
+                href="#book-buyer"
                 className="border-2 border-white text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-white hover:text-blue-600 transition-colors"
               >
                 Schedule Consultation

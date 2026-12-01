@@ -8,6 +8,7 @@ import {
   generatePrimaryAreaMetadata,
   PRIMARY_AREA_DESCRIPTIONS,
 } from '@/lib/primary-areas';
+import { CorridorInsightSections } from '@/components/areas/CorridorInsightSections';
 
 export const metadata: Metadata = generatePrimaryAreaMetadata({
   areaName: 'Downtown Las Vegas',
@@ -39,7 +40,7 @@ export default function DowntownPage() {
           View Downtown Listings
         </a>
         <a 
-          href='/contact' 
+          href='#book-buyer' 
           className='border-2 border-white text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-white hover:text-blue-800 transition-colors duration-200'
         >
           Get Free Consultation
@@ -106,38 +107,28 @@ export default function DowntownPage() {
         </div>
       </section>
 
-      {/* Market Stats */}
+      {/* Market guidance — no unverified medians (request live comps) */}
       <section className="py-20 bg-gray-50">
-        <div className="container">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold text-gray-900 mb-4">
-              How competitive is the Downtown condo market?
-            </h2>
-            <p className="text-xl text-gray-600">
-              Review median pricing and days on market below, then request building-level comps from Dr. Jan Duffy.
-            </p>
-          </div>
-          
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
-            <div className="text-center">
-              <div className="text-3xl font-bold text-blue-600 mb-2">$380K</div>
-              <div className="text-gray-600">Median Condo Price</div>
-            </div>
-            <div className="text-center">
-              <div className="text-3xl font-bold text-blue-600 mb-2">42</div>
-              <div className="text-gray-600">Days on Market</div>
-            </div>
-            <div className="text-center">
-              <div className="text-3xl font-bold text-blue-600 mb-2">85</div>
-              <div className="text-gray-600">Active Listings</div>
-            </div>
-            <div className="text-center">
-              <div className="text-3xl font-bold text-blue-600 mb-2">96%</div>
-              <div className="text-gray-600">List to Sale Price</div>
-            </div>
-          </div>
+        <div className="container max-w-3xl text-center">
+          <h2 className="text-4xl font-bold text-gray-900 mb-4">
+            What should you know about Downtown Las Vegas pricing today?
+          </h2>
+          <p className="text-xl text-gray-600">
+            Pricing, days on market, and list-to-sale ratios vary by building and floor plan.
+            Dr. Jan Duffy pulls current MLS comps for your target address—call or text{' '}
+            <a href="tel:702-500-1955" className="font-semibold text-blue-800 underline">
+              702-500-1955
+            </a>{' '}
+            or{' '}
+            <a href="#book-buyer" className="font-semibold text-blue-800 underline">
+              book a buyer consultation
+            </a>
+            .
+          </p>
         </div>
       </section>
+
+      <CorridorInsightSections slug="downtown" areaName="Downtown Las Vegas" />
 
       {/* CTA Section */}
       <section className="py-20 bg-blue-600 text-white">
@@ -161,7 +152,7 @@ export default function DowntownPage() {
               Call (702) 500-1955
             </a>
             <a 
-              href="/contact" 
+              href="#book-buyer" 
               className="border-2 border-white text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-white hover:text-blue-600 transition-colors"
             >
               Schedule Consultation
