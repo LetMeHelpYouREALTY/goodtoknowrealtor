@@ -156,7 +156,7 @@ export function PainSolutionBenefitServices() {
               href='/contact' 
               className='block w-full text-center bg-amber-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-amber-700 transition-colors mt-auto'
             >
-              Schedule Consultation
+              Book Consultation
             </Link>
           </div>
 

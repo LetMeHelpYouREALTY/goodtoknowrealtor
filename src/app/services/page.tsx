@@ -373,7 +373,7 @@ export default function ServicesPage() {
                 href='/contact'
                 className='bg-blue-600 text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-gray-100 transition-colors'
               >
-                Schedule Consultation
+                Book Consultation
               </Link>
               <Link
                 href='tel:702-500-1955'

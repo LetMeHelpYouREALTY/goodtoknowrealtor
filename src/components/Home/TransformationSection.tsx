@@ -245,7 +245,7 @@ export function TransformationSection() {
               href='/contact'
               className='bg-amber-600 text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-amber-700 transition-colors shadow-lg hover:shadow-xl'
             >
-              Schedule Consultation
+              Book Consultation
             </Link>
             <a
               href='tel:7025001955'

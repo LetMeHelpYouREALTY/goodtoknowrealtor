@@ -47,7 +47,7 @@ const ctaContent: Record<SmartCTAProps['location'], Record<string, CTAConfig>> =
   },
   sidebar: {
     default: {
-      text: 'Schedule Consultation',
+      text: 'Book Consultation',
       href: '/contact',
       icon: '📅'
     },

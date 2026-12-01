@@ -134,7 +134,7 @@ export default function HomeValuePage() {
                 className='bg-white text-blue-700 px-8 py-4 rounded-lg font-semibold hover:bg-blue-50 transition-colors shadow-md'
               >
                 <span className='inline-flex items-center gap-2'>
-                  Get Free Consultation
+                  Book Consultation
                   <IconSymbol symbol='→' className='h-3 w-3' ariaLabel='Arrow right' />
                 </span>
               </Link>

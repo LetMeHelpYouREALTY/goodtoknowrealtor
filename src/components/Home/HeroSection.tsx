@@ -86,7 +86,7 @@ export function HeroSection() {
                 Call (702) 500-1955
               </a>
               <Link href='#book-market' className='btn-luxury-outline inline-flex w-full sm:w-auto'>
-                Schedule Consultation
+                Book Consultation
               </Link>
             </div>
 

@@ -396,7 +396,7 @@ export default function ResourcesPage() {
                 href="/contact"
                 className="bg-white text-blue-600 px-8 py-4 rounded-lg font-semibold text-lg hover:bg-gray-100 transition-colors"
               >
-                Schedule Consultation
+                Book Consultation
               </Link>
               <Link
                 href="tel:702-500-1955"

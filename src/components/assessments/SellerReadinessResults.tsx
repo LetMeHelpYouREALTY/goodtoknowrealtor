@@ -241,7 +241,7 @@ export function SellerReadinessResults({ score }: SellerReadinessResultsProps) {
                 className="border-2 border-white text-white px-8 py-3 rounded-lg font-bold hover:bg-white hover:text-green-600 transition-colors"
               >
                 <span className='inline-flex items-center gap-2'>
-                  Schedule Consultation
+                  Book Consultation
                   <IconSymbol symbol='→' className='h-3 w-3' ariaLabel='Arrow right' />
                 </span>
               </Link>

@@ -82,7 +82,7 @@ export function AboutSection() {
                 href="/contact" 
                 className="inline-flex items-center justify-center border-2 border-blue-600 text-blue-600 px-8 py-3 rounded-lg font-semibold hover:bg-blue-600 hover:text-white transition-colors duration-200"
               >
-                Schedule Consultation
+                Book Consultation
               </a>
             </div>
           </div>

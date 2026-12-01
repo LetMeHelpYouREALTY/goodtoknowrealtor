@@ -32,7 +32,7 @@ export function ConsultationCTA({
           onClick={() => setIsModalOpen(true)}
           className={`${buttonClasses[variant]} px-8 py-4 rounded-lg font-bold text-lg transition-colors duration-200 shadow-lg`}
         >
-          Schedule Consultation
+          Book Consultation
         </button>
         {showPhone && (
           <Link

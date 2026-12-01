@@ -88,7 +88,7 @@ export default async function BlogPage() {
                 href='/contact'
                 className='border-2 border-white text-white px-6 py-2 rounded-lg font-semibold text-base hover:bg-white hover:text-blue-800 transition-colors duration-200'
               >
-                Get Free Consultation
+                Book Consultation
               </Link>
             </div>
           </div>
@@ -238,7 +238,7 @@ export default async function BlogPage() {
                 href='/contact'
                 className='border-2 border-white text-white px-6 py-3 rounded-lg font-semibold text-base hover:bg-white hover:text-blue-800 transition-colors duration-200'
               >
-                Schedule Consultation
+                Book Consultation
               </Link>
             </div>
           </div>

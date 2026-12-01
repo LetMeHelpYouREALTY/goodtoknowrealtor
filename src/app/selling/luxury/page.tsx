@@ -392,7 +392,7 @@ export default function SellingLuxuryPage() {
                 href='/contact'
                 className='bg-white text-amber-600 px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-colors'
               >
-                Schedule Consultation
+                Book Consultation
               </Link>
               <Link
                 href='/selling'

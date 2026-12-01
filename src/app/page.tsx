@@ -261,7 +261,7 @@ export default function HomePage() {
               All Services
             </Link>
             <Link href='#book-market' className='rounded-xl bg-amber-600 px-6 py-3 font-semibold text-white shadow-md hover:bg-amber-700 transition-colors'>
-              Schedule Consultation
+              Book Consultation
             </Link>
           </div>
         </div>

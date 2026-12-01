@@ -4,6 +4,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { useState } from 'react';
 import { ConsultationModal } from '@/components/ui/ConsultationModal';
+import { BookConsultationLink } from '@/components/ui/BookConsultationLink';
 import { IconSymbol } from '@/components/ui/IconSymbol';
 
 export function Footer() {
@@ -205,12 +206,9 @@ export function Footer() {
               Get expert guidance tailored to your goals.
             </p>
             <div className='flex flex-col sm:flex-row gap-4 justify-center items-center'>
-              <button
-                onClick={() => setIsConsultModalOpen(true)}
-                className='btn btn-primary bg-white text-blue-600 hover:bg-gray-100'
-              >
-                Schedule Your Free Consultation
-              </button>
+              <BookConsultationLink className='btn btn-primary bg-white text-blue-600 hover:bg-gray-100'>
+                Book Your Free Consultation
+              </BookConsultationLink>
               <Link
                 href='tel:702-500-1955'
                 className='btn btn-outline border-2 border-white text-white hover:bg-white hover:text-blue-600'
