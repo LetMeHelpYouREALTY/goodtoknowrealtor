@@ -131,7 +131,7 @@ export function HeroSection() {
                 href={PHONE_HREF}
                 className="inline-flex items-center justify-center bg-[#8f3d2c] px-5 py-3 text-sm font-semibold text-white hover:bg-[#6e2e22]"
               >
-                Call or text 702-500-1955
+                Call or text (702) 500-1955
               </a>
               <Link
                 href="#book-market"
@@ -197,7 +197,7 @@ export function HeroSection() {
           <div className="grid gap-10 md:grid-cols-2 xl:grid-cols-4">
             {DESKS.map((desk) => (
               <div key={desk.area}>
-                <h3 className="font-display text-3xl font-semibold">
+                <h3 className="font-display text-2xl font-semibold leading-tight sm:text-3xl">
                   <Link href={desk.href} className="hover:text-[#8f3d2c]">
                     Homes for sale in {desk.area}
                   </Link>

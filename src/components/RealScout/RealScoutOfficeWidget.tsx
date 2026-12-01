@@ -63,7 +63,7 @@ export function RealScoutOfficeWidget({
       aria-label="Office property listings"
     >
       {!compact ? (
-        <div className="container py-10 text-center">
+        <div className="container mx-auto px-4 py-10 text-left sm:px-6 sm:text-center">
           <h2 className="font-display text-3xl font-semibold text-[#1c1612] lg:text-4xl">
             Homes for sale in Las Vegas
           </h2>

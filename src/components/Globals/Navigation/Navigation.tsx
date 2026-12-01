@@ -185,7 +185,7 @@ interface DropdownMenuProps {
 function DropdownMenu({ children, isOpen }: DropdownMenuProps) {
   if (!isOpen) return null;
   return (
-    <div className='absolute top-full left-1/2 mt-3 w-[640px] max-w-[90vw] -translate-x-1/2 bg-[#faf8f5] rounded-sm shadow-2xl border border-[#c9a962]/20 z-50 transition-all duration-300 opacity-100 visible translate-y-0'>
+    <div className='absolute top-full left-1/2 mt-3 w-[640px] max-w-[90vw] -translate-x-1/2 bg-[#f4efe6] shadow-[0_12px_40px_rgba(28,22,18,0.12)] border border-[#1c1612]/15 z-50 transition-all duration-300 opacity-100 visible translate-y-0'>
       {children}
     </div>
   );
@@ -341,7 +341,7 @@ export function Navigation() {
 
             {/* Primary Navigation */}
             <div className='flex min-w-0 flex-1 justify-center'>
-              <ul className='flex min-w-0 items-center gap-2 sm:gap-3 overflow-x-auto py-2 px-1 sm:px-2 w-full justify-start lg:justify-center scroll-smooth'>
+              <ul className='flex min-w-0 items-center gap-2 sm:gap-3 overflow-x-auto py-2 px-1 sm:px-2 w-full justify-start lg:justify-center scroll-smooth [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden'>
                 {menuItems.map((item) => (
                   <li
                     key={item.label}

@@ -2,17 +2,12 @@
 
 import Link from 'next/link';
 import Image from 'next/image';
-import { useState } from 'react';
-import { ConsultationModal } from '@/components/ui/ConsultationModal';
 import { BookConsultationLink } from '@/components/ui/BookConsultationLink';
-import { IconSymbol } from '@/components/ui/IconSymbol';
 
 export function Footer() {
-  const [isConsultModalOpen, setIsConsultModalOpen] = useState(false);
   return (
     <footer className='bg-[#f4efe6] text-[#1c1612]' role='contentinfo' aria-label='Site footer'>
-      <div className='luxury-divider' aria-hidden='true' />
-      <div className='container mx-auto px-4'>
+      <div className='container mx-auto px-4 sm:px-6'>
         {/* Main Footer Content */}
           <div className='border-t border-[#1c1612]/15 py-8'>
           <div className='grid grid-cols-1 md:grid-cols-3 gap-8'>
@@ -26,11 +21,11 @@ export function Footer() {
                 className='mb-2'
               />
               <p className='text-sm text-[#3f3832]'>
-                Dr. Jan Duffy, REALTOR®
+                Dr. Jan Duffy, Good To Know REALTOR®
                 <br />
-                Las Vegas Agent
+                Berkshire Hathaway HomeServices Nevada Properties
                 <br />
-                BHHS Nevada Properties
+                Las Vegas, Nevada · License S.0197614.LLC
               </p>
               <div className='mt-4'>
                 <p className='text-sm font-semibold text-[#1c1612] mb-2 uppercase tracking-wider'>Contact</p>
@@ -39,7 +34,7 @@ export function Footer() {
                     href='tel:702-500-1955'
                     className='text-sm text-[#1c1612] hover:text-[#8f3d2c] transition-colors min-h-[44px] flex items-center'
                   >
-                    (702) 500-1955
+                    Call/Text (702) 500-1955
                   </Link>
                   <Link
                     href='sms:702-500-1955'
@@ -216,20 +211,6 @@ export function Footer() {
                 Book Your Free Consultation
               </BookConsultationLink>
             </div>
-            <div className='mt-6 flex items-center justify-center space-x-6 text-sm text-white'>
-              <span className='inline-flex items-center gap-2'>
-                <IconSymbol symbol='✓' className='h-4 w-4 text-white' ariaLabel='Free consultation' />
-                Free Consultation
-              </span>
-              <span className='inline-flex items-center gap-2'>
-                <IconSymbol symbol='✓' className='h-4 w-4 text-white' ariaLabel='No obligation' />
-                No Obligation
-              </span>
-              <span className='inline-flex items-center gap-2'>
-                <IconSymbol symbol='✓' className='h-4 w-4 text-white' ariaLabel='Expert guidance' />
-                Expert Guidance
-              </span>
-            </div>
           </div>
         </div>
 
@@ -237,7 +218,7 @@ export function Footer() {
         <div className='border-t border-[#1c1612]/15 py-6'>
           <div className='text-center'>
             <p className='text-[#3f3832] text-base mb-2 font-medium'>
-              © 2025 BHH Affiliates, LLC.
+              © 2026 BHH Affiliates, LLC.
             </p>
             <p className='text-[#3f3832] text-base mb-4 leading-relaxed max-w-4xl mx-auto'>
               Real Estate Brokerage Services are offered through the network
@@ -264,7 +245,7 @@ export function Footer() {
             <p className='text-[#3f3832] text-base'>
               <Link
                 href='/do-not-sell'
-                className='text-[#1d4ed8] hover:text-[#1e3a8a] transition-colors font-medium'
+                className='text-[#1c1612] underline decoration-[#8f3d2c] underline-offset-4 hover:text-[#8f3d2c] transition-colors font-medium'
               >
                 Do Not Sell My Personal Information
               </Link>
@@ -289,11 +270,6 @@ export function Footer() {
           </div>
         </div>
       </div>
-      <ConsultationModal
-        isOpen={isConsultModalOpen}
-        onClose={() => setIsConsultModalOpen(false)}
-        source="footer"
-      />
     </footer>
   );
 }

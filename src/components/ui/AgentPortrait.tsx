@@ -54,7 +54,7 @@ export function AgentPortrait({
         width={px}
         height={px}
         priority={priority}
-        className="rounded-full object-cover ring-2 ring-[#c9a962]/70 shadow-[0_0_0_4px_rgba(15,20,25,0.08)]"
+        className="rounded-full object-cover ring-1 ring-[#1c1612]/25"
       />
       )}
       {showCaption ? (

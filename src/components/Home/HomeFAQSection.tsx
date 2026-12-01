@@ -39,45 +39,45 @@ export function HomeFAQSection() {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   return (
-    <section className="py-16 bg-[#f4efe6]">
-      <div className="container mx-auto px-4">
-        <div className="text-center mb-10">
-          <h2 className="text-2xl lg:text-4xl font-bold text-gray-900 mb-3">
-            Frequently Asked Questions
+    <section className="border-t border-[#1c1612]/15 bg-[#f4efe6] py-16">
+      <div className="container mx-auto px-4 sm:px-6">
+        <div className="mb-10 max-w-2xl">
+          <h2 className="font-display text-4xl font-semibold tracking-tight text-[#1c1612]">
+            Questions
           </h2>
-          <p className="text-lg text-gray-600">
-            Get answers to common questions about our real estate services
+          <p className="mt-3 text-[#3f3832]">
+            Common answers before you call 702-500-1955.
           </p>
         </div>
-        <div className="max-w-3xl mx-auto space-y-2">
-          {FAQ_ITEMS.map((item, index) => (
-            <div
-              key={index}
-              className="border border-gray-200 rounded-xl overflow-hidden bg-gray-50/50"
-            >
-              <button
-                type="button"
-                onClick={() => setOpenIndex(openIndex === index ? null : index)}
-                className="w-full flex items-center justify-between gap-4 px-5 py-4 text-left font-semibold text-gray-900 hover:bg-gray-100/80 transition-colors"
-                aria-expanded={openIndex === index ? 'true' : 'false'}
-              >
-                <span>{item.question}</span>
-                <span
-                  className={`shrink-0 text-2xl text-amber-600 transition-transform ${
-                    openIndex === index ? 'rotate-45' : ''
-                  }`}
-                  aria-hidden
+        <div className="mx-auto max-w-3xl border-t border-[#1c1612]">
+          {FAQ_ITEMS.map((item, index) => {
+            const isOpen = openIndex === index;
+            return (
+              <div key={item.question} className="border-b border-[#1c1612]/20">
+                <button
+                  type="button"
+                  onClick={() => setOpenIndex(isOpen ? null : index)}
+                  className="flex w-full items-baseline justify-between gap-4 py-5 text-left text-[#1c1612] transition-colors hover:text-[#8f3d2c]"
+                  aria-expanded={isOpen ? 'true' : 'false'}
                 >
-                  +
-                </span>
-              </button>
-              {openIndex === index && (
-                <div className="px-5 pb-4 pt-0 text-gray-600 border-t border-gray-100">
-                  <p className="pt-3">{item.answer}</p>
-                </div>
-              )}
-            </div>
-          ))}
+                  <span className="font-display text-xl font-semibold sm:text-2xl">
+                    {item.question}
+                  </span>
+                  <span
+                    className={`shrink-0 font-display text-2xl text-[#8f3d2c] transition-transform ${
+                      isOpen ? 'rotate-45' : ''
+                    }`}
+                    aria-hidden
+                  >
+                    +
+                  </span>
+                </button>
+                {isOpen ? (
+                  <p className="pb-5 pr-10 text-[#3f3832] leading-relaxed">{item.answer}</p>
+                ) : null}
+              </div>
+            );
+          })}
         </div>
       </div>
     </section>
