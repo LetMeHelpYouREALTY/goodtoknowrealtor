@@ -4,6 +4,13 @@ import { usePathname } from 'next/navigation';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { generateSpeakableWebPageSchema, SEO_CONFIG } from '@/lib/seo';
 
+/** Keep only URL path characters so request paths cannot poison schema text. */
+function sanitizePathname(pathname: string): string {
+  const cleaned = pathname.replace(/[^a-zA-Z0-9\-._~/]/g, '');
+  if (!cleaned || cleaned === '/') return '/';
+  return cleaned.startsWith('/') ? cleaned : `/${cleaned}`;
+}
+
 function titleFromPath(pathname: string): string {
   if (pathname === '/') return SEO_CONFIG.defaultTitle;
   const parts = pathname
@@ -24,7 +31,7 @@ function titleFromPath(pathname: string): string {
  * FAQPage schema is emitted by BuyerSellerFaqBand with the visible Q&A.
  */
 export function PageSeoSchemas() {
-  const pathname = usePathname() || '/';
+  const pathname = sanitizePathname(usePathname() || '/');
   const schema = generateSpeakableWebPageSchema({
     title: titleFromPath(pathname),
     description: SEO_CONFIG.defaultDescription,
