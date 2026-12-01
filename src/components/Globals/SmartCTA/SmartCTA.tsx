@@ -25,8 +25,8 @@ const ctaVariants = {
 const ctaContent: Record<SmartCTAProps['location'], Record<string, CTAConfig>> = {
   hero: {
     default: {
-      text: 'Get Started Today',
-      href: '/contact',
+      text: 'Book Consultation',
+      href: '#book-market',
       icon: '🚀'
     },
     homeValue: {
@@ -40,15 +40,15 @@ const ctaContent: Record<SmartCTAProps['location'], Record<string, CTAConfig>> =
       icon: '🏠'
     },
     urgent: {
-      text: 'Limited Time: Free Consultation',
-      href: '/contact',
+      text: 'Book Free Consultation',
+      href: '#book-market',
       icon: '⚡'
     }
   },
   sidebar: {
     default: {
       text: 'Book Consultation',
-      href: '/contact',
+      href: '#book-market',
       icon: '📅'
     },
     marketReport: {
@@ -64,8 +64,8 @@ const ctaContent: Record<SmartCTAProps['location'], Record<string, CTAConfig>> =
   },
   footer: {
     default: {
-      text: 'Contact Dr. Duffy',
-      href: '/contact',
+      text: 'Book with Dr. Duffy',
+      href: '#book-market',
       icon: '📞'
     },
     homeValue: {
