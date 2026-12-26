@@ -175,7 +175,7 @@ export function MortgageCalculator({ initialPrice = 500000, className = '' }: Mo
               aria-describedby="interest-rate-help"
             />
             <div id="interest-rate-help" className="text-xs text-gray-500 mt-1">
-              Current average rate: 6.5% - 7.5%
+              Enter the rate your lender quotes you; rates change week to week.
             </div>
           </div>
 

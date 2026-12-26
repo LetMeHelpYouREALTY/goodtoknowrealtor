@@ -87,38 +87,10 @@ export default function BuyingUpdatesPage() {
   ];
 
   const neighborhoodUpdates = [
-    {
-      name: 'Summerlin',
-      priceRange: '$650K - $2M+',
-      trend: 'Stable',
-      avgDaysOnMarket: 25,
-      inventory: 'Low',
-      highlight: 'Luxury market performing well'
-    },
-    {
-      name: 'Henderson',
-      priceRange: '$485K - $1.2M',
-      trend: 'Growing',
-      avgDaysOnMarket: 22,
-      inventory: 'Moderate',
-      highlight: 'Demand strong'
-    },
-    {
-      name: 'North Las Vegas',
-      priceRange: '$320K - $800K',
-      trend: 'Hot',
-      avgDaysOnMarket: 18,
-      inventory: 'Very Low',
-      highlight: 'New construction driving growth'
-    },
-    {
-      name: 'Downtown Las Vegas',
-      priceRange: '$280K - $600K',
-      trend: 'Emerging',
-      avgDaysOnMarket: 35,
-      inventory: 'Moderate',
-      highlight: 'Urban living gaining popularity'
-    }
+    { name: 'Summerlin', area: 'ZIP 89135 (Summerlin South)', median: '$1,000,000', sold: 35, dom: 45, active: '320' },
+    { name: 'Henderson', area: 'City of Henderson', median: '$472,375', sold: 238, dom: 37, active: '2,089' },
+    { name: 'North Las Vegas', area: 'City of North Las Vegas', median: '$408,000', sold: 133, dom: 35, active: '974' },
+    { name: 'Downtown Las Vegas', area: 'ZIP 89101', median: '$355,000', sold: 11, dom: 26, active: '161' }
   ];
 
   return (
@@ -293,30 +265,24 @@ export default function BuyingUpdatesPage() {
                 </h3>
                 <div className='space-y-3'>
                   <div>
-                    <div className='text-sm text-gray-600'>Price Range</div>
-                    <div className='font-semibold text-gray-900'>{neighborhood.priceRange}</div>
+                    <div className='text-sm text-gray-600'>Median Sale Price</div>
+                    <div className='font-semibold text-gray-900'>{neighborhood.median}</div>
                   </div>
                   <div>
-                    <div className='text-sm text-gray-600'>Market Trend</div>
-                    <div className={`font-semibold ${
-                      neighborhood.trend === 'Hot' ? 'text-red-600' :
-                      neighborhood.trend === 'Growing' ? 'text-green-600' :
-                      neighborhood.trend === 'Stable' ? 'text-blue-600' : 'text-purple-600'
-                    }`}>
-                      {neighborhood.trend}
-                    </div>
+                    <div className='text-sm text-gray-600'>Homes Sold</div>
+                    <div className='font-semibold text-gray-900'>{neighborhood.sold}</div>
                   </div>
                   <div>
-                    <div className='text-sm text-gray-600'>Avg. Days on Market</div>
-                    <div className='font-semibold text-gray-900'>{neighborhood.avgDaysOnMarket} days</div>
+                    <div className='text-sm text-gray-600'>Median Days on Market</div>
+                    <div className='font-semibold text-gray-900'>{neighborhood.dom} days</div>
                   </div>
                   <div>
-                    <div className='text-sm text-gray-600'>Inventory</div>
-                    <div className='font-semibold text-gray-900'>{neighborhood.inventory}</div>
+                    <div className='text-sm text-gray-600'>Homes for Sale</div>
+                    <div className='font-semibold text-gray-900'>{neighborhood.active}</div>
                   </div>
                   <div className='pt-2 border-t border-gray-200'>
-                    <div className='text-sm text-gray-600'>Highlight</div>
-                    <div className='text-sm font-medium text-gray-800'>{neighborhood.highlight}</div>
+                    <div className='text-sm text-gray-600'>Area</div>
+                    <div className='text-sm font-medium text-gray-800'>{neighborhood.area} · November 2026 · Source: Rechat market data</div>
                   </div>
                 </div>
               </div>

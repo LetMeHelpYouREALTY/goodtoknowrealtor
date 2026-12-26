@@ -23,8 +23,8 @@ export function NeighborhoodsSection() {
       href: '/listings',
       image: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80',
       description: 'Homes for sale in Las Vegas',
-      avgPrice: '$450,000',
-      propertiesCount: 1250
+      avgPrice: '$427,500',
+      propertiesCount: 3119
     },
     {
       id: 'summerlin',
@@ -32,8 +32,8 @@ export function NeighborhoodsSection() {
       href: '/areas/summerlin',
       image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80',
       description: 'Luxury homes in Summerlin',
-      avgPrice: '$750,000',
-      propertiesCount: 890
+      avgPrice: '$1,000,000',
+      propertiesCount: 320
     },
     {
       id: 'henderson',
@@ -41,8 +41,8 @@ export function NeighborhoodsSection() {
       href: '/areas/henderson',
       image: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80',
       description: 'Homes for sale in Henderson',
-      avgPrice: '$525,000',
-      propertiesCount: 1100
+      avgPrice: '$472,375',
+      propertiesCount: 2089
     },
     {
       id: 'north-las-vegas',
@@ -50,8 +50,8 @@ export function NeighborhoodsSection() {
       href: '/areas/north-las-vegas',
       image: 'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80',
       description: 'Homes for sale in North Las Vegas',
-      avgPrice: '$350,000',
-      propertiesCount: 750
+      avgPrice: '$408,000',
+      propertiesCount: 974
     },
     {
       id: 'downtown',
@@ -59,8 +59,8 @@ export function NeighborhoodsSection() {
       href: '/areas/downtown',
       image: 'https://images.unsplash.com/photo-1600607687644-c7171b42498b?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80',
       description: 'Homes for sale in Downtown Las Vegas',
-      avgPrice: '$400,000',
-      propertiesCount: 450
+      avgPrice: '$355,000',
+      propertiesCount: 161
     },
     {
       id: 'green-valley',
@@ -68,8 +68,8 @@ export function NeighborhoodsSection() {
       href: '/areas/green-valley',
       image: 'https://images.unsplash.com/photo-1600607687644-c7171b42498b?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80',
       description: 'Homes for sale in Green Valley',
-      avgPrice: '$600,000',
-      propertiesCount: 680
+      avgPrice: '$400,000',
+      propertiesCount: 137
     }
   ];
 
@@ -111,16 +111,21 @@ export function NeighborhoodsSection() {
                 </p>
                 <div className='text-xs text-gray-500'>
                   <div className='font-semibold text-blue-600'>
-                    {neighborhood.avgPrice}
+                    {neighborhood.avgPrice} median sale price
                   </div>
                   <div>
-                    {neighborhood.propertiesCount} properties
+                    {neighborhood.propertiesCount.toLocaleString("en-US")} for sale · Nov 2026
                   </div>
                 </div>
               </div>
             </Link>
           ))}
         </div>
+        <p className='text-center text-xs text-gray-500 mt-6'>
+          November 2026 median sale prices and homes for sale: City of Las Vegas, Henderson and
+          North Las Vegas; ZIP 89135 for Summerlin, 89101 for Downtown and 89014 for Green Valley.
+          Source: Rechat market data, November 2026.
+        </p>
 
         {/* View All Communities Button */}
         <div className='text-center mt-8'>

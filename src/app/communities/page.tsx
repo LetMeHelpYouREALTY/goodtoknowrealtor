@@ -38,8 +38,8 @@ export default function CommunitiesPage() {
       href: '/listings',
       image: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
       description: 'Urban condos, older subdivisions, and infill lots with Strip and freeway commute options.',
-      avgPrice: '$450,000',
-      propertiesCount: 1250,
+      avgPrice: '$427,500',
+      propertiesCount: 3119,
       highlights: ['Fremont corridor access', 'Arts District lofts', 'Mixed square-footage housing stock']
     },
     {
@@ -48,8 +48,8 @@ export default function CommunitiesPage() {
       href: '/areas/summerlin',
       image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
       description: '22,000-acre master plan with golf villages, custom estates, and Red Rock views.',
-      avgPrice: '$750,000',
-      propertiesCount: 890,
+      avgPrice: '$1,000,000',
+      propertiesCount: 320,
       highlights: ['Red Rock Canyon views', 'TPC and village golf', 'Downtown Summerlin retail']
     },
     {
@@ -58,8 +58,8 @@ export default function CommunitiesPage() {
       href: '/areas/henderson',
       image: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
       description: 'Master-planned villages, lakefront homes, and executive housing south of the Strip.',
-      avgPrice: '$525,000',
-      propertiesCount: 1100,
+      avgPrice: '$472,375',
+      propertiesCount: 2089,
       highlights: ['Lake Mead recreation', 'Water Street employment', 'I-515 commute links']
     },
     {
@@ -68,8 +68,8 @@ export default function CommunitiesPage() {
       href: '/areas/north-las-vegas',
       image: 'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
       description: 'Builder inventory in Aliante and Skye Canyon plus resale along the 215 Beltway.',
-      avgPrice: '$350,000',
-      propertiesCount: 750,
+      avgPrice: '$408,000',
+      propertiesCount: 974,
       highlights: ['Aliante & Skye Canyon', 'CC 215 access', 'Nellis-adjacent employment']
     },
     {
@@ -78,8 +78,8 @@ export default function CommunitiesPage() {
       href: '/areas/downtown',
       image: 'https://images.unsplash.com/photo-1600607687644-c7171b42498b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
       description: 'High-rise and mid-rise condos with Fremont Street and Arts District walkability.',
-      avgPrice: '$400,000',
-      propertiesCount: 450,
+      avgPrice: '$355,000',
+      propertiesCount: 161,
       highlights: ['HOA-controlled amenities', 'Historic loft conversions', 'Fremont entertainment']
     },
     {
@@ -88,8 +88,8 @@ export default function CommunitiesPage() {
       href: '/areas/green-valley',
       image: 'https://images.unsplash.com/photo-1600607687644-c7171b42498b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
       description: 'Established Henderson addresses with golf access and District at Green Valley Ranch retail.',
-      avgPrice: '$600,000',
-      propertiesCount: 680,
+      avgPrice: '$400,000',
+      propertiesCount: 137,
       highlights: ['Golf-course lots', 'Mature landscaping', '215 Beltway commute']
     }
   ];
@@ -145,7 +145,7 @@ export default function CommunitiesPage() {
                       <div className='absolute inset-0 bg-black bg-opacity-20 group-hover:bg-opacity-30 transition-all duration-300'></div>
                       <div className='absolute top-4 left-4'>
                         <span className='bg-blue-600 text-white px-3 py-1 rounded-full text-sm font-semibold'>
-                          {community.propertiesCount} Properties
+                          {community.propertiesCount.toLocaleString("en-US")} For Sale
                         </span>
                       </div>
                     </div>
@@ -163,7 +163,7 @@ export default function CommunitiesPage() {
                           {community.avgPrice}
                         </div>
                         <div className='text-sm text-gray-500'>
-                          Average Home Price
+                          Median sale price, November 2026
                         </div>
                       </div>
                       
@@ -213,24 +213,24 @@ export default function CommunitiesPage() {
           <div className='container mx-auto px-4'>
             <div className='max-w-4xl mx-auto text-center'>
               <h2 className='text-3xl font-bold text-gray-900 mb-8'>
-                What do valley-wide market stats look like today?
+                What did the Las Vegas Valley market look like in November 2026?
               </h2>
               <p className='text-lg text-gray-600 mb-8'>
-                Median pricing, days on market, and list-to-sale ratios shift by corridor—use these benchmarks, then request neighborhood-level comps from Dr. Jan Duffy.
+                Las Vegas Valley, November 2026 · Source: Las Vegas REALTORS®. Community card figures: City of Las Vegas, Henderson and North Las Vegas; ZIP 89135 for Summerlin, 89101 for Downtown and 89014 for Green Valley · Source: Rechat market data, November 2026. Request neighborhood-level comps from Dr. Jan Duffy.
               </p>
               
               <div className='grid grid-cols-1 md:grid-cols-3 gap-8'>
                 <div className='text-center'>
-                  <div className='text-3xl font-bold text-blue-600 mb-2'>$525K</div>
-                  <div className='text-gray-600'>Median Home Price</div>
+                  <div className='text-3xl font-bold text-blue-600 mb-2'>$476,000</div>
+                  <div className='text-gray-600'>Median Single-Family Price (down 2.7%)</div>
                 </div>
                 <div className='text-center'>
-                  <div className='text-3xl font-bold text-blue-600 mb-2'>22 Days</div>
-                  <div className='text-gray-600'>Average Days on Market</div>
+                  <div className='text-3xl font-bold text-blue-600 mb-2'>69.2%</div>
+                  <div className='text-gray-600'>Homes Sold Within 60 Days</div>
                 </div>
                 <div className='text-center'>
-                  <div className='text-3xl font-bold text-blue-600 mb-2'>98%</div>
-                  <div className='text-gray-600'>List to Sale Price Ratio</div>
+                  <div className='text-3xl font-bold text-blue-600 mb-2'>Nearly 7</div>
+                  <div className='text-gray-600'>Months of Supply</div>
                 </div>
               </div>
             </div>

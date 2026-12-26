@@ -106,30 +106,30 @@ export default function InvestingPage() {
     {
       name: 'Downtown Las Vegas',
       description: 'Urban core with high rental demand and development potential',
-      avgPrice: '$300K - $600K',
-      rentalYield: '8-12%',
-      growth: 'High',
+      avgPrice: '$355,000 (ZIP 89101)',
+      rentalYield: 'Ask for rent comps',
+      growth: '11',
     },
     {
       name: 'Henderson',
       description: 'Area with stable rental market and appreciation',
-      avgPrice: '$400K - $800K',
-      rentalYield: '6-10%',
-      growth: 'Moderate',
+      avgPrice: '$472,375',
+      rentalYield: 'Ask for rent comps',
+      growth: '238',
     },
     {
       name: 'North Las Vegas',
       description: 'Affordable entry point with strong rental demand',
-      avgPrice: '$250K - $450K',
-      rentalYield: '10-15%',
-      growth: 'High',
+      avgPrice: '$408,000',
+      rentalYield: 'Ask for rent comps',
+      growth: '133',
     },
     {
       name: 'Summerlin',
       description: 'Premium area with luxury rental opportunities',
-      avgPrice: '$500K - $1.2M',
-      rentalYield: '5-8%',
-      growth: 'Moderate',
+      avgPrice: '$1,000,000 (ZIP 89135)',
+      rentalYield: 'Ask for rent comps',
+      growth: '35',
     },
   ];
 
@@ -282,7 +282,7 @@ export default function InvestingPage() {
                 Top Investment Areas in Las Vegas
               </h2>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                Strategic locations with strong investment potential and rental demand
+                November 2026 median sale prices and homes sold. Source: Rechat market data, November 2026. Ask us for current rent comps.
               </p>
             </div>
 
@@ -294,15 +294,15 @@ export default function InvestingPage() {
                   
                   <div className="grid grid-cols-3 gap-4 mb-4">
                     <div className="text-center">
-                      <div className="text-lg font-semibold text-gray-900">Avg Price</div>
+                      <div className="text-lg font-semibold text-gray-900">Median Sale Price</div>
                       <div className="text-sm text-gray-600">{area.avgPrice}</div>
                     </div>
                     <div className="text-center">
-                      <div className="text-lg font-semibold text-gray-900">Rental Yield</div>
+                      <div className="text-lg font-semibold text-gray-900">Rent</div>
                       <div className="text-sm text-gray-600">{area.rentalYield}</div>
                     </div>
                     <div className="text-center">
-                      <div className="text-lg font-semibold text-gray-900">Growth</div>
+                      <div className="text-lg font-semibold text-gray-900">Homes Sold</div>
                       <div className="text-sm text-gray-600">{area.growth}</div>
                     </div>
                   </div>

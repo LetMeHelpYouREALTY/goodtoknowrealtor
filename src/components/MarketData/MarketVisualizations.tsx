@@ -33,55 +33,56 @@ export function MarketVisualizations({ area = 'Las Vegas Valley', className = ''
   const [trendData, setTrendData] = useState<MarketTrend[]>([]);
   const { announce } = useScreenReaderAnnouncements();
 
-  // Sample market data
+  // City of Las Vegas, November 2026. Source: Rechat market data.
   const sampleMarketData: MarketData = {
-    period: 'December 2024',
-    averagePrice: 485000,
-    medianPrice: 425000,
-    pricePerSqFt: 285,
-    daysOnMarket: 32,
-    inventoryCount: 2847,
-    salesCount: 892,
-    priceChange: 8.5
+    period: 'November 2026',
+    averagePrice: 427500,
+    medianPrice: 427500,
+    pricePerSqFt: 250,
+    daysOnMarket: 35,
+    inventoryCount: 3119,
+    salesCount: 404,
+    priceChange: -1.7
   };
 
+  // City of Las Vegas, December 2025 to November 2026. Source: Rechat market data.
   const sampleTrendData: MarketTrend[] = [
-    { month: 'Jan', value: 450000, category: 'price' },
-    { month: 'Feb', value: 455000, category: 'price' },
-    { month: 'Mar', value: 460000, category: 'price' },
-    { month: 'Apr', value: 465000, category: 'price' },
-    { month: 'May', value: 470000, category: 'price' },
-    { month: 'Jun', value: 475000, category: 'price' },
-    { month: 'Jul', value: 478000, category: 'price' },
-    { month: 'Aug', value: 480000, category: 'price' },
-    { month: 'Sep', value: 482000, category: 'price' },
-    { month: 'Oct', value: 484000, category: 'price' },
-    { month: 'Nov', value: 485000, category: 'price' },
-    { month: 'Dec', value: 485000, category: 'price' },
-    { month: 'Jan', value: 2100, category: 'inventory' },
-    { month: 'Feb', value: 2200, category: 'inventory' },
-    { month: 'Mar', value: 2400, category: 'inventory' },
-    { month: 'Apr', value: 2600, category: 'inventory' },
-    { month: 'May', value: 2800, category: 'inventory' },
-    { month: 'Jun', value: 2900, category: 'inventory' },
-    { month: 'Jul', value: 2850, category: 'inventory' },
-    { month: 'Aug', value: 2800, category: 'inventory' },
-    { month: 'Sep', value: 2750, category: 'inventory' },
-    { month: 'Oct', value: 2700, category: 'inventory' },
-    { month: 'Nov', value: 2650, category: 'inventory' },
-    { month: 'Dec', value: 2847, category: 'inventory' },
-    { month: 'Jan', value: 750, category: 'sales' },
-    { month: 'Feb', value: 780, category: 'sales' },
-    { month: 'Mar', value: 820, category: 'sales' },
-    { month: 'Apr', value: 850, category: 'sales' },
-    { month: 'May', value: 880, category: 'sales' },
-    { month: 'Jun', value: 900, category: 'sales' },
-    { month: 'Jul', value: 920, category: 'sales' },
-    { month: 'Aug', value: 910, category: 'sales' },
-    { month: 'Sep', value: 895, category: 'sales' },
-    { month: 'Oct', value: 880, category: 'sales' },
-    { month: 'Nov', value: 870, category: 'sales' },
-    { month: 'Dec', value: 892, category: 'sales' }
+    { month: 'Dec', value: 437000, category: 'price' },
+    { month: 'Jan', value: 430000, category: 'price' },
+    { month: 'Feb', value: 435000, category: 'price' },
+    { month: 'Mar', value: 438000, category: 'price' },
+    { month: 'Apr', value: 433000, category: 'price' },
+    { month: 'May', value: 465000, category: 'price' },
+    { month: 'Jun', value: 450000, category: 'price' },
+    { month: 'Jul', value: 450000, category: 'price' },
+    { month: 'Aug', value: 430000, category: 'price' },
+    { month: 'Sep', value: 449000, category: 'price' },
+    { month: 'Oct', value: 435000, category: 'price' },
+    { month: 'Nov', value: 427500, category: 'price' },
+    { month: 'Dec', value: 3209, category: 'inventory' },
+    { month: 'Jan', value: 3149, category: 'inventory' },
+    { month: 'Feb', value: 2918, category: 'inventory' },
+    { month: 'Mar', value: 2888, category: 'inventory' },
+    { month: 'Apr', value: 2938, category: 'inventory' },
+    { month: 'May', value: 2920, category: 'inventory' },
+    { month: 'Jun', value: 2943, category: 'inventory' },
+    { month: 'Jul', value: 3065, category: 'inventory' },
+    { month: 'Aug', value: 3066, category: 'inventory' },
+    { month: 'Sep', value: 3138, category: 'inventory' },
+    { month: 'Oct', value: 3194, category: 'inventory' },
+    { month: 'Nov', value: 3119, category: 'inventory' },
+    { month: 'Dec', value: 602, category: 'sales' },
+    { month: 'Jan', value: 501, category: 'sales' },
+    { month: 'Feb', value: 543, category: 'sales' },
+    { month: 'Mar', value: 745, category: 'sales' },
+    { month: 'Apr', value: 713, category: 'sales' },
+    { month: 'May', value: 704, category: 'sales' },
+    { month: 'Jun', value: 771, category: 'sales' },
+    { month: 'Jul', value: 721, category: 'sales' },
+    { month: 'Aug', value: 602, category: 'sales' },
+    { month: 'Sep', value: 577, category: 'sales' },
+    { month: 'Oct', value: 472, category: 'sales' },
+    { month: 'Nov', value: 404, category: 'sales' }
   ];
 
   useEffect(() => {
@@ -111,7 +112,7 @@ export function MarketVisualizations({ area = 'Las Vegas Valley', className = ''
 
   const getMetricLabel = (metric: string) => {
     switch (metric) {
-      case 'price': return 'Average Price';
+      case 'price': return 'Median Sale Price';
       case 'inventory': return 'Active Listings';
       case 'sales': return 'Monthly Sales';
       default: return metric;
@@ -169,7 +170,7 @@ export function MarketVisualizations({ area = 'Las Vegas Valley', className = ''
         <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
           <div>
             <h2 className="text-2xl font-bold text-gray-900">Market Insights</h2>
-            <p className="text-gray-600">{area} Real Estate Market</p>
+            <p className="text-gray-600">City of Las Vegas · November 2026 · Source: Rechat market data</p>
           </div>
           
           {/* Time Period Selector */}
@@ -202,9 +203,9 @@ export function MarketVisualizations({ area = 'Las Vegas Valley', className = ''
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
           <div className="text-center p-4 bg-blue-50 rounded-lg">
             <div className="text-2xl font-bold text-blue-600">
-              {formatCurrency(marketData.averagePrice)}
+              {formatCurrency(marketData.medianPrice)}
             </div>
-            <div className="text-sm text-blue-800">Average Price</div>
+            <div className="text-sm text-blue-800">Median Sale Price</div>
             <div className={`text-xs mt-1 ${marketData.priceChange > 0 ? 'text-green-600' : 'text-red-600'}`}>
               {formatPercent(marketData.priceChange)} vs last year
             </div>
@@ -212,11 +213,11 @@ export function MarketVisualizations({ area = 'Las Vegas Valley', className = ''
 
           <div className="text-center p-4 bg-green-50 rounded-lg">
             <div className="text-2xl font-bold text-green-600">
-              {formatCurrency(marketData.medianPrice)}
+              ${marketData.pricePerSqFt}
             </div>
-            <div className="text-sm text-green-800">Median Price</div>
+            <div className="text-sm text-green-800">Price per Sq Ft</div>
             <div className="text-xs text-green-600 mt-1">
-              {marketData.pricePerSqFt} per sq ft
+              Median, homes sold
             </div>
           </div>
 
@@ -224,9 +225,9 @@ export function MarketVisualizations({ area = 'Las Vegas Valley', className = ''
             <div className="text-2xl font-bold text-yellow-600">
               {marketData.daysOnMarket}
             </div>
-            <div className="text-sm text-yellow-800">Days on Market</div>
+            <div className="text-sm text-yellow-800">Median Days on Market</div>
             <div className="text-xs text-yellow-600 mt-1">
-              Average time to sell
+              Homes sold in November
             </div>
           </div>
 
@@ -236,7 +237,7 @@ export function MarketVisualizations({ area = 'Las Vegas Valley', className = ''
             </div>
             <div className="text-sm text-purple-800">Active Listings</div>
             <div className="text-xs text-purple-600 mt-1">
-              {marketData.salesCount} sold this month
+              {marketData.salesCount} sold in November
             </div>
           </div>
         </div>
@@ -313,9 +314,9 @@ export function MarketVisualizations({ area = 'Las Vegas Valley', className = ''
             </span>
           </div>
           <p className="text-sm text-blue-800">
-            {selectedMetric === 'price' && 'Home prices have shown steady growth over the past year, with the average price increasing by 8.5%. This indicates a strong seller\'s market.'}
-            {selectedMetric === 'inventory' && 'Active listings have been gradually increasing, providing more options for buyers. Inventory levels remain balanced for the current market conditions.'}
-            {selectedMetric === 'sales' && 'Monthly sales activity has been consistent, showing healthy market momentum. Sales typically peak in spring and summer months.'}
+            {selectedMetric === 'price' && 'The median sale price was $427,500 in November 2026, down 1.7% from a year earlier.'}
+            {selectedMetric === 'inventory' && 'There were 3,119 active listings in November 2026, down from 3,518 a year earlier.'}
+            {selectedMetric === 'sales' && '404 homes sold in November 2026, down from 515 a year earlier. Sales peaked in June with 771.'}
           </p>
         </div>
       </div>
@@ -327,19 +328,19 @@ export function MarketVisualizations({ area = 'Las Vegas Valley', className = ''
           <div>
             <h4 className="font-medium text-gray-900 mb-2">For Buyers</h4>
             <ul className="text-sm text-gray-700 space-y-1">
-              <li>• Market shows moderate competition</li>
-              <li>• Average time on market: {marketData.daysOnMarket} days</li>
-              <li>• {marketData.inventoryCount.toLocaleString()} properties available</li>
-              <li>• Price growth rate: {formatPercent(marketData.priceChange)} annually</li>
+              <li>• Nearly a 7-month supply valley-wide (Las Vegas REALTORS®, November 2026)</li>
+              <li>• Median days on market: {marketData.daysOnMarket}</li>
+              <li>• {marketData.inventoryCount.toLocaleString('en-US')} homes for sale</li>
+              <li>• Median price change from a year earlier: {formatPercent(marketData.priceChange)}</li>
             </ul>
           </div>
           <div>
             <h4 className="font-medium text-gray-900 mb-2">For Sellers</h4>
             <ul className="text-sm text-gray-700 space-y-1">
-              <li>• Strong price appreciation trend</li>
+              <li>• Prices slightly below a year earlier</li>
               <li>• Median price: {formatCurrency(marketData.medianPrice)}</li>
-              <li>• Average price per sq ft: ${marketData.pricePerSqFt}</li>
-              <li>• {marketData.salesCount} properties sold this month</li>
+              <li>• Median price per sq ft: ${marketData.pricePerSqFt}</li>
+              <li>• {marketData.salesCount} homes sold in November 2026</li>
             </ul>
           </div>
         </div>
