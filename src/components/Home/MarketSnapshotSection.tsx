@@ -2,13 +2,17 @@
 
 import Link from 'next/link';
 
-/** Las Vegas market snapshot — realtor-style stats + link to full report. */
+/**
+ * Las Vegas valley market snapshot — valley-wide figures only.
+ * Source: Las Vegas REALTORS®, November 2026 statistics (released 2026-12-08):
+ * https://members.lasvegasrealtor.com/statistics/pdf/2026-11-GLVAR-Article.pdf
+ */
 
 const STATS = [
-  { value: '$450K', label: 'Median Home Price', sub: '+4.2% YoY' },
-  { value: '28', label: 'Avg Days on Market', sub: 'Las Vegas Valley' },
-  { value: '4,850', label: 'Active Listings', sub: 'Current inventory' },
-  { value: '2.1', label: 'Months Inventory', sub: 'Supply indicator' },
+  { value: '$476K', label: 'Median Single-Family Price', sub: 'Down 2.7% from a year ago' },
+  { value: '69.2%', label: 'Homes Sold Within 60 Days', sub: '59.8% of condos and townhomes' },
+  { value: '7,753', label: 'Single-Family Homes for Sale', sub: 'Up 10.2% from a year ago' },
+  { value: 'Nearly 7', label: 'Months of Supply', sub: 'Five months a year ago' },
 ];
 
 export function MarketSnapshotSection() {
@@ -17,10 +21,10 @@ export function MarketSnapshotSection() {
       <div className="container mx-auto px-4">
         <div className="text-center mb-10">
           <h2 className="text-2xl lg:text-3xl font-bold text-gray-900 mb-2">
-            Las Vegas Real Estate Market
+            Las Vegas Valley Market, November 2026
           </h2>
           <p className="text-gray-600">
-            Current market data from Berkshire Hathaway HomeServices Nevada Properties
+            Las Vegas valley, November 2026 · Source: Las Vegas REALTORS®
           </p>
         </div>
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 max-w-4xl mx-auto">

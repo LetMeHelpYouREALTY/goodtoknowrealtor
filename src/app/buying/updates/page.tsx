@@ -57,32 +57,32 @@ export default function BuyingUpdatesPage() {
 
   const marketStats = [
     {
-      label: 'Median Home Price',
-      value: '$450,000',
-      change: '+3.2%',
-      changeType: 'positive',
-      description: 'Year-over-year increase'
+      label: 'Median Single-Family Price',
+      value: '$476,000',
+      change: '-2.7%',
+      changeType: 'negative',
+      description: 'From a year ago'
     },
     {
-      label: 'Average Days on Market',
-      value: '28 days',
-      change: '-5 days',
-      changeType: 'positive',
-      description: 'Faster than last quarter'
-    },
-    {
-      label: 'Inventory Level',
-      value: '2.1 months',
-      change: '-0.3 months',
+      label: 'Homes Sold Within 60 Days',
+      value: '69.2%',
+      change: '59.8% of condos/townhomes',
       changeType: 'neutral',
-      description: 'Low inventory continues'
+      description: 'Share of November sales'
     },
     {
-      label: 'New Listings',
-      value: '1,247',
-      change: '+8%',
-      changeType: 'positive',
-      description: 'Month-over-month increase'
+      label: 'Months of Supply',
+      value: 'Nearly 7',
+      change: 'Five months a year ago',
+      changeType: 'neutral',
+      description: 'More choice for buyers'
+    },
+    {
+      label: 'Single-Family Homes for Sale',
+      value: '7,753',
+      change: '+10.2%',
+      changeType: 'neutral',
+      description: 'From a year ago'
     }
   ];
 
@@ -150,10 +150,10 @@ export default function BuyingUpdatesPage() {
         <div className='container'>
           <div className='text-center mb-12'>
             <h2 className='text-3xl lg:text-4xl font-bold text-gray-900 mb-4'>
-              Current Market Statistics
+              Las Vegas Valley Market, November 2026
             </h2>
             <p className='text-xl text-gray-600'>
-              January 2025 Las Vegas Real Estate Market Overview
+              Las Vegas valley, November 2026 · Source: Las Vegas REALTORS®
             </p>
           </div>
           

@@ -331,7 +331,7 @@ export default function SellingPage() {
               What Do Las Vegas Seller Metrics Mean Right Now?
             </h2>
             <p className='text-xl text-gray-600 max-w-3xl mx-auto'>
-              Median price, days on market, and list-to-sale ratio shape how Dr. Jan Duffy positions your listing—see{' '}
+              Median price, selling pace, and supply shape how Dr. Jan Duffy positions your listing. Figures below: Las Vegas valley, November 2026 · Source: Las Vegas REALTORS®—see{' '}
               <Link href='/market-insights' className='text-amber-700 font-semibold hover:text-amber-800'>Las Vegas market insights</Link> for deeper trends.
             </p>
           </div>
@@ -339,34 +339,34 @@ export default function SellingPage() {
           <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8'>
             <div className='text-center bg-gray-50 rounded-2xl p-8'>
               <div className='text-3xl font-bold text-amber-600 mb-2'>
-                $450K
+                $476K
               </div>
-              <p className='text-gray-600'>Median Home Price</p>
-              <p className='text-sm text-green-600 mt-2'>
-                +3.2% from last year
+              <p className='text-gray-600'>Median Single-Family Price</p>
+              <p className='text-sm text-gray-600 mt-2'>
+                Down 2.7% from a year ago
               </p>
             </div>
 
             <div className='text-center bg-gray-50 rounded-2xl p-8'>
-              <div className='text-3xl font-bold text-amber-600 mb-2'>28</div>
-              <p className='text-gray-600'>Days on Market</p>
-              <p className='text-sm text-green-600 mt-2'>
-                -5 days from last year
+              <div className='text-3xl font-bold text-amber-600 mb-2'>69.2%</div>
+              <p className='text-gray-600'>Homes Sold Within 60 Days</p>
+              <p className='text-sm text-gray-600 mt-2'>
+                59.8% of condos and townhomes
               </p>
             </div>
 
             <div className='text-center bg-gray-50 rounded-2xl p-8'>
-              <div className='text-3xl font-bold text-amber-600 mb-2'>2.1</div>
-              <p className='text-gray-600'>Months Supply</p>
-              <p className='text-sm text-orange-600 mt-2'>Seller&apos;s market</p>
+              <div className='text-3xl font-bold text-amber-600 mb-2'>Nearly 7</div>
+              <p className='text-gray-600'>Months of Supply</p>
+              <p className='text-sm text-orange-600 mt-2'>More choice for buyers</p>
             </div>
 
             <div className='text-center bg-gray-50 rounded-2xl p-8'>
               <div className='text-3xl font-bold text-amber-600 mb-2'>
-                98.5%
+                26.7%
               </div>
-              <p className='text-gray-600'>List to Sale Ratio</p>
-              <p className='text-sm text-green-600 mt-2'>Strong market</p>
+              <p className='text-gray-600'>Sales Paid in Cash</p>
+              <p className='text-sm text-gray-600 mt-2'>November 2026</p>
             </div>
           </div>
         </div>
