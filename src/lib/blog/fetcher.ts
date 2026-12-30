@@ -479,7 +479,7 @@ function generateSampleBlogPosts(): BlogPost[] {
         <h3>Why Choose Summerlin?</h3>
         <p>Residents enjoy:</p>
         <ul>
-          <li>Nearby public schools and family amenities</li>
+          <li>Nearby public schools and parks</li>
           <li>Crime data available on the LVMPD online crime map</li>
           <li>Easy access to the Las Vegas Strip and downtown</li>
           <li>Beautiful mountain views and natural landscapes</li>
@@ -669,7 +669,7 @@ function generateSampleBlogPosts(): BlogPost[] {
             <ul>
               <li><strong>The Ridges</strong>: Mountain-top estates with panoramic views</li>
               <li><strong>MacDonald Highlands</strong>: Golf course living at its finest</li>
-              <li><strong>Spanish Trail</strong>: Established luxury with mature landscaping</li>
+              <li><strong>Spanish Trail</strong>: Luxury homes with mature landscaping</li>
               <li><strong>Red Rock Country Club</strong>: Exclusive golf and tennis community</li>
               <li><strong>Downtown High-Rises</strong>: Urban luxury with city skyline views</li>
             </ul>

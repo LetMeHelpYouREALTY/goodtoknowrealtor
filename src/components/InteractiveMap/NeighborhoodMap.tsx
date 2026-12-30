@@ -86,7 +86,7 @@ export function NeighborhoodMap({
       type: 'school',
       lat: 36.1591,
       lng: -115.3161,
-      description: 'Highly rated public high school'
+      description: 'Public high school (check zoning with CCSD)'
     },
     {
       id: '4',

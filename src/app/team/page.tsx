@@ -27,7 +27,7 @@ export default function TeamPage() {
     {
       name: 'Dr. Jan Duffy',
       title: 'Principal Agent & Team Leader',
-      credentials: 'REALTOR®, 5.0★ on Realtor.com',
+      credentials: 'REALTOR®',
       experience: '20+ Years',
       specialties: ['Luxury Properties', 'Investment Real Estate', 'First-Time Buyers', 'Market Analysis'],
       bio: 'Dr. Jan Duffy leads Las Vegas\'s premier real estate team with $127M+ in sales volume and 500+ successful transactions. Her expertise spans luxury properties, investment real estate, and first-time buyer guidance.',

@@ -88,8 +88,6 @@ export default function TestimonialsPage() {
   ];
 
   const stats = {
-    totalReviews: 127,
-    averageRating: 5.0,
     responseRate: 98,
     clientSatisfaction: 100
   };
@@ -118,15 +116,7 @@ export default function TestimonialsPage() {
                 What Do Clients Say About Results?
               </h2>
               
-              <div className='grid grid-cols-1 md:grid-cols-4 gap-8'>
-                <div className='text-center'>
-                  <div className='text-4xl font-bold text-blue-600 mb-2'>{stats.totalReviews}</div>
-                  <div className='text-lg text-gray-600'>Total Reviews</div>
-                </div>
-                <div className='text-center'>
-                  <div className='text-4xl font-bold text-blue-600 mb-2'>{stats.averageRating}</div>
-                  <div className='text-lg text-gray-600'>Average Rating</div>
-                </div>
+              <div className='grid grid-cols-1 md:grid-cols-2 gap-8'>
                 <div className='text-center'>
                   <div className='text-4xl font-bold text-blue-600 mb-2'>{stats.responseRate}%</div>
                   <div className='text-lg text-gray-600'>Response Rate</div>
@@ -201,7 +191,7 @@ export default function TestimonialsPage() {
                 Trusted by Las Vegas Families
               </h2>
               
-              <div className='grid grid-cols-2 md:grid-cols-4 gap-8'>
+              <div className='grid grid-cols-2 md:grid-cols-3 gap-8'>
                 <div className='text-center'>
                   <div className='text-3xl font-bold text-blue-600 mb-2'>500+</div>
                   <div className='text-gray-600'>Happy Clients</div>
@@ -213,10 +203,6 @@ export default function TestimonialsPage() {
                 <div className='text-center'>
                   <div className='text-3xl font-bold text-blue-600 mb-2'>98%</div>
                   <div className='text-gray-600'>Client Satisfaction</div>
-                </div>
-                <div className='text-center'>
-                  <div className='text-3xl font-bold text-blue-600 mb-2'>5.0★</div>
-                  <div className='text-gray-600'>Realtor.com (50 reviews)</div>
                 </div>
               </div>
             </div>

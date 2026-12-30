@@ -110,7 +110,7 @@ export default function HendersonPage() {
             <div className="relative">
               <Image
                 src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400&q=80"
-                alt="Henderson family homes"
+                alt="Henderson homes"
                 width={600}
                 height={400}
                 className="rounded-2xl shadow-xl"

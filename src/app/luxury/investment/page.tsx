@@ -198,7 +198,7 @@ export default function LuxuryInvestmentPage() {
                   <h3 className='text-xl font-semibold text-gray-900 mb-2'>Single-Family Homes</h3>
                   <p className='text-gray-600 mb-4'>
                     Luxury homes in prestigious communities with 
-                    long-term rental potential and family appeal.
+                    long-term rental potential.
                   </p>
                   <Link
                     href='/contact'

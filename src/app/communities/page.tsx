@@ -87,7 +87,7 @@ export default function CommunitiesPage() {
       name: 'Green Valley',
       href: '/areas/green-valley',
       image: 'https://images.unsplash.com/photo-1600607687644-c7171b42498b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
-      description: 'Established Henderson addresses with golf access and District at Green Valley Ranch retail.',
+      description: 'Henderson addresses with mature landscaping, golf access, and District at Green Valley Ranch retail.',
       avgPrice: '$400,000',
       propertiesCount: 137,
       highlights: ['Golf-course lots', 'Mature landscaping', '215 Beltway commute']

@@ -240,9 +240,7 @@ export function generateRealEstateAgentSchema() {
       },
     ],
     award: [
-      '5.0★ from 50 Realtor.com reviews',
       'Berkshire Hathaway Circle of Excellence',
-      '5-Star Client Rating Average',
     ],
     sameAs: Object.values(SEO_CONFIG.social),
     image: `${SEO_CONFIG.siteUrl}${SEO_CONFIG.images.agent}`,

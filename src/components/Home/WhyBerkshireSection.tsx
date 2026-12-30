@@ -25,9 +25,6 @@ const CARDS: { title: string; description: string; icon: IconSymbolKey }[] = [
   },
 ];
 
-const QUOTE =
-  'When clients ask why they should choose a Berkshire Hathaway HomeServices agent, I tell them: you\'re not just getting me—you\'re getting a global network of 50,000 agents, world-class marketing, and a brand that\'s synonymous with trust.';
-
 export function WhyBerkshireSection() {
   return (
     <section className="py-16 bg-gray-50">
@@ -52,12 +49,6 @@ export function WhyBerkshireSection() {
             </div>
           ))}
         </div>
-        <blockquote className="max-w-3xl mx-auto text-center">
-          <p className="text-lg text-gray-700 italic">&ldquo;{QUOTE}&rdquo;</p>
-          <cite className="mt-3 block text-gray-600 font-medium not-italic">
-            — Dr. Jan Duffy, BHHS Nevada Properties
-          </cite>
-        </blockquote>
       </div>
     </section>
   );

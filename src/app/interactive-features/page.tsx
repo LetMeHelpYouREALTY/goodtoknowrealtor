@@ -49,7 +49,7 @@ const sampleProperties = [
   },
   {
     id: '3',
-    title: 'Family Home in Henderson',
+    title: '3-Bedroom Home in Henderson',
     price: 625000,
     address: '789 Green Valley Pkwy, Henderson, NV 89014',
     bedrooms: 3,
@@ -60,7 +60,7 @@ const sampleProperties = [
     propertyType: 'Single Family',
     features: ['Master Suite', 'Garden', 'Garage', 'Updated Bathrooms', 'Open Floor Plan'],
     image: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80',
-    description: 'Perfect family home in Henderson with nearby public schools and community amenities nearby.',
+    description: '3-bedroom Henderson home near public schools and community amenities.',
     mlsNumber: 'MLS345678',
     status: 'For Sale' as const
   }

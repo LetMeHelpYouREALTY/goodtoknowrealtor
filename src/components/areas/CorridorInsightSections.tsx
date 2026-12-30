@@ -38,8 +38,8 @@ const CORRIDOR_INSIGHTS: Record<PrimaryAreaSlug, InsightBlock[]> = {
       answer:
         'Henderson inventory ranges from Green Valley and Anthem to Inspirada, Cadence, Seven Hills, and Lake Las Vegas. Compare square footage, golf or lake amenities, and access to the I-215 / I-515 corridors rather than relying on citywide averages.',
       bullets: [
-        'Green Valley and Anthem offer established golf and resort-adjacent living',
-        'Inspirada and Cadence concentrate newer construction and active-adult options',
+        'Green Valley and Anthem offer golf and resort-adjacent living with mature landscaping',
+        'Inspirada and Cadence concentrate newer construction',
         'MacDonald Highlands and Ascaya serve elevated luxury and view lots',
       ],
       links: [
