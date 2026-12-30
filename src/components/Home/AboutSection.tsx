@@ -28,7 +28,7 @@ export function AboutSection() {
                   <span className="text-blue-600 text-xl">✓</span>
                 </div>
                 <div>
-                  <h4 className="font-semibold text-gray-900">Client Reviews on Realtor.com</h4>
+                  <h4 className="font-semibold text-gray-900">4.9★ on Realtor.com (51 reviews, December 2026)</h4>
                   <p className="text-sm text-gray-600">$127M+ Sales Volume</p>
                 </div>
               </div>

@@ -153,7 +153,7 @@ export function TestimonialsSection() {
 
         {/* Additional Trust Indicators */}
         <div className="mt-16 text-center">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
             <div>
               <div className="text-3xl font-bold text-blue-600 mb-2">$127M+</div>
               <div className="text-gray-600">Total Sales Volume</div>
@@ -165,6 +165,10 @@ export function TestimonialsSection() {
             <div>
               <div className="text-3xl font-bold text-blue-600 mb-2">22 Days</div>
               <div className="text-gray-600">Average Days to Sell</div>
+            </div>
+            <div>
+              <div className="text-3xl font-bold text-blue-600 mb-2">4.9★</div>
+              <div className="text-gray-600">Realtor.com (51 reviews, December 2026)</div>
             </div>
           </div>
         </div>

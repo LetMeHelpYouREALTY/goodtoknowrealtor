@@ -129,6 +129,7 @@ export default function AboutPage() {
                 Recognition & Awards
               </h3>
               <ul className='space-y-2 text-gray-600'>
+                <li>• 4.9★ from 51 Realtor.com reviews (December 2026)</li>
                 <li>• $127M+ in Total Sales Volume</li>
                 <li>• Berkshire Hathaway Circle of Excellence</li>
                 <li>• Luxury Property Specialist (LPS)</li>

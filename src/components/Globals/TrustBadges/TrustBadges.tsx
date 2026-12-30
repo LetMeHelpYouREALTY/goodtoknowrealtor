@@ -13,7 +13,7 @@ interface TrustBadge {
 const trustBadges: TrustBadge[] = [
   {
     id: '1',
-    title: 'Client Reviews on Realtor.com',
+    title: '4.9★ on Realtor.com (51 reviews, December 2026)',
     description: 'Premier luxury real estate specialist with exclusive market access',
     icon: '🏆',
     verification: 'Verified by Berkshire Hathaway'

@@ -191,7 +191,7 @@ export default function TestimonialsPage() {
                 Trusted by Las Vegas Families
               </h2>
               
-              <div className='grid grid-cols-2 md:grid-cols-3 gap-8'>
+              <div className='grid grid-cols-2 md:grid-cols-4 gap-8'>
                 <div className='text-center'>
                   <div className='text-3xl font-bold text-blue-600 mb-2'>500+</div>
                   <div className='text-gray-600'>Happy Clients</div>
@@ -203,6 +203,10 @@ export default function TestimonialsPage() {
                 <div className='text-center'>
                   <div className='text-3xl font-bold text-blue-600 mb-2'>98%</div>
                   <div className='text-gray-600'>Client Satisfaction</div>
+                </div>
+                <div className='text-center'>
+                  <div className='text-3xl font-bold text-blue-600 mb-2'>4.9★</div>
+                  <div className='text-gray-600'>Realtor.com (51 reviews, December 2026)</div>
                 </div>
               </div>
             </div>
