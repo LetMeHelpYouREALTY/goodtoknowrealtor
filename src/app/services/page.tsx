@@ -91,22 +91,14 @@ export default function ServicesPage() {
             </div>
 
             {/* Key Statistics */}
-            <div className='grid grid-cols-1 md:grid-cols-4 gap-8 mb-16'>
+            <div className='grid grid-cols-1 md:grid-cols-2 gap-8 mb-16'>
               <div className='text-center bg-blue-50 rounded-xl p-6'>
                 <div className='text-4xl font-bold text-blue-600 mb-2'>$127M+</div>
                 <div className='text-lg text-gray-700'>Total Sales Volume</div>
               </div>
-              <div className='text-center bg-green-50 rounded-xl p-6'>
-                <div className='text-4xl font-bold text-green-600 mb-2'>500+</div>
-                <div className='text-lg text-gray-700'>Happy Clients</div>
-              </div>
               <div className='text-center bg-purple-50 rounded-xl p-6'>
                 <div className='text-4xl font-bold text-purple-600 mb-2'>20+</div>
                 <div className='text-lg text-gray-700'>Years Experience</div>
-              </div>
-              <div className='text-center bg-orange-50 rounded-xl p-6'>
-                <div className='text-4xl font-bold text-orange-600 mb-2'>98%</div>
-                <div className='text-lg text-gray-700'>Client Satisfaction</div>
               </div>
             </div>
           </div>
@@ -306,56 +298,15 @@ export default function ServicesPage() {
                 What Our Clients Say About Our Services
               </h2>
               <p className='text-xl text-gray-600 max-w-3xl mx-auto'>
-                Real testimonials from satisfied clients who experienced exceptional service and results
+                Client reviews of Dr. Jan Duffy are on Realtor.com
               </p>
             </div>
 
-            <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8'>
-              <div className='bg-gray-50 rounded-xl p-6'>
-                <div className='flex items-center mb-4'>
-                  <div className='flex text-yellow-400 text-xl'>
-                    {[...Array(5)].map((_, i) => (
-                      <IconSymbol key={i} symbol='⭐' className='h-4 w-4' ariaLabel='Star rating' />
-                    ))}
-                  </div>
-                </div>
-                <p className='text-gray-700 mb-4 italic'>
-                  "Dr. Duffy's expertise in luxury properties is unmatched. She sold our Summerlin estate for $50K above asking price in just 12 days."
-                </p>
-                <div className='font-semibold text-gray-900'>Sarah & Michael Chen</div>
-                <div className='text-sm text-gray-600'>Luxury Home Sellers</div>
-              </div>
-
-              <div className='bg-gray-50 rounded-xl p-6'>
-                <div className='flex items-center mb-4'>
-                  <div className='flex text-yellow-400 text-xl'>
-                    {[...Array(5)].map((_, i) => (
-                      <IconSymbol key={i} symbol='⭐' className='h-4 w-4' ariaLabel='Star rating' />
-                    ))}
-                  </div>
-                </div>
-                <p className='text-gray-700 mb-4 italic'>
-                  "As first-time buyers, we were nervous about the process. Dr. Duffy guided us through every step and found us the perfect home."
-                </p>
-                <div className='font-semibold text-gray-900'>Jennifer Rodriguez</div>
-                <div className='text-sm text-gray-600'>First-Time Buyers</div>
-              </div>
-
-              <div className='bg-gray-50 rounded-xl p-6'>
-                <div className='flex items-center mb-4'>
-                  <div className='flex text-yellow-400 text-xl'>
-                    {[...Array(5)].map((_, i) => (
-                      <IconSymbol key={i} symbol='⭐' className='h-4 w-4' ariaLabel='Star rating' />
-                    ))}
-                  </div>
-                </div>
-                <p className='text-gray-700 mb-4 italic'>
-                  "Dr. Duffy helped us build a portfolio of 5 investment properties. Her market knowledge and negotiation skills are incredible."
-                </p>
-                <div className='font-semibold text-gray-900'>David Thompson</div>
-                <div className='text-sm text-gray-600'>Real Estate Investor</div>
-              </div>
-            </div>
+            <p className='text-center text-lg text-gray-700'>
+              <a href='https://www.realtor.com/realestateagents/63340593275bf055fedf5ff1' target='_blank' rel='noopener noreferrer' className='font-semibold text-blue-700 underline'>
+                Read Dr. Jan&apos;s client reviews on Realtor.com (4.9 from 51 reviews, December 2026)
+              </a>
+            </p>
           </div>
         </section>
 

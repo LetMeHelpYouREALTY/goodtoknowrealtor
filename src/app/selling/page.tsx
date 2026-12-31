@@ -380,87 +380,15 @@ export default function SellingPage() {
               Who Has Dr. Jan Duffy Helped Sell in Las Vegas?
             </h2>
             <p className='text-xl text-gray-600 max-w-3xl mx-auto'>
-              Sellers across Summerlin, Henderson, and the valley share how brokerage marketing and negotiation translated into strong outcomes.
+              Client reviews of Dr. Jan Duffy are on Realtor.com.
             </p>
           </div>
 
-          <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8'>
-            <div className='bg-white rounded-2xl p-8 shadow-lg'>
-              <div className='flex items-center mb-4'>
-                <div className='flex text-amber-400'>
-                  {Array.from({ length: 5 }).map((_, i) => (
-                    <IconSymbol key={i} symbol='⭐' className='text-lg text-yellow-400' ariaLabel='Star rating' />
-                  ))}
-                </div>
-              </div>
-              <p className='text-gray-600 mb-6'>
-                &ldquo;Dr. Duffy sold our home in Summerlin for $25,000 above asking
-                price in just 12 days. Her marketing strategy and staging advice
-                were invaluable.&rdquo;
-              </p>
-              <div className='flex items-center'>
-                <div className='w-12 h-12 bg-amber-100 rounded-full flex items-center justify-center mr-4'>
-                  <span className='text-amber-600 font-bold'>JL</span>
-                </div>
-                <div>
-                  <h4 className='font-semibold text-gray-900'>
-                    Jennifer & Luis Rodriguez
-                  </h4>
-                  <p className='text-gray-600 text-sm'>Summerlin Homeowners</p>
-                </div>
-              </div>
-            </div>
-
-            <div className='bg-white rounded-2xl p-8 shadow-lg'>
-              <div className='flex items-center mb-4'>
-                <div className='flex text-amber-400'>
-                  {Array.from({ length: 5 }).map((_, i) => (
-                    <IconSymbol key={i} symbol='⭐' className='text-lg text-yellow-400' ariaLabel='Star rating' />
-                  ))}
-                </div>
-              </div>
-              <p className='text-gray-600 mb-6'>
-                &ldquo;Professional, responsive, and results-driven. Dr. Duffy helped
-                us navigate a complex sale with multiple offers and achieved the
-                best possible outcome.&rdquo;
-              </p>
-              <div className='flex items-center'>
-                <div className='w-12 h-12 bg-amber-100 rounded-full flex items-center justify-center mr-4'>
-                  <span className='text-amber-600 font-bold'>MW</span>
-                </div>
-                <div>
-                  <h4 className='font-semibold text-gray-900'>
-                    Michael & Wendy Chen
-                  </h4>
-                  <p className='text-gray-600 text-sm'>Henderson Homeowners</p>
-                </div>
-              </div>
-            </div>
-
-            <div className='bg-white rounded-2xl p-8 shadow-lg'>
-              <div className='flex items-center mb-4'>
-                <div className='flex text-amber-400'>
-                  {Array.from({ length: 5 }).map((_, i) => (
-                    <IconSymbol key={i} symbol='⭐' className='text-lg text-yellow-400' ariaLabel='Star rating' />
-                  ))}
-                </div>
-              </div>
-              <p className='text-gray-600 mb-6'>
-                &ldquo;Dr. Duffy&apos;s market expertise and negotiation skills helped us
-                sell our investment property for maximum profit. Highly
-                recommend her services.&rdquo;
-              </p>
-              <div className='flex items-center'>
-                <div className='w-12 h-12 bg-amber-100 rounded-full flex items-center justify-center mr-4'>
-                  <span className='text-amber-600 font-bold'>DK</span>
-                </div>
-                <div>
-                  <h4 className='font-semibold text-gray-900'>David Kim</h4>
-                  <p className='text-gray-600 text-sm'>Real Estate Investor</p>
-                </div>
-              </div>
-            </div>
-          </div>
+          <p className='text-center text-lg text-gray-700'>
+            <a href='https://www.realtor.com/realestateagents/63340593275bf055fedf5ff1' target='_blank' rel='noopener noreferrer' className='font-semibold text-blue-700 underline'>
+              Read Dr. Jan&apos;s client reviews on Realtor.com (4.9 from 51 reviews, December 2026)
+            </a>
+          </p>
         </div>
       </section>
 

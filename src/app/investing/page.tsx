@@ -425,50 +425,15 @@ export default function InvestingPage() {
                 What Our Investment Clients Say
               </h2>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                Success stories from real estate investors who achieved their financial goals with Dr. Jan Duffy
+                Client reviews of Dr. Jan Duffy are on Realtor.com
               </p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-              <div className="bg-gray-50 rounded-xl p-6">
-                <div className="flex items-center mb-4 text-yellow-400">
-                  {[...Array(5)].map((_, i) => (
-                    <IconSymbol key={i} symbol='⭐' className='h-4 w-4' ariaLabel='Star rating' />
-                  ))}
-                </div>
-                <p className="text-gray-700 mb-4 italic">
-                  "Dr. Duffy helped us build a portfolio of 5 rental properties. Her market knowledge and investment strategy are incredible."
-                </p>
-                <div className="font-semibold text-gray-900">David Thompson</div>
-                <div className="text-sm text-gray-600">Real Estate Investor</div>
-              </div>
-
-              <div className="bg-gray-50 rounded-xl p-6">
-                <div className="flex items-center mb-4 text-yellow-400">
-                  {[...Array(5)].map((_, i) => (
-                    <IconSymbol key={i} symbol='⭐' className='h-4 w-4' ariaLabel='Star rating' />
-                  ))}
-                </div>
-                <p className="text-gray-700 mb-4 italic">
-                  "Dr. Duffy's fix & flip guidance helped us achieve 25% ROI on our first project. Her contractor network is invaluable."
-                </p>
-                <div className="font-semibold text-gray-900">Maria Rodriguez</div>
-                <div className="text-sm text-gray-600">Fix & Flip Investor</div>
-              </div>
-
-              <div className="bg-gray-50 rounded-xl p-6">
-                <div className="flex items-center mb-4 text-yellow-400">
-                  {[...Array(5)].map((_, i) => (
-                    <IconSymbol key={i} symbol='⭐' className='h-4 w-4' ariaLabel='Star rating' />
-                  ))}
-                </div>
-                <p className="text-gray-700 mb-4 italic">
-                  "Dr. Duffy found us the perfect commercial property. Her due diligence process saved us from a bad investment."
-                </p>
-                <div className="font-semibold text-gray-900">James Chen</div>
-                <div className="text-sm text-gray-600">Commercial Investor</div>
-              </div>
-            </div>
+            <p className="text-center text-lg text-gray-700">
+              <a href="https://www.realtor.com/realestateagents/63340593275bf055fedf5ff1" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 underline">
+                Read Dr. Jan&apos;s client reviews on Realtor.com (4.9 from 51 reviews, December 2026)
+              </a>
+            </p>
           </div>
         </section>
 

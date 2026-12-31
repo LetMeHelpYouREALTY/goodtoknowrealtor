@@ -28,7 +28,7 @@ export default function WhyListWithUsPage() {
   const advantages = [
     {
       title: 'Proven Track Record',
-      description: '$127M+ in sales volume with 500+ successful transactions',
+      description: '$127M+ in sales volume',
       icon: '🏆',
       stats: '$127M+ Sales Volume',
     },
@@ -37,18 +37,6 @@ export default function WhyListWithUsPage() {
       description: '20+ years of Las Vegas real estate experience and market knowledge',
       icon: '📊',
       stats: '20+ Years Experience',
-    },
-    {
-      title: 'Client Satisfaction',
-      description: '98% client satisfaction rate with exceptional service delivery',
-      icon: '⭐',
-      stats: '98% Satisfaction',
-    },
-    {
-      title: 'Fast Sales',
-      description: 'Average 22 days to sell with strategic pricing and marketing',
-      icon: '⚡',
-      stats: '22 Days Average',
     },
   ];
 
@@ -92,30 +80,6 @@ export default function WhyListWithUsPage() {
         'Transaction coordination',
         'Post-sale follow-up'
       ],
-    },
-  ];
-
-  const testimonials = [
-    {
-      name: 'Sarah & Michael Chen',
-      location: 'Summerlin',
-      result: 'Sold for $50K above asking in 12 days',
-      quote: 'Dr. Duffy\'s marketing strategy attracted multiple offers. Her negotiation skills got us $50K above asking price.',
-      rating: 5,
-    },
-    {
-      name: 'Jennifer Rodriguez',
-      location: 'Henderson',
-      result: 'Sold for $75K over target in 8 days',
-      quote: 'Professional staging and photography made our home stand out. Dr. Duffy\'s expertise was invaluable.',
-      rating: 5,
-    },
-    {
-      name: 'David Thompson',
-      location: 'North Las Vegas',
-      result: 'Sold for $95K above target in 14 days',
-      quote: 'Dr. Duffy\'s market knowledge and pricing strategy exceeded our expectations. Highly recommend!',
-      rating: 5,
     },
   ];
 
@@ -165,11 +129,11 @@ export default function WhyListWithUsPage() {
                 What Results Do Las Vegas Sellers See With BHHS Marketing?
               </h2>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                Dr. Jan Duffy pairs brokerage-scale exposure with hands-on pricing and negotiation—metrics below reflect completed valley transactions, not promises.
+                Dr. Jan Duffy pairs brokerage-scale exposure with hands-on pricing and negotiation—here is what she brings to your listing.
               </p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               {advantages.map((advantage, index) => (
                 <div key={index} className="text-center bg-gradient-to-br from-blue-50 to-indigo-50 rounded-xl p-6">
                   <div className="text-4xl mb-4">{advantage.icon}</div>
@@ -222,23 +186,15 @@ export default function WhyListWithUsPage() {
                 Who Has Listed Successfully With Dr. Jan Duffy?
               </h2>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                Sellers in Summerlin, Henderson, and North Las Vegas share outcomes after listing with Berkshire Hathaway HomeServices Nevada Properties.
+                Client reviews of Dr. Jan Duffy are on Realtor.com.
               </p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-              {testimonials.map((testimonial, index) => (
-                <div key={index} className="bg-gray-50 rounded-xl p-6">
-                  <div className="flex items-center mb-4">
-                    <div className="text-yellow-400 text-xl">★★★★★</div>
-                  </div>
-                  <p className="text-gray-700 mb-4 italic">"{testimonial.quote}"</p>
-                  <div className="font-semibold text-gray-900">{testimonial.name}</div>
-                  <div className="text-sm text-gray-600 mb-2">{testimonial.location}</div>
-                  <div className="text-sm font-semibold text-green-600">{testimonial.result}</div>
-                </div>
-              ))}
-            </div>
+            <p className="text-center text-lg text-gray-700">
+              <a href="https://www.realtor.com/realestateagents/63340593275bf055fedf5ff1" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 underline">
+                Read Dr. Jan&apos;s client reviews on Realtor.com (4.9 from 51 reviews, December 2026)
+              </a>
+            </p>
           </div>
         </section>
 

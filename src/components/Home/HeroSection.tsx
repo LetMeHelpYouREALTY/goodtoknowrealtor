@@ -5,31 +5,6 @@ import Link from 'next/link';
 import { AgentPortrait } from '@/components/ui/AgentPortrait';
 import { RealScoutSimpleSearch } from '@/components/PropertySearch/RealScoutSimpleSearch';
 
-const HIGHLIGHT_STATS = [
-  {
-    label: 'Average Days on Market',
-    value: '6',
-    helper: 'vs. city average of 27',
-  },
-  {
-    label: 'Over Asking Achieved',
-    value: '$125K+',
-    helper: 'for luxury listings in 2024',
-  },
-  {
-    label: 'Client Satisfaction',
-    value: '4.97/5',
-    helper: 'from 500+ verified reviews',
-  },
-];
-
-const HERO_TESTIMONIAL = {
-  quote:
-    '“Dr. Duffy sold our Summerlin estate in six days with eight offers—$132K over list. Her team delivers the most polished marketing we have ever seen.”',
-  name: 'Alicia & Marcus Bennett',
-  location: 'The Ridges • Summerlin',
-};
-
 export function HeroSection() {
   return (
     <section className='relative overflow-hidden bg-[#0f1419] bg-gradient-to-br from-[#0a0e14] via-[#0f1419] to-[#1a2332] text-white'>
@@ -57,25 +32,15 @@ export function HeroSection() {
                 with Dr. Jan Duffy, Good To Know REALTOR®
               </h1>
               <p className='mx-auto max-w-2xl text-base text-[#e8d5a8]/80 sm:text-lg lg:text-xl font-light leading-relaxed'>
-                Unlock private inventory, command $50K–$125K over asking, and build wealth with the only Las Vegas advisor who combines doctoral market research with 20+ years of negotiation mastery.
+                Unlock private inventory and build wealth with a Las Vegas advisor who combines doctoral market research with 20+ years of negotiation mastery.
               </p>
             </div>
 
-            {/* Stats */}
-            <dl className='grid gap-4 sm:grid-cols-3'>
-              {HIGHLIGHT_STATS.map((stat) => (
-                <div
-                  key={stat.label}
-                  className='rounded-sm border border-[#c9a962]/20 bg-white/5 p-4 text-left shadow-lg backdrop-blur-lg'
-                >
-                  <dd className='font-display text-2xl font-semibold text-[#dfc07a] sm:text-3xl'>{stat.value}</dd>
-                  <dt className='mt-1 text-xs font-semibold uppercase tracking-[0.18em] text-white/70'>
-                    {stat.label}
-                  </dt>
-                  <p className='mt-2 text-[11px] text-[#e8d5a8]/70'>{stat.helper}</p>
-                </div>
-              ))}
-            </dl>
+            <p className='text-sm text-[#e8d5a8]/90'>
+              <a href='https://www.realtor.com/realestateagents/63340593275bf055fedf5ff1' target='_blank' rel='noopener noreferrer' className='underline'>
+                Read Dr. Jan&apos;s client reviews on Realtor.com (4.9 from 51 reviews, December 2026)
+              </a>
+            </p>
 
             {/* CTAs */}
             <div className='flex flex-col items-center justify-center gap-3 sm:flex-row sm:justify-start'>
@@ -122,34 +87,11 @@ export function HeroSection() {
               </div>
 
               <div className='space-y-6 px-6 py-7'>
-                <p className='text-xs font-semibold uppercase tracking-[0.2em] text-blue-100'>
-                  Client spotlight
+                <p className='text-sm text-blue-50'>
+                  <a href='https://www.realtor.com/realestateagents/63340593275bf055fedf5ff1' target='_blank' rel='noopener noreferrer' className='underline'>
+                    Read Dr. Jan&apos;s client reviews on Realtor.com (4.9 from 51 reviews, December 2026)
+                  </a>
                 </p>
-                <blockquote className='text-sm text-blue-50 md:text-base'>
-                  {HERO_TESTIMONIAL.quote}
-                </blockquote>
-                <div className='flex items-center justify-between text-xs text-blue-100/90'>
-                  <div>
-                    <p className='font-semibold uppercase tracking-[0.18em]'>{HERO_TESTIMONIAL.name}</p>
-                    <p className='mt-1 text-[11px]'>{HERO_TESTIMONIAL.location}</p>
-                  </div>
-                  <p className='text-amber-300 font-medium' aria-label='5 out of 5 rating'>
-                    5/5
-                  </p>
-                </div>
-
-                <div className='grid grid-cols-2 gap-3 rounded-2xl border border-white/10 bg-white/5 p-4 text-left text-xs text-blue-100/90'>
-                  <div>
-                    <p className='font-semibold uppercase tracking-[0.18em] text-white'>2024 Buyer Wins</p>
-                    <p className='mt-1 text-sm font-semibold text-amber-200'>$2.3M Portfolio</p>
-                    <p className='text-[11px]'>Cash flows $8.2K/mo across three units.</p>
-                  </div>
-                  <div>
-                    <p className='font-semibold uppercase tracking-[0.18em] text-white'>Seller Wins</p>
-                    <p className='mt-1 text-sm font-semibold text-amber-200'>$132K Over Ask</p>
-                    <p className='text-[11px]'>Summerlin estate closed in only six days.</p>
-                  </div>
-                </div>
 
                 <Link
                   href='/why-list-with-us'

@@ -80,19 +80,10 @@ export default function SellerReadinessPage() {
                   <div className="text-3xl font-bold">20+</div>
                   <div className="text-green-100 text-sm">Years Experience</div>
                 </div>
-                <div className="text-center">
-                  <div className="text-3xl font-bold">500+</div>
-                  <div className="text-green-100 text-sm">Homes Sold</div>
-                </div>
-                <div className="text-center">
-                  <div className="text-3xl font-bold">98%</div>
-                  <div className="text-green-100 text-sm">List Price Achieved</div>
-                </div>
               </div>
               <p className="text-green-100">
-                <strong>Dr. Jan Duffy</strong>, Premier Good To Know REALTOR®, has helped hundreds of families 
-                maximize their home's value in Las Vegas. Her strategic approach helps sellers achieve 
-                98% of list price on average.
+                <strong>Dr. Jan Duffy</strong>, Premier Good To Know REALTOR®, helps sellers 
+                maximize their home's value in Las Vegas.
               </p>
             </div>
 

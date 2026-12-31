@@ -2,17 +2,14 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import { HeroSection } from '@/components/Home/HeroSection';
 import { RealScoutOfficeWidget } from '@/components/RealScout/RealScoutOfficeWidget';
-import { HeroTestimonialCarousel } from '@/components/Home/HeroTestimonialCarousel';
 import { WhyBerkshireSection } from '@/components/Home/WhyBerkshireSection';
 import { MarketSnapshotSection } from '@/components/Home/MarketSnapshotSection';
 import { NeighborhoodsSection } from '@/components/Home/NeighborhoodsSection';
-import { TestimonialsSection } from '@/components/Home/TestimonialsSection';
 import { TrustBadges } from '@/components/Globals/TrustBadges/TrustBadges';
-import { TransformationSection } from '@/components/Home/TransformationSection';
 import { HomeFAQSection } from '@/components/Home/HomeFAQSection';
 import { ContactCTA } from '@/components/Home/ContactCTA';
 import { AgentPortrait } from '@/components/ui/AgentPortrait';
-import { PAGE_SEO, generatePageMetadata, generateBreadcrumbSchema, generateFAQSchema, generateReviewSchema, generateServiceSchema } from '@/lib/seo';
+import { PAGE_SEO, generatePageMetadata, generateBreadcrumbSchema, generateFAQSchema, generateServiceSchema } from '@/lib/seo';
 
 export const metadata: Metadata = generatePageMetadata({
   title: PAGE_SEO.home.title,
@@ -47,33 +44,6 @@ export default function HomePage() {
     },
   ]);
 
-  const reviews = generateReviewSchema([
-    {
-      author: 'Sarah & Michael Chen',
-      rating: 5,
-      reviewBody: 'Dr. Duffy\'s expertise and attention to detail made our home buying process seamless. She found us the perfect home in Summerlin and negotiated an incredible deal.',
-      datePublished: '2024-01-15',
-      location: 'Summerlin, Las Vegas',
-      community: 'Summerlin',
-    },
-    {
-      author: 'Jennifer & Luis Rodriguez',
-      rating: 5,
-      reviewBody: 'Professional, responsive, and results-driven. Dr. Duffy helped us navigate a complex sale with multiple offers and achieved the best possible outcome.',
-      datePublished: '2024-02-20',
-      location: 'Henderson, Nevada',
-      community: 'Henderson',
-    },
-    {
-      author: 'David Thompson',
-      rating: 5,
-      reviewBody: 'As a first-time home buyer, I was nervous about the process. Dr. Duffy guided me through every step and found me an amazing investment property in North Las Vegas.',
-      datePublished: '2024-03-10',
-      location: 'North Las Vegas, Nevada',
-      community: 'North Las Vegas',
-    },
-  ]);
-
   const services = generateServiceSchema();
 
   return (
@@ -91,15 +61,6 @@ export default function HomePage() {
           __html: JSON.stringify(faqs),
         }}
       />
-      {reviews.map((review, index) => (
-        <script
-          key={index}
-          type='application/ld+json'
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(review),
-          }}
-        />
-      ))}
       <script
         type='application/ld+json'
         dangerouslySetInnerHTML={{
@@ -110,7 +71,6 @@ export default function HomePage() {
       {/* 1. Hero */}
       <HeroSection />
       <RealScoutOfficeWidget compact />
-      <HeroTestimonialCarousel />
 
       <section className="py-14 bg-white border-b border-gray-100">
         <div className="container mx-auto px-4">
@@ -166,11 +126,17 @@ export default function HomePage() {
       {/* 6. Why Choose Us (6 benefits) */}
       <TrustBadges />
 
-      {/* 7. Testimonials */}
-      <TestimonialsSection />
-
-      {/* 8. Transformation / persona stories */}
-      <TransformationSection />
+      {/* 7. Client reviews */}
+      <section className='py-12 bg-gray-50'>
+        <div className='container mx-auto px-4 text-center'>
+          <h2 className='text-3xl font-bold text-gray-900 mb-4'>Client Reviews</h2>
+          <p className='text-lg text-gray-700'>
+            <a href='https://www.realtor.com/realestateagents/63340593275bf055fedf5ff1' target='_blank' rel='noopener noreferrer' className='font-semibold text-blue-700 underline'>
+              Read Dr. Jan&apos;s client reviews on Realtor.com (4.9 from 51 reviews, December 2026)
+            </a>
+          </p>
+        </div>
+      </section>
 
       {/* Home Value & Assessments teasers */}
       <section className='py-12 bg-white'>
@@ -221,11 +187,7 @@ export default function HomePage() {
       {/* Quick Stats */}
       <section className='py-16 bg-white'>
         <div className='container mx-auto px-4'>
-          <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 text-center'>
-            <div>
-              <div className='text-5xl font-bold text-amber-600 mb-2'>500+</div>
-              <p className='text-lg text-gray-700'>Happy Clients</p>
-            </div>
+          <div className='grid grid-cols-1 md:grid-cols-2 gap-8 text-center'>
             <div>
               <div className='text-5xl font-bold text-amber-600 mb-2'>$127M+</div>
               <p className='text-lg text-gray-700'>Sales Volume</p>
@@ -233,10 +195,6 @@ export default function HomePage() {
             <div>
               <div className='text-5xl font-bold text-amber-600 mb-2'>20+</div>
               <p className='text-lg text-gray-700'>Years Experience</p>
-            </div>
-            <div>
-              <div className='text-5xl font-bold text-amber-600 mb-2'>98%</div>
-              <p className='text-lg text-gray-700'>Client Satisfaction</p>
             </div>
           </div>
         </div>

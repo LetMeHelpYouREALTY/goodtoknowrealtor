@@ -30,13 +30,11 @@ export default function TeamPage() {
       credentials: 'REALTOR®, 4.9★ on Realtor.com (51 reviews, December 2026)',
       experience: '20+ Years',
       specialties: ['Luxury Properties', 'Investment Real Estate', 'First-Time Buyers', 'Market Analysis'],
-      bio: 'Dr. Jan Duffy leads Las Vegas\'s premier real estate team with $127M+ in sales volume and 500+ successful transactions. Her expertise spans luxury properties, investment real estate, and first-time buyer guidance.',
+      bio: 'Dr. Jan Duffy leads Las Vegas\'s premier real estate team with $127M+ in sales volume. Her expertise spans luxury properties, investment real estate, and first-time buyer guidance.',
       image: 'https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=400&q=80',
       achievements: [
         'Las Vegas Real Estate Agent',
-        '$127M+ Total Sales Volume',
-        '500+ Successful Transactions',
-        '98% Client Satisfaction Rate'
+        '$127M+ Total Sales Volume'
       ],
       contact: {
         phone: '(702) 500-1955',
@@ -109,20 +107,10 @@ export default function TeamPage() {
       description: 'Combined team sales volume'
     },
     {
-      number: '500+',
-      label: 'Happy Clients',
-      description: 'Successful transactions completed'
-    },
-    {
       number: '20+',
       label: 'Years Experience',
       description: 'Combined team experience'
     },
-    {
-      number: '98%',
-      label: 'Client Satisfaction',
-      description: 'Client satisfaction rate'
-    }
   ];
 
   const values = [

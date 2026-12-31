@@ -312,56 +312,15 @@ export default function LuxuryPage() {
                 What Do Luxury Buyers and Sellers Say About Dr. Jan Duffy?
               </h2>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                Client stories reflect individual outcomes—your results depend on market conditions, pricing, and property condition at listing.
+                Client reviews of Dr. Jan Duffy are on Realtor.com.
               </p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-              <div className="bg-gray-50 rounded-xl p-6">
-                <div className="flex items-center mb-4">
-                  <div className="text-yellow-400 text-xl">
-                    {[...Array(5)].map((_, i) => (
-                      <IconSymbol key={i} symbol='⭐' className='h-4 w-4 text-yellow-400' ariaLabel='Star rating' />
-                    ))}
-                  </div>
-                </div>
-                <p className="text-gray-700 mb-4 italic">
-                  "Dr. Duffy's expertise in luxury properties is unmatched. She sold our Summerlin estate for $50K above asking price in just 12 days."
-                </p>
-                <div className="font-semibold text-gray-900">Sarah & Michael Chen</div>
-                <div className="text-sm text-gray-600">Luxury Estate Sellers</div>
-              </div>
-
-              <div className="bg-gray-50 rounded-xl p-6">
-                <div className="flex items-center mb-4">
-                  <div className="text-yellow-400 text-xl">
-                    {[...Array(5)].map((_, i) => (
-                      <IconSymbol key={i} symbol='⭐' className='h-4 w-4 text-yellow-400' ariaLabel='Star rating' />
-                    ))}
-                  </div>
-                </div>
-                <p className="text-gray-700 mb-4 italic">
-                  "Dr. Duffy found us the perfect luxury condo with Strip views. Her attention to detail and market knowledge made all the difference."
-                </p>
-                <div className="font-semibold text-gray-900">Jennifer Rodriguez</div>
-                <div className="text-sm text-gray-600">Luxury Condo Buyers</div>
-              </div>
-
-              <div className="bg-gray-50 rounded-xl p-6">
-                <div className="flex items-center mb-4">
-                  <div className="text-yellow-400 text-xl">
-                    {[...Array(5)].map((_, i) => (
-                      <IconSymbol key={i} symbol='⭐' className='h-4 w-4 text-yellow-400' ariaLabel='Star rating' />
-                    ))}
-                  </div>
-                </div>
-                <p className="text-gray-700 mb-4 italic">
-                  "Dr. Duffy helped us build a portfolio of luxury investment properties. Her market insights and negotiation skills are incredible."
-                </p>
-                <div className="font-semibold text-gray-900">David Thompson</div>
-                <div className="text-sm text-gray-600">Luxury Real Estate Investor</div>
-              </div>
-            </div>
+            <p className="text-center text-lg text-gray-700">
+              <a href="https://www.realtor.com/realestateagents/63340593275bf055fedf5ff1" target="_blank" rel="noopener noreferrer" className="font-semibold text-blue-700 underline">
+                Read Dr. Jan&apos;s client reviews on Realtor.com (4.9 from 51 reviews, December 2026)
+              </a>
+            </p>
           </div>
         </section>
 
